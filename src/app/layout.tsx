@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/react";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { ThemeProvider } from "next-themes";
@@ -93,6 +94,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <StatusBar cutoff={dataCutoff()} />
           </TooltipProvider>
         </ThemeProvider>
+        {/* Vercel Web Analytics: page views, no cookies. */}
+        <Analytics />
       </body>
     </html>
   );
