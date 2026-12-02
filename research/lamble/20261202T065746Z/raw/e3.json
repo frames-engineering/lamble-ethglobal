@@ -1,0 +1,649 @@
+{
+ "run_id": "run_58e11b7d96c348a893439574c27651b0",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 11,
+  "budget_credits": 100,
+  "balance_credits": 90266,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 99,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 4,
+  "delivered": 1,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 187,
+     "stored_chars": 187,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x251965b6c3e2e303a6c8222e683c60d992bba283bd56d6b45c00f75c49ef8175",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x0a105b31c5db4b941095b41789ecaedc7a04f5d9174d95a9a77419ea5768b81b",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search returned zero tweets for the specified query.; class adjudicated seller_error\u2192negative_result: The seller processed the request successfully and returned zero matching tweets because no such posts exist.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-02T07:03:53.941843748Z",
+     "query": "Warren Buffett dies at 96",
+     "type": "top",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 14434,
+     "stored_chars": 14434,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered",
+    "refundable": false,
+    "charged_usd": 0.005,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x60e7a569f926d7d2ecbfb881296e07c04173be0c496b5dddfeaae6d95e06a370",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x95288bce7bdd8851e6585853e802c13a8d5089cb795c3b74a401b519a0b5c712",
+     "delivered": true,
+     "outcome": "delivered",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-02T07:04:03.456264001Z",
+     "query": "Berkshire Hathaway announced Warren Buffett death",
+     "type": "top",
+     "tweet_count": 20,
+     "tweets": [
+      {
+       "id": "2127902995622822276",
+       "text": "BREAKING: Warren Buffett, legendary investor and former Berkshire Hathaway CEO, passed away at the age of 96, the company said https://t.co/alz3e0GqmO https://t.co/u1kvjpGCuH",
+       "created_at": "2026-12-01T23:09:43Z",
+       "likes": 9053,
+       "retweets": 3173,
+       "replies": 401,
+       "quotes": 1209,
+       "bookmarks": 517,
+       "views": 875067,
+       "author": {
+        "id": "1652541",
+        "screen_name": "Reuters",
+        "name": "Reuters",
+        "verified": true,
+        "followers": 26448318,
+        "description": "Top and breaking news, pictures and videos from Reuters. For breaking business news, follow @ReutersBiz. Our daily podcast is here: https://t.co/KO0QFy0d3a",
+        "avatar": "https://pbs.twimg.com/profile_images/1874154135869616128/nJDmubGJ_normal.jpg"
+       }
+      },
+      {
+       "id": "2127906604414582997",
+       "text": "Breaking news: Warren Buffett, the famed investor who turned the struggling Berkshire Hathaway textile mill into a $1.2tn giant and became an investing prophet to millions of people, has died. He was 96 years old. https://t.co/tUxW7p5TS2 https://t.co/a397OJV0oi",
+       "created_at": "2026-12-01T23:24:03Z",
+       "likes": 7591,
+       "retweets": 2291,
+       "replies": 316,
+       "quotes": 542,
+       "bookmarks": 431,
+       "views": 393823,
+       "author": {
+        "id": "18949452",
+        "screen_name": "FT",
+        "name": "Financial Times",
+        "verified": true,
+        "followers": 7134281,
+        "description": "Big stories and breaking news as they are published on https://t.co/EYmAcRLBHv. Register here to access free articles: https://t.co/NRg2hritkA",
+        "avatar": "https://pbs.twimg.com/profile_images/931156393108885504/EqEMtLhM_normal.jpg"
+       }
+      },
+      {
+       "id": "2127908133548790098",
+       "text": "Breaking News: Warren Buffett, the billionaire philanthropist and investor of Berkshire Hathaway, has died at 96. https://t.co/TVHYGm9wB9 https://t.co/MasAiyc0XK",
+       "created_at": "2026-12-01T23:30:08Z",
+       "likes": 6647,
+       "retweets": 2059,
+       "replies": 397,
+       "quotes": 576,
+       "bookmarks": 344,
+       "views": 536971,
+       "author": {
+        "id": "807095",
+        "screen_name": "nytimes",
+        "name": "The New York Times",
+        "verified": true,
+        "followers": 53798926,
+        "description": "We seek the truth and help people understand the world. Not a subscriber? Your first month is now free in our app. https://t.co/e2FWJZP3Nb",
+        "avatar": "https://pbs.twimg.com/profile_images/1098244578472280064/gjkVMelR_normal.png"
+       }
+      },
+      {
+       "id": "2127901847658561777",
+       "text": "BREAKING: Berkshire Hathaway announces Billionaire Warren Buffett has died at 96. https://t.co/yq5HKKz8Eb",
+       "created_at": "2026-12-01T23:05:09Z",
+       "likes": 45063,
+       "retweets": 6247,
+       "replies": 2433,
+       "quotes": 2887,
+       "bookmarks": 2067,
+       "views": 2388277,
+       "author": {
+        "id": "1387497871751196672",
+        "screen_name": "WatcherGuru",
+        "name": "Watcher Guru",
+        "verified": true,
+        "followers": 4927012,
+        "description": "Watcher Guru gives you unparalleled, unbiased coverage of all-things crypto & finance in real-time | Posts Are Not Financial Advice | @BTCPrice",
+        "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_normal.png"
+       }
+      },
+      {
+       "id": "2127910301287043415",
+       "text": "THIS IS INSANE,,,\n\nThe best investor in history, Warren Buffett, has reportedly passed away at the age of 96\n\nHe was the chairman and CEO of the largest fund, Berkshire Hathaway\n\nPraying for the legend... https://t.co/fnn2qQTnnz",
+       "created_at": "2026-12-01T23:38:45Z",
+       "likes": 235,
+       "retweets": 11,
+       "replies": 8,
+       "quotes": 3,
+       "bookmarks": 11,
+       "views": 21345,
+       "author": {
+        "id": "1655270648078385152",
+        "screen_name": "DeFiTracer",
+        "name": "\u1d1b\u0280\u1d00\u1d04\u1d07\u0280",
+        "verified": true,
+        "followers": 411114,
+        "description": "On-chain \ud83d\udd0e | Web3 Developer \ud83d\udcbb | Airdrops \ud83e\ude82 | Trading\n\nCrypto is high risk. You can lose money. All posts are NFA.",
+        "avatar": "https://pbs.twimg.com/profile_images/1681725760472530964/g389A7bW_normal.jpg"
+       }
+      },
+      {
+       "id": "2127901518602895845",
+       "text": "JUST IN: Legendary investor and CEO of Berkshire Hathaway Warren Buffett has passed away at age 96 https://t.co/mClFG1DCQp",
+       "created_at": "2026-12-01T23:03:51Z",
+       "likes": 11767,
+       "retweets": 1256,
+       "replies": 521,
+       "quotes": 653,
+       "bookmarks": 428,
+       "views": 546945,
+       "author": {
+        "id": "1071484733543079936",
+        "screen_name": "Kalshi",
+        "name": "Kalshi",
+        "verified": false,
+        "followers": 534400,
+        "avatar": "https://pbs.twimg.com/profile_images/2061243841957502981/FZGJ4D6K_normal.jpg"
+       }
+      },
+      {
+       "id": "2127907482890834055",
+       "text": "BREAKING NEWS: Legendary investor Warren Buffett dead at 96.\n\nDownload the Fox News app or go to https://t.co/7jiVVUuDng for more.\n\nhttps://t.co/XreLVF6hzm https://t.co/yJjtWizGKQ",
+       "created_at": "2026-12-01T23:27:33Z",
+       "likes": 69,
+       "retweets": 12,
+       "replies": 5,
+       "quotes": 4,
+       "bookmarks": 2,
+       "views": 7002,
+       "author": {
+        "id": "56413858",
+        "screen_name": "FoxBusiness",
+        "name": "FOX Business",
+        "verified": true,
+        "followers": 879958,
+        "description": "The official Twitter page of FOX Business. Invested in You.",
+        "avatar": "https://pbs.twimg.com/profile_images/2120844599715340289/bYmsmNkA_normal.png"
+       }
+      },
+      {
+       "id": "2127906543622660173",
+       "text": "WARREN BUFFETT HAS DIED, BERKSHIRE HATHAWAY SAYS.",
+       "created_at": "2026-12-01T23:23:49Z",
+       "likes": 1939,
+       "retweets": 89,
+       "replies": 25,
+       "quotes": 41,
+       "bookmarks": 69,
+       "views": 55180,
+       "author": {
+        "id": "1178773799287885825",
+        "screen_name": "NewsWire_US",
+        "name": "NewsWire",
+        "verified": true,
+        "followers": 173614,
+        "description": "U.S. and world news. Turn on notifications \ud83d\udd14",
+        "avatar": "https://pbs.twimg.com/profile_images/1820825737982517248/yDHyolRX_normal.jpg"
+       }
+      },
+      {
+       "id": "2127979939349860549",
+       "text": "Warren Buffett's Berkshire has given over 6,900,000% returns since 1965, which is about 140x the S&amp;P 500 returns.\n\nOnly Warren Buffett made it possible. https://t.co/n2wgAOHhVr",
+       "created_at": "2026-12-02T04:15:28Z",
+       "likes": 237,
+       "retweets": 26,
+       "replies": 16,
+       "quotes": 4,
+       "bookmarks": 27,
+       "views": 12124,
+       "author": {
+        "id": "815942827968495616",
+        "screen_name": "BullTheoryio",
+        "name": "Bull Theory",
+        "verified": true,
+        "followers": 308330,
+        "description": "News, Research, and all other Global market stuff simplified.",
+        "avatar": "https://pbs.twimg.com/profile_images/1954300142812581888/HkIuVtQ6_normal.jpg"
+       }
+      },
+      {
+       "id": "2128009452221546590",
+       "text": "Investor Warren Buffett, former CEO of Berkshire Hathaway, dies aged 96 https://t.co/x7RETqnk0Q",
+       "created_at": "2026-12-02T06:12:44Z",
+       "likes": 34,
+       "retweets": 10,
+       "replies": 11,
+       "quotes": 3,
+       "bookmarks": 2,
+       "views": 14260,
+       "author": {
+        "id": "612473",
+        "screen_name": "BBCNews",
+        "name": "BBC News (UK)",
+        "verified": true,
+        "followers": 15143078,
+        "description": "News, features and analysis. For world news, follow @BBCWorld. Breaking news, follow @BBCBreaking. Latest sport news @BBCSport. Our Instagram: BBCNews",
+        "avatar": "https://pbs.twimg.com/profile_images/1529107486271225859/03qcVNIk_normal.jpg"
+       }
+      },
+      {
+       "id": "2127903164401607099",
+       "text": "Warren Buffett, the Berkshire Hathaway chairman who became the world\u2019s most widely admired investor, has died https://t.co/Ba4xY3sCcj",
+       "created_at": "2026-12-01T23:10:23Z",
+       "likes": 409,
+       "retweets": 124,
+       "replies": 25,
+       "quotes": 52,
+       "bookmarks": 21,
+       "views": 42323,
+       "author": {
+        "id": "28140646",
+        "screen_name": "WSJbusiness",
+        "name": "WSJ Business News",
+        "verified": true,
+        "followers": 1773424,
+        "description": "The Wall Street Journal's Business editors share the latest breaking news and their insights on what matters most in business and finance.",
+        "avatar": "https://pbs.twimg.com/profile_images/954403794057662464/kTFdxq55_normal.jpg"
+       }
+      },
+      {
+       "id": "2127902002470649939",
+       "text": "\ud83d\udea8BREAKING: Warren Buffett, who built Berkshire Hathaway into a $1.2 TRILLION company, has died at 96. https://t.co/g6ww5PY1Sj",
+       "created_at": "2026-12-01T23:05:46Z",
+       "likes": 2076,
+       "retweets": 296,
+       "replies": 106,
+       "quotes": 68,
+       "bookmarks": 93,
+       "views": 139827,
+       "author": {
+        "id": "906230721513181184",
+        "screen_name": "coinbureau",
+        "name": "Coin Bureau",
+        "verified": true,
+        "followers": 1136071,
+        "description": "Official Coin Bureau X account: covering breaking news, insights & in-depth analysis across Fintech, Macro & AI.",
+        "avatar": "https://pbs.twimg.com/profile_images/2079205918093508608/-xApH7AJ_normal.jpg"
+       }
+      },
+      {
+       "id": "2127928835156914471",
+       "text": "Today, Warren Buffett passed away at age 96.\n\nBerkshire Hathaway $BRK was worth about $18 million when he took control in 1965.\n\nOver 60 years later, it's now worth over $1.2 trillion, a 6,600,000% increase.\n\nHe pledged to donate 99% of his fortune to charity.\n\nRip legend \ud83d\udc94 https://t.co/Lz4O1wIu9Q",
+       "created_at": "2026-12-02T00:52:23Z",
+       "likes": 6744,
+       "retweets": 862,
+       "replies": 285,
+       "quotes": 133,
+       "bookmarks": 654,
+       "views": 509121,
+       "author": {
+        "id": "1387497871751196672",
+        "screen_name": "WatcherGuru",
+        "name": "Watcher Guru",
+        "verified": true,
+        "followers": 4927012,
+        "description": "Watcher Guru gives you unparalleled, unbiased coverage of all-things crypto & finance in real-time | Posts Are Not Financial Advice | @BTCPrice",
+        "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_normal.png"
+       }
+      },
+      {
+       "id": "2127904038985355409",
+       "text": "\ud83d\udea8 BREAKING: Warren Buffett, the legendary \"Oracle of Omaha,\" has DIED at 96, per CNBC\n\nHe pledged 99% of his $158 BILLION to charity upon his death, and famously lived a down-to-earth life, driving an old car, using coupons at McDonald\u2019s and living in the same house in Omaha for https://t.co/tLUMAl0rYm",
+       "created_at": "2026-12-01T23:13:52Z",
+       "likes": 21723,
+       "retweets": 3760,
+       "replies": 895,
+       "quotes": 380,
+       "bookmarks": 2037,
+       "views": 1308428,
+       "author": {
+        "id": "2162812627",
+        "screen_name": "nicksortor",
+        "name": "Nick Sortor",
+        "verified": true,
+        "followers": 1628186,
+        "description": "On-scene covering stories MSM won\u2019t. | Frequently seen on Fox News, Newsmax, NewsNation, Timcast, & more \u2022 Donate: https://t.co/HZRuyTRLtH \u2022 media@sortor.us",
+        "avatar": "https://pbs.twimg.com/profile_images/2013475077619359745/SfN8KfMj_normal.jpg"
+       }
+      },
+      {
+       "id": "2127934096253092251",
+       "text": "Warren Buffett turned patience into one of the greatest fortunes in financial history.\n\nBerkshire delivered a staggering 6,099,294% return, nearly 132x the S&amp;P 500's cumulative gain.\n\nA $100 investment in Berkshire at the beginning of 1965 would have grown to $6.1 million by the https://t.co/hoztHsELhg",
+       "created_at": "2026-12-02T01:13:18Z",
+       "likes": 2284,
+       "retweets": 219,
+       "replies": 55,
+       "quotes": 13,
+       "bookmarks": 163,
+       "views": 64773,
+       "author": {
+        "id": "815942827968495616",
+        "screen_name": "BullTheoryio",
+        "name": "Bull Theory",
+        "verified": true,
+        "followers": 308330,
+        "description": "News, Research, and all other Global market stuff simplified.",
+        "avatar": "https://pbs.twimg.com/profile_images/1954300142812581888/HkIuVtQ6_normal.jpg"
+       }
+      },
+      {
+       "id": "2127934485870395516",
+       "text": "\ud83d\udea8JUST IN: WARREN BUFFETT HAS PASSED AWAY AT 96, BERKSHIRE HATHAWAY ANNOUNCES.\n\nTHE MAN WHO TURNED A FAILING TEXTILE MILL INTO A $1 TRILLION EMPIRE. https://t.co/SVBSlgo4Vt",
+       "created_at": "2026-12-02T01:14:51Z",
+       "likes": 35,
+       "retweets": 9,
+       "replies": 4,
+       "quotes": 1,
+       "bookmarks": 0,
+       "views": 1039,
+       "author": {
+        "id": "26098346",
+        "screen_name": "cryptolution101",
+        "name": "Vincent (Cryptolution) \ud83d\udc51",
+        "verified": true,
+        "followers": 25482,
+        "description": "\ud83d\udcca Reporter/Data Analyst/On-Chain Investigator\n\ud83c\udfc6 YouTuber (20K+ Subscribers)\n\ud83d\udcd6 Author, \"THE $DOG EFFECT\": https://t.co/D5qYvyaFKB\n\ud83c\udfac Coming 2027",
+        "avatar": "https://pbs.twimg.com/profile_images/2042087975161622528/QMQsd-bd_normal.jpg"
+       }
+      },
+      {
+       "id": "2127910379296542907",
+       "text": "Berkshire Hathaway announced that Warren Buffett, its chairman emeritus, died Tuesday at age 96. The company said he passed away peacefully.\n\nHis son Howard Buffett, who assumed the role of Berkshire's chairman earlier this year when his father stepped aside, said the world lost https://t.co/FHz7O4jwLt",
+       "created_at": "2026-12-01T23:39:03Z",
+       "likes": 3244,
+       "retweets": 205,
+       "replies": 61,
+       "quotes": 24,
+       "bookmarks": 170,
+       "views": 204730,
+       "author": {
+        "id": "1457867047334031360",
+        "screen_name": "sentdefender",
+        "name": "OSINTdefender",
+        "verified": true,
+        "followers": 2559243,
+        "description": "Open Source Intelligence Monitor focused on Europe and Conflicts across the World. RT \u2260 Endorsement. Want to Support my Work? https://t.co/PcUbewwuEZ",
+        "avatar": "https://pbs.twimg.com/profile_images/1505052393750384642/XNFUztL2_normal.jpg"
+       }
+      },
+      {
+       "id": "2127904947626746102",
+       "text": "\ud83d\udea8NEW: Warren Buffett has passed away at age 96, Berkshire Hathaway announced.\n\nAsked about Bitcoin in 2018, Buffett told CNBC\u2019s @BeckyQuick, \u201cIt\u2019s probably rat poison squared.\u201d",
+       "created_at": "2026-12-01T23:17:28Z",
+       "likes": 834,
+       "retweets": 75,
+       "replies": 43,
+       "quotes": 2,
+       "bookmarks": 29,
+       "views": 50374,
+       "author": {
+        "id": "4182894076",
+        "screen_name": "EleanorTerrett",
+        "name": "Eleanor Terrett",
+        "verified": true,
+        "followers": 294527,
+        "description": "Journalist & Host @CryptoAmerica_ \u2022 Former @FoxBusiness \u2022 Citizen of \ud83c\uddfa\ud83c\uddf8\ud83c\uddec\ud83c\udde7 \u2022 Mother of Cats\ud83d\udc08 \u2022 Breaker of News\ud83d\uddde\ufe0f \u2022 THIS IS MY ONLY X ACCOUNT! \u2022",
+        "avatar": "https://pbs.twimg.com/profile_images/1760329013107544064/pV8mk1ev_normal.jpg"
+       }
+      },
+      {
+       "id": "2127943495310881096",
+       "text": "Rest in Peace, Warren Buffett (1930\u20132026)\n\nWarren Buffett, legendary investor and former Berkshire Hathaway CEO, passed away at the age of 96.\n\n#WarrenBuffett https://t.co/rcTwN9oQob",
+       "created_at": "2026-12-02T01:50:39Z",
+       "likes": 24,
+       "retweets": 3,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 13,
+       "views": 3248,
+       "author": {
+        "id": "3292986973",
+        "screen_name": "jags0923",
+        "name": "Jagmohan Sharma",
+        "verified": true,
+        "followers": 5956,
+        "description": "Fin-Educator | Fin-E-nterprenuer | Ex-Treasury | Equity | Debt | MF | FX | Sebi-Unregistered l Educational Content Only | Personal View |",
+        "avatar": "https://pbs.twimg.com/profile_images/2119468152933539840/zIzXaVp-_normal.jpg"
+       }
+      },
+      {
+       "id": "2127943763725045913",
+       "text": "\ud83d\udd4a\ufe0f BREAKING: Legendary Investor Warren Buffett Passes Away at Age 96.\n\nWarren Buffett, the \"Oracle of Omaha,\" passed away on December 1, 2026, marking the end of an extraordinary investment career spanning more than six decades.\n\nAs the driving force behind Berkshire Hathaway, https://t.co/pd6v5t4RwJ",
+       "created_at": "2026-12-02T01:51:43Z",
+       "likes": 465,
+       "retweets": 310,
+       "replies": 311,
+       "quotes": 12,
+       "bookmarks": 15,
+       "views": 7938,
+       "author": {
+        "id": "1779396236120096768",
+        "screen_name": "itlx_defi",
+        "name": "ITLX Wallet",
+        "verified": true,
+        "followers": 94960,
+        "description": "\ud83c\udf10 An all-in-one wallet connecting the Human Network with the Web3 world | Fueled by $ITLG \u00b7 Powered by @inter_link",
+        "avatar": "https://pbs.twimg.com/profile_images/1970436679153655812/8mlKxtCf_normal.jpg"
+       }
+      }
+     ],
+     "cursor": "DAACCgACHYhBEJnAJxAKAAMdiEEQmb_Y8AgABAAAAAILAAUAAADwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJRZGlEVlNkbGJBWGgySDhNbEltNEdiSFlmWHVpL2JvRTBkaC9tVUt0YlFtUjJIMUtkbWxtRzdIWWZUZE5LV0FQRWRoOVpHbHhhZzloMkg3QUJXMXJFbkhZZllsT0Nha0ljZGg5a3NYdGNSVWgySDJ6Yy8xbEM3SFlmYkpSWWIwVmNkaDlmSVYxYkExUjJIMVhNSDExQ1JIWWZUS0RWWEFlVWRoL2xWckJ1eFNCMkg4U1AvbThCOEhZZ2FldlliRU1VZGg5T1kzaHNBVXgySDFJQWFsb0dFCAAGAAAAAAgABwAAAAAMAAgKAAEdh9MoNVcB5QAAAA",
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 2,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 189,
+     "stored_chars": 189,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0xb52f4cd34f2d35e7ea48a2dc0c139198f4bcaf093362a89f6324abf8d7968b33",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xa1b6ecc006239d9e9b8593ced8c827fbcaa34a8d862835d7bd36f7b3d984f081",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search query returned zero tweets.; class adjudicated seller_error\u2192negative_result: The seller processed the search successfully and returned zero matching tweets because none exist for the query.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-02T07:03:48.723140536Z",
+     "query": "from:spectatorindex Buffett",
+     "type": "top",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 3,
+    "tool_id": "mpp.firecrawl.post.v1-scrape",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 9,
+     "stored_chars": 9,
+     "limit_chars": 1000000,
+     "encoding": "text"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "mpp.firecrawl.post.v1-scrape",
+     "amount": "0",
+     "currency": "0x20c0000000000000000000006a37DA5C996874BE",
+     "network": "tempo",
+     "tx_hash": "",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The scraped URL returned a 'Not Found' error page instead of the requested content.; class adjudicated seller_error\u2192negative_result: The seller processed the request and returned a standard Not Found message, indicating the requested URL does not exist."
+    },
+    "body": "Not Found"
+   }
+  ],
+  "artifact": "/v1/runs/run_58e11b7d96c348a893439574c27651b0/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.002701,
+  "tool_cost_usd": 0.005,
+  "frames_fee_usd": 0.001155,
+  "total_cost_usd": 0.008857,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 7013,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 239,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.002701,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "mpp.firecrawl.post.v1-scrape",
+   "title": "Scrape content from a URL",
+   "capability": "scrape",
+   "paid": true
+  },
+  {
+   "id": "bazaar.twitter-use-x402atlas-com-search",
+   "title": "Search Twitter/X with structured filters or raw advanced-search syntax. Returns ",
+   "capability": "twitter",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "mpp.firecrawl.post.v1-scrape",
+   "amount": "0",
+   "currency": "0x20c0000000000000000000006a37DA5C996874BE",
+   "network": "tempo",
+   "tx_hash": "",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The scraped URL returned a 'Not Found' error page instead of the requested content.; class adjudicated seller_error\u2192negative_result: The seller processed the request and returned a standard Not Found message, indicating the requested URL does not exist."
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0xb52f4cd34f2d35e7ea48a2dc0c139198f4bcaf093362a89f6324abf8d7968b33",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xa1b6ecc006239d9e9b8593ced8c827fbcaa34a8d862835d7bd36f7b3d984f081",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search query returned zero tweets.; class adjudicated seller_error\u2192negative_result: The seller processed the search successfully and returned zero matching tweets because none exist for the query.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x251965b6c3e2e303a6c8222e683c60d992bba283bd56d6b45c00f75c49ef8175",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x0a105b31c5db4b941095b41789ecaedc7a04f5d9174d95a9a77419ea5768b81b",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search returned zero tweets for the specified query.; class adjudicated seller_error\u2192negative_result: The seller processed the request successfully and returned zero matching tweets because no such posts exist.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x60e7a569f926d7d2ecbfb881296e07c04173be0c496b5dddfeaae6d95e06a370",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x95288bce7bdd8851e6585853e802c13a8d5089cb795c3b74a401b519a0b5c712",
+   "delivered": true,
+   "outcome": "delivered",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
