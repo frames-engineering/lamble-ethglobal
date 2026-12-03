@@ -11,7 +11,6 @@ import { StatusBar } from "@/components/layout/status-bar";
 import { ThemeColor } from "@/components/layout/theme-color";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { NotFound, loadRelease } from "@/lib/lamble/service";
-import { SITE_URL } from "@/lib/links";
 
 // Self-hosted Geist and Geist Mono variable (https://vercel.com/font): no build-time fetch.
 const geist = localFont({
@@ -39,7 +38,7 @@ const description =
   "Research on the crypto trenches: coin pages with holder analysis and a bottoming test, evolving narratives, weekly market editions and launchpad economics. Public pages; structured research API for agents through Frames.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: new URL("https://lamble.fun"),
   title: {
     default: "LAMBLE — Trenches research, powered by Frames",
     template: "%s · LAMBLE",

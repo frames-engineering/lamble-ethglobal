@@ -18,10 +18,10 @@ const pages = {
   "/research": "Research",
 };
 
-async function get(path, contentType) {
+async function get(path, contentType, headers = {}) {
   const response = await fetch(new URL(path, origin), {
     cache: "no-store",
-    headers: bypass ? { "x-vercel-protection-bypass": bypass } : undefined,
+    headers: bypass ? { ...headers, "x-vercel-protection-bypass": bypass } : headers,
     redirect: "error",
     signal: AbortSignal.timeout(12_000),
   });
@@ -30,6 +30,24 @@ async function get(path, contentType) {
     throw new Error(`${path} returned HTTP ${response.status} with unexpected status or content type`);
   }
   return response;
+}
+
+async function checkMarketCard() {
+  const headers = { "user-agent": "Twitterbot/1.0" };
+  const html = await (await get("/market", "text/html", headers)).text();
+  const card = html.match(/<meta name="twitter:card" content="([^"]+)"/)?.[1];
+  const twitterImage = html.match(/<meta name="twitter:image" content="([^"]+)"/)?.[1];
+  const ogImage = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
+  if (card !== "summary_large_image" || !ogImage || twitterImage !== ogImage) {
+    throw new Error("/market did not emit a large X card with matching Open Graph and X images");
+  }
+  const image = new URL(ogImage);
+  if (image.origin !== "https://lamble.fun") {
+    throw new Error(`/market emitted a social image on ${image.origin} instead of https://lamble.fun`);
+  }
+  // Fetch the image path on the deployment under test, including before promotion.
+  const response = await get(`${image.pathname}${image.search}`, "image/png", headers);
+  await response.body?.cancel();
 }
 
 async function smoke() {
@@ -43,7 +61,8 @@ async function smoke() {
       throw new Error(`${path} did not render its expected heading or contained a server rendering error`);
     }
   }));
-  console.log(`Verified ${Object.keys(pages).length} pages and release health at ${origin.origin}`);
+  await checkMarketCard();
+  console.log(`Verified ${Object.keys(pages).length} pages, release health, and the market X card at ${origin.origin}`);
 }
 
 for (let attempt = 1; attempt <= 5; attempt++) {
