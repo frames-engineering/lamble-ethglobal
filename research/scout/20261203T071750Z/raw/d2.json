@@ -1,0 +1,98 @@
+{
+ "run_id": "run_fe3878e3e7af43beaea5357b97870a90",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 0,
+  "budget_credits": 10,
+  "balance_credits": 37838,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 41,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 1,
+  "delivered": 0,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "mpp.codex.post.graphql",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 162,
+     "stored_chars": 162,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "seller_error",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "mpp.codex.post.graphql",
+     "amount": "0",
+     "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+     "currency": "USDC.e",
+     "network": "tempo",
+     "tx_hash": "",
+     "delivered": false,
+     "outcome": "seller_error",
+     "reason": "upstream error: problem+json 402 (verification-failed); class confirmed by adjudicator",
+     "payment_rejected": true
+    },
+    "body": {
+     "type": "https://ietf.org/payment/problems/verification-failed",
+     "title": "Payment Verification Failed",
+     "status": 402,
+     "detail": "An internal payment error occurred."
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_fe3878e3e7af43beaea5357b97870a90/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.000214,
+  "tool_cost_usd": 0,
+  "frames_fee_usd": 3.2e-05,
+  "total_cost_usd": 0.000246,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 1754,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 77,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.000214,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "mpp.codex.post.graphql",
+   "title": "Codex \u2014 POST /graphql",
+   "capability": "graphql",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "mpp.codex.post.graphql",
+   "amount": "0",
+   "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+   "currency": "USDC.e",
+   "network": "tempo",
+   "tx_hash": "",
+   "delivered": false,
+   "outcome": "seller_error",
+   "reason": "upstream error: problem+json 402 (verification-failed); class confirmed by adjudicator",
+   "payment_rejected": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
