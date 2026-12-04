@@ -1,0 +1,155 @@
+{
+ "run_id": "run_0de6966fc2cd4a6ea09a659a9f8b336a",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 0,
+  "budget_credits": 22,
+  "balance_credits": 30714,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 33,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 2,
+  "delivered": 0,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 170,
+     "stored_chars": 170,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x7609227b7c3b694dc0cbd88da80214af7f4cd42b29a10c60e7ce4999934c856d",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x10ee0915332a9e0ba224e33a03aea59c12e62ec7a8541add311394274e60c153",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The seller returned zero tweets (tweet_count: 0, tweets: []) for the query 'post $QI', so no real data was produced for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the search and honestly returned zero matching tweets (tweet_count 0, empty tweets array), so the tool worked and the answer is simply no results.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-04T13:20:17.143043806Z",
+     "query": "post $QI",
+     "type": "top",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 166,
+     "stored_chars": 166,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0xc80e38e2b083a515be9aa04513c888eb2b76223a38c193742246fe04277288d2",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x0a7401a0236ad242e99b1c5b3b08e66d9f6ad6b896c5b203174a7837c996e720",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for $SUZY returned zero tweets (tweet_count 0, empty tweets list), so there is no data produced for the requested query.; class adjudicated seller_error\u2192negative_result: The seller processed the $SUZY search and honestly returned zero matching tweets (tweet_count 0, empty tweets list), an answer rather than a failure or invalid request.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-04T13:20:25.71482511Z",
+     "query": "$SUZY",
+     "type": "top",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_0de6966fc2cd4a6ea09a659a9f8b336a/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.000847,
+  "tool_cost_usd": 0,
+  "frames_fee_usd": 0.000127,
+  "total_cost_usd": 0.000974,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 6733,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 348,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.000847,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.twitter-use-x402atlas-com-search",
+   "title": "Search Twitter/X with structured filters or raw advanced-search syntax. Returns ",
+   "capability": "twitter",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x7609227b7c3b694dc0cbd88da80214af7f4cd42b29a10c60e7ce4999934c856d",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x10ee0915332a9e0ba224e33a03aea59c12e62ec7a8541add311394274e60c153",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The seller returned zero tweets (tweet_count: 0, tweets: []) for the query 'post $QI', so no real data was produced for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the search and honestly returned zero matching tweets (tweet_count 0, empty tweets array), so the tool worked and the answer is simply no results.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0xc80e38e2b083a515be9aa04513c888eb2b76223a38c193742246fe04277288d2",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x0a7401a0236ad242e99b1c5b3b08e66d9f6ad6b896c5b203174a7837c996e720",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for $SUZY returned zero tweets (tweet_count 0, empty tweets list), so there is no data produced for the requested query.; class adjudicated seller_error\u2192negative_result: The seller processed the $SUZY search and honestly returned zero matching tweets (tweet_count 0, empty tweets list), an answer rather than a failure or invalid request.",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
