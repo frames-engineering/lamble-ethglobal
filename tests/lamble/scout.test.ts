@@ -12,7 +12,7 @@ import path from "node:path";
 import test from "node:test";
 
 import { compileBlocklist, scrubBlocked } from "../../src/lib/lamble/blocked.ts";
-import { SPOTTED_STALE_SECONDS, loadSpotted, mergeTracked, parseSpotted, type SpottedLead } from "../../src/lib/lamble/site/spotted.ts";
+import { LIVE_SPOTTED_REVALIDATE, LIVE_SPOTTED_URL, SPOTTED_STALE_SECONDS, loadLiveSpotted, loadSpotted, mergeTracked, parseSpotted, type SpottedLead } from "../../src/lib/lamble/site/spotted.ts";
 
 const repo = process.cwd();
 const SCOUT = path.join(repo, "scripts/frames-refresh/scout.py");
@@ -400,4 +400,40 @@ test("the loader rejects malformed files, merges a tracked narrative's themes an
   assert.equal(merged.combinedVolume24Usd, 1_300_000);
   assert.equal(p.stale, false);
   assert.deepEqual(mergeTracked([] as SpottedLead[]), []);
+});
+
+test("the deployed site reads the scout's latest finds from main, and its own copy when that read fails", async () => {
+  const root = mkdtempSync(path.join(os.tmpdir(), "lamble-live-"));
+  const generatedAt = "2026-12-04T12:18:00Z";
+  const now = Date.parse(generatedAt) / 1000 + 60;
+  const doc = (scoutRun: string) => ({
+    schema: "lamble-spotted-v1",
+    generatedAt,
+    scoutRun,
+    rules: { newCoinHours: 24, memberBar: { minVolume24Usd: 50000, minMcapUsd: 100000 }, newNarrative: { minConstituents: 3, minCombinedVolume24Usd: 500000 } },
+    coins: [],
+    leads: [],
+    seen: { memory: true },
+  });
+  mkdirSync(path.join(root, "live"));
+  writeFileSync(path.join(root, "live", "spotted.json"), JSON.stringify(doc("deployed")));
+  const asked: { url: string; init: RequestInit }[] = [];
+  const answer = (respond: () => Response | Promise<Response>) => (async (url: string, init: RequestInit) => (asked.push({ url, init }), respond())) as unknown as typeof fetch;
+  process.env.LAMBLE_LIVE_DIR = path.join(root, "live");
+  try {
+    const live = await loadLiveSpotted({ now, live: true, fetch: answer(() => Response.json(doc("from-main"))) });
+    assert.equal(live?.scoutRun, "from-main");
+    assert.equal(asked[0]!.url, LIVE_SPOTTED_URL);
+    assert.equal(asked[0]!.init.next?.revalidate, LIVE_SPOTTED_REVALIDATE, "kept by the page for its revalidate window");
+
+    for (const respond of [() => new Response("not found", { status: 404 }), () => Promise.reject(new TypeError("fetch failed")), () => Response.json({ schema: "other" })]) {
+      assert.equal((await loadLiveSpotted({ now, live: true, fetch: answer(respond) }))?.scoutRun, "deployed");
+    }
+    const before = asked.length;
+    assert.equal((await loadLiveSpotted({ now, live: false, fetch: answer(() => Response.json(doc("from-main"))) }))?.scoutRun, "deployed", "off Vercel, the file");
+    assert.equal(asked.length, before, "and main isn't asked");
+  } finally {
+    delete process.env.LAMBLE_LIVE_DIR;
+    rmSync(root, { recursive: true, force: true });
+  }
 });

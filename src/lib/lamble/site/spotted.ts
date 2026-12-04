@@ -204,16 +204,47 @@ export function parseSpotted(raw: unknown, now: number): Spotted | null {
   };
 }
 
+/** A spotted.json document as the site shows it: the scout's memory dropped, the blocklist applied. */
+function published(doc: unknown, now: number): Spotted | null {
+  if (!isObj(doc)) return null;
+  delete doc.seen; // first-spotted memory for the scout, not published content
+  return parseSpotted(scrubBlocked(doc), now);
+}
+
 /** What the scout last published, with the blocklist applied; null when there is no usable file. */
 export function loadSpotted(now: number = Date.now() / 1000): Spotted | null {
   const file = spottedPath();
   if (!existsSync(file)) return null;
   try {
-    const doc = JSON.parse(readFileSync(file, "utf8")) as Obj;
-    delete doc.seen; // first-spotted memory for the scout, not published content
-    return parseSpotted(scrubBlocked(doc), now);
+    return published(JSON.parse(readFileSync(file, "utf8")), now);
   } catch (err) {
     console.warn(`spotted: ${file} is not usable (${(err as Error).message}); the Live Monitor section is hidden.`);
     return null;
+  }
+}
+
+/**
+ * Where every scout run lands: data/live/spotted.json on main. The deployed site reads it from here, so a scout
+ * commit needs no build (the project's Ignored Build Step skips commits that touch only research/ and data/live/).
+ */
+export const LIVE_SPOTTED_URL = "https://raw.githubusercontent.com/frames-engineering/lamble-ethglobal/main/data/live/spotted.json";
+/** Seconds the home page keeps a read. raw.githubusercontent.com caches up to 5 minutes too, so a run shows within ~10. */
+export const LIVE_SPOTTED_REVALIDATE = 300;
+
+/**
+ * The scout's latest finds from main; the deployed copy when that read fails or isn't a spotted document. Only on
+ * Vercel: tests, CI's smoke test and local runs read the file (LAMBLE_LIVE_DIR or data/live), as before.
+ */
+export async function loadLiveSpotted({ now = Date.now() / 1000, live = !!process.env.VERCEL && !process.env.LAMBLE_LIVE_DIR, fetch: get = fetch }: { now?: number; live?: boolean; fetch?: typeof fetch } = {}): Promise<Spotted | null> {
+  if (!live) return loadSpotted(now);
+  try {
+    const res = await get(LIVE_SPOTTED_URL, { next: { revalidate: LIVE_SPOTTED_REVALIDATE }, signal: AbortSignal.timeout(5_000) } as RequestInit);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const spotted = published(await res.json(), now);
+    if (spotted) return spotted;
+    throw new Error("not a spotted document");
+  } catch (err) {
+    console.warn(`spotted: ${LIVE_SPOTTED_URL} is not usable (${(err as Error).message}); showing the deployed copy.`);
+    return loadSpotted(now);
   }
 }

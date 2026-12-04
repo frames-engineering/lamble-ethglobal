@@ -22,7 +22,11 @@ import { InfoTip } from "@/components/ui/info-tip";
 import type { ChainId } from "@/lib/data/types";
 import { compactUsd } from "@/lib/format";
 import { getTrenchIndex, loadRelease } from "@/lib/lamble/service";
-import { loadSpotted } from "@/lib/lamble/site/spotted";
+import { loadLiveSpotted } from "@/lib/lamble/site/spotted";
+
+// The Live Monitor's data changes hourly without a deploy, so the page is regenerated this often. A literal, as
+// Next.js reads it statically: keep it equal to LIVE_SPOTTED_REVALIDATE.
+export const revalidate = 300;
 
 const SECTIONS = [
   ["overview", "Overview"],
@@ -36,13 +40,13 @@ const SECTIONS = [
 const DAY = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "short", day: "numeric" });
 const HOTTEST = "text-high underline-offset-4 decoration-med/50 hover:underline";
 
-export default function OverviewPage() {
+export default async function OverviewPage() {
   const { data: release } = loadRelease();
   const { fees, stats, featured, tokens, research } = overviewData();
   const lastDay = fees.days[fees.days.length - 1];
   const trench = getTrenchIndex();
-  // The hourly scout's file; read at build, so each scout commit that deploys refreshes it. Hidden when absent.
-  const spotted = loadSpotted();
+  // The hourly scout's file, read from main so a scout commit shows without a deploy. Hidden when absent.
+  const spotted = await loadLiveSpotted();
   const sections = spotted ? SECTIONS : SECTIONS.filter(([id]) => id !== "spotted");
   const launchpadNames = Object.fromEntries(release.launchpads.map((l) => [l.slug, l.name]));
 
