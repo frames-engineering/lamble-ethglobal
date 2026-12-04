@@ -18,7 +18,7 @@ function subscribe(onChange: () => void) {
 }
 const second = () => Math.floor(Date.now() / 1000) * 1000;
 
-/** How long after the expected scan the section still says a scan is under way: runs land at about :17 and deploy 4–8 minutes later. */
+/** How long after the expected scan the section still says a scan is under way: runs land at about :17 and show on the page up to ~10 minutes later (main is read every 5 minutes, through a 5-minute CDN). */
 const SCANNING_MS = 15 * 60_000;
 const SCAN_TIME = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
 
