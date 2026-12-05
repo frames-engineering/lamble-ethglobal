@@ -2,12 +2,12 @@
 import type { Launchpad, Narrative } from '../types';
 
 export const SNAPSHOT = {
-  "runId": "20261204T065813Z",
-  "collectedAt": "2026-12-04T06:58:13Z",
-  "financialEnd": "2026-12-04T00:00:00Z",
-  "chartEnd": "2026-12-04T05:00:00+00:00",
-  "narrativeRun": "research/lamble/20261204T065813Z",
-  "activityPath": "research/lamble/20261204T065813Z/landing-metrics.json",
+  "runId": "20261205T065826Z",
+  "collectedAt": "2026-12-05T06:58:26Z",
+  "financialEnd": "2026-12-05T00:00:00Z",
+  "chartEnd": "2026-12-05T05:00:00+00:00",
+  "narrativeRun": "research/lamble/20261205T065826Z",
+  "activityPath": "research/lamble/20261205T065826Z/landing-metrics.json",
   "enrichmentPath": "research/lamble/20260926T175634Z/launchpad-enrichment.json"
 };
 export const LAUNCHPADS: Launchpad[] = [
@@ -35,32 +35,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 1109396,
-        "revenue": 855578,
-        "supplySide": 253818,
-        "change": 7.796156286528541
+        "fees": 929964,
+        "revenue": 697579,
+        "supplySide": 232385,
+        "change": -16.173845948606267
       },
       "d7": {
-        "fees": 7883570,
-        "revenue": 5974895,
-        "supplySide": 1908674,
-        "change": -4.394677000948223
+        "fees": 7616179,
+        "revenue": 5770468,
+        "supplySide": 1845710,
+        "change": -8.452157820635597
       },
       "d30": {
-        "fees": 37164362,
-        "revenue": 26814753,
-        "supplySide": 10349607,
-        "change": -34.8204670719413
+        "fees": 36358874,
+        "revenue": 26273413,
+        "supplySide": 10085459,
+        "change": -35.26819071357831
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 1735452
-        },
         {
           "time": 1793836800,
           "value": 1390165
@@ -176,19 +172,23 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 1109396
+        },
+        {
+          "time": 1796342400,
+          "value": 929964
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "pump.fun:0",
         "pump-mayhem:0"
       ],
-      "indexedCreated24": 40525,
-      "indexedCompleted24": 902,
-      "indexed7dAvg": 38402.28571428572,
-      "indexed7dCompletionRate": 2.0117850127968575,
+      "indexedCreated24": 41326,
+      "indexedCompleted24": 810,
+      "indexed7dAvg": 38961.142857142855,
+      "indexed7dCompletionRate": 2.0082279780587253,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
     "hasBondingCurve": true,
@@ -196,7 +196,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "solana"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -263,10 +263,6 @@ export const LAUNCHPADS: Launchpad[] = [
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 86429
-        },
         {
           "time": 1793836800,
           "value": 64166
@@ -381,19 +377,23 @@ export const LAUNCHPADS: Launchpad[] = [
         },
         {
           "time": 1796256000,
+          "value": 264602
+        },
+        {
+          "time": 1796342400,
           "value": null
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "stonkfun:0"
       ],
-      "indexedCreated24": 719,
-      "indexedCompleted24": 18,
-      "indexed7dAvg": 496.42857142857144,
-      "indexed7dCompletionRate": 2.158273381294964,
+      "indexedCreated24": 512,
+      "indexedCompleted24": 11,
+      "indexed7dAvg": 550.8571428571429,
+      "indexed7dCompletionRate": 2.204356846473029,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
     "hasBondingCurve": null,
@@ -401,7 +401,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "solana"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -447,32 +447,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 99493,
-        "revenue": 14147,
-        "supplySide": 85346,
-        "change": 6.515571638099928
+        "fees": 57852,
+        "revenue": 9265,
+        "supplySide": 48586,
+        "change": -41.85319570221021
       },
       "d7": {
-        "fees": 787686,
-        "revenue": 103145,
-        "supplySide": 684543,
-        "change": -4.449132239074292
+        "fees": 689325,
+        "revenue": 93102,
+        "supplySide": 596229,
+        "change": -20.967457154518897
       },
       "d30": {
-        "fees": 4072508,
-        "revenue": 578100,
-        "supplySide": 3494397,
-        "change": -66.67316971617134
+        "fees": 3843727,
+        "revenue": 545412,
+        "supplySide": 3298306,
+        "change": -66.96765135093769
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 286633
-        },
         {
           "time": 1793836800,
           "value": 247728
@@ -588,18 +584,22 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 99493
+        },
+        {
+          "time": 1796342400,
+          "value": 57852
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "pons:0"
       ],
-      "indexedCreated24": 405,
-      "indexedCompleted24": 1,
-      "indexed7dAvg": 464.57142857142856,
-      "indexed7dCompletionRate": 0.922509225092251,
+      "indexedCreated24": 503,
+      "indexedCompleted24": 0,
+      "indexed7dAvg": 453.7142857142857,
+      "indexed7dCompletionRate": 0.6926952141057935,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
     "hasBondingCurve": null,
@@ -607,7 +607,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "robinhood"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "Pons V2 ONLY; Pons V1 separately retained in provider-financials.json",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -658,32 +658,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 509464,
-        "revenue": 132000,
-        "supplySide": 377462,
-        "change": -18.038974055370637
+        "fees": 497237,
+        "revenue": 107615,
+        "supplySide": 389623,
+        "change": -2.3999733052777037
       },
       "d7": {
-        "fees": 4146094,
-        "revenue": 1179613,
-        "supplySide": 2966488,
-        "change": 38.40137022929176
+        "fees": 3986017,
+        "revenue": 1064955,
+        "supplySide": 2921071,
+        "change": 20.170752685967667
       },
       "d30": {
-        "fees": 14260150,
-        "revenue": 3852256,
-        "supplySide": 10407910,
-        "change": -41.26679598544239
+        "fees": 14253829,
+        "revenue": 3853850,
+        "supplySide": 10399994,
+        "change": -38.80396946928014
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 503558
-        },
         {
           "time": 1793836800,
           "value": 409223
@@ -799,18 +795,22 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 509464
+        },
+        {
+          "time": 1796342400,
+          "value": 497237
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "flap:0"
       ],
-      "indexedCreated24": 6829,
-      "indexedCompleted24": 23,
-      "indexed7dAvg": 9890.57142857143,
-      "indexed7dCompletionRate": 0.38275991564838086,
+      "indexedCreated24": 4934,
+      "indexedCompleted24": 28,
+      "indexed7dAvg": 8980.42857142857,
+      "indexed7dCompletionRate": 0.37860108489890715,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
     "hasBondingCurve": true,
@@ -821,7 +821,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "robinhood"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -870,32 +870,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 128384,
-        "revenue": 23305,
-        "supplySide": 105079,
-        "change": -19.222323591405292
+        "fees": 51280,
+        "revenue": 8388,
+        "supplySide": 42892,
+        "change": -60.057328015952145
       },
       "d7": {
-        "fees": 565388,
-        "revenue": 93556,
-        "supplySide": 471830,
-        "change": 48.61345487617035
+        "fees": 559473,
+        "revenue": 94133,
+        "supplySide": 465338,
+        "change": 47.358093497230485
       },
       "d30": {
-        "fees": 2737370,
-        "revenue": 487677,
-        "supplySide": 2249692,
-        "change": -11.035819736198523
+        "fees": 2665847,
+        "revenue": 474215,
+        "supplySide": 2191632,
+        "change": -9.976500019079594
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 122803
-        },
         {
           "time": 1793836800,
           "value": 112142
@@ -1011,18 +1007,22 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 128384
+        },
+        {
+          "time": 1796342400,
+          "value": 51280
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "launchlab:0"
       ],
-      "indexedCreated24": 561,
-      "indexedCompleted24": 8,
-      "indexed7dAvg": 585,
-      "indexed7dCompletionRate": 1.514041514041514,
+      "indexedCreated24": 462,
+      "indexedCompleted24": 4,
+      "indexed7dAvg": 571.1428571428571,
+      "indexed7dCompletionRate": 1.2756378189094548,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
     "hasBondingCurve": true,
@@ -1030,7 +1030,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "solana"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -1076,32 +1076,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 112958,
-        "revenue": 66563,
-        "supplySide": 46395,
-        "change": -13.22270876546055
+        "fees": 45985,
+        "revenue": 26829,
+        "supplySide": 19156,
+        "change": -59.29017865047186
       },
       "d7": {
-        "fees": 487391,
-        "revenue": 280008,
-        "supplySide": 207376,
-        "change": 54.14838874955326
+        "fees": 483976,
+        "revenue": 279970,
+        "supplySide": 204000,
+        "change": 52.148257596001194
       },
       "d30": {
-        "fees": 2269687,
-        "revenue": 1191697,
-        "supplySide": 1077969,
-        "change": -12.61854428598543
+        "fees": 2215223,
+        "revenue": 1165776,
+        "supplySide": 1049427,
+        "change": -11.644201690995637
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 100449
-        },
         {
           "time": 1793836800,
           "value": 94821
@@ -1217,18 +1213,22 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 112958
+        },
+        {
+          "time": 1796342400,
+          "value": 45985
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "bonk:0"
       ],
-      "indexedCreated24": 75,
-      "indexedCompleted24": 2,
-      "indexed7dAvg": 196.28571428571428,
-      "indexed7dCompletionRate": 1.7467248908296944,
+      "indexedCreated24": 90,
+      "indexedCompleted24": 1,
+      "indexed7dAvg": 205.57142857142858,
+      "indexed7dCompletionRate": 1.7373175816539264,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
     "hasBondingCurve": null,
@@ -1236,7 +1236,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "solana"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "Provider-declared deployment support; official current chain confirmation remains incomplete",
       "additionalSupportedChains": [],
@@ -1281,32 +1281,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 44313,
-        "revenue": 44313,
+        "fees": 17854,
+        "revenue": 17854,
         "supplySide": null,
-        "change": -13.540670790002537
+        "change": -59.70934037415657
       },
       "d7": {
-        "fees": 187793,
-        "revenue": 187793,
+        "fees": 189031,
+        "revenue": 189031,
         "supplySide": null,
-        "change": 68.56632497352028
+        "change": 68.81083784314777
       },
       "d30": {
-        "fees": 795510,
-        "revenue": 795510,
+        "fees": 778232,
+        "revenue": 778232,
         "supplySide": null,
-        "change": -19.820311059013726
+        "change": -18.26041107587857
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 35132
-        },
         {
           "time": 1793836800,
           "value": 32191
@@ -1422,6 +1418,10 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 44313
+        },
+        {
+          "time": 1796342400,
+          "value": 17854
         }
       ]
     },
@@ -1430,7 +1430,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "solana"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "Provider-declared deployment support; official current chain confirmation remains incomplete",
       "additionalSupportedChains": [],
@@ -1446,7 +1446,7 @@ export const LAUNCHPADS: Launchpad[] = [
         "ProtocolRevenue": "Graphite Protocol's portion of the joint venture fees with Letsbonk.fun minus the GP bought back and burned. Negative on burn days, as one burn covers weeks of buybacks.",
         "HoldersRevenue": "GP that Graphite bought back on Jupiter and burned, valued at the GP price when burned. Buybacks are counted on the day of the burn, which can be weeks after the purchase."
       },
-      "deliveryDisputed": true,
+      "deliveryDisputed": false,
       "configurationVariants": []
     }
   },
@@ -1474,32 +1474,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 394,
-        "revenue": 98.59,
-        "supplySide": 293,
-        "change": 6.486486486486487
+        "fees": 549,
+        "revenue": 139,
+        "supplySide": 410,
+        "change": 39.34010152284264
       },
       "d7": {
-        "fees": 2530,
-        "revenue": 636.6800000000001,
-        "supplySide": 1892,
-        "change": -72.31038634124987
+        "fees": 2641,
+        "revenue": 665.6800000000001,
+        "supplySide": 1974,
+        "change": -69.32636469221835
       },
       "d30": {
-        "fees": 48037,
-        "revenue": 12496.58,
-        "supplySide": 35539,
-        "change": -86.63180626596686
+        "fees": 46861,
+        "revenue": 12186.58,
+        "supplySide": 34675,
+        "change": -86.50001872556673
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 1725
-        },
         {
           "time": 1793836800,
           "value": 3675
@@ -1615,17 +1611,21 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 394
+        },
+        {
+          "time": 1796342400,
+          "value": 549
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "genius:0"
       ],
-      "indexedCreated24": 2,
+      "indexedCreated24": 5,
       "indexedCompleted24": 0,
-      "indexed7dAvg": 1,
+      "indexed7dAvg": 1.5714285714285714,
       "indexed7dCompletionRate": 0,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
@@ -1634,7 +1634,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "bsc"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -1651,7 +1651,7 @@ export const LAUNCHPADS: Launchpad[] = [
         "ProtocolRevenue": "The same protocol-retained portion as Revenue. Genius.fun has no protocol token receiving these fees.",
         "SupplySideRevenue": "Creator-selected destination allocations (Foundation or creator), creator shares and accrued funding for buybacks of individual launched meme tokens, calculated from immutable per-launch policies with contract integer rounding."
       },
-      "deliveryDisputed": true,
+      "deliveryDisputed": false,
       "configurationVariants": []
     }
   },
@@ -1679,32 +1679,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 3093,
-        "revenue": 355,
-        "supplySide": 2737,
-        "change": -16.988727858293075
+        "fees": 1853,
+        "revenue": 243,
+        "supplySide": 1614,
+        "change": -40.09052699644358
       },
       "d7": {
-        "fees": 14172,
-        "revenue": 1764.54,
-        "supplySide": 12405,
-        "change": 52.53471101065547
+        "fees": 13637,
+        "revenue": 1715.54,
+        "supplySide": 11923,
+        "change": 34.32821118991332
       },
       "d30": {
-        "fees": 97186,
-        "revenue": 10807.79,
-        "supplySide": 86386,
-        "change": -70.77868581359408
+        "fees": 92057,
+        "revenue": 10292.79,
+        "supplySide": 81777,
+        "change": -70.39196703964699
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 6982
-        },
         {
           "time": 1793836800,
           "value": 16293
@@ -1820,15 +1816,19 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 3093
+        },
+        {
+          "time": 1796342400,
+          "value": 1853
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "argus:0"
       ],
-      "indexedCreated24": 2,
+      "indexedCreated24": 0,
       "indexedCompleted24": null,
       "indexed7dAvg": 1,
       "indexed7dCompletionRate": null,
@@ -1839,7 +1839,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "arc"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "Provider-declared deployment support; official current chain confirmation remains incomplete",
       "additionalSupportedChains": [],
@@ -1884,32 +1884,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 44382,
-        "revenue": 8015,
-        "supplySide": 36367,
-        "change": 269.51128132545165
+        "fees": 18962,
+        "revenue": 3545,
+        "supplySide": 15417,
+        "change": -57.27547203821369
       },
       "d7": {
-        "fees": 126606,
-        "revenue": 22952,
-        "supplySide": 103652,
-        "change": 9.493293204991827
+        "fees": 135952,
+        "revenue": 24686,
+        "supplySide": 111264,
+        "change": 27.865768782212857
       },
       "d30": {
-        "fees": 806629,
-        "revenue": 148331,
-        "supplySide": 658294,
-        "change": -67.18413731882967
+        "fees": 791693,
+        "revenue": 145696,
+        "supplySide": 645993,
+        "change": -65.42642646183488
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 33898
-        },
         {
           "time": 1793836800,
           "value": 23058
@@ -2025,18 +2021,22 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 44382
+        },
+        {
+          "time": 1796342400,
+          "value": 18962
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "meteoradbc:0"
       ],
-      "indexedCreated24": 1996,
-      "indexedCompleted24": 1753,
-      "indexed7dAvg": 1868.2857142857142,
-      "indexed7dCompletionRate": 87.81159198654228,
+      "indexedCreated24": 1887,
+      "indexedCompleted24": 1635,
+      "indexed7dAvg": 1932.142857142857,
+      "indexed7dCompletionRate": 88,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
     "hasBondingCurve": true,
@@ -2044,7 +2044,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "solana"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -2093,32 +2093,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 20534,
-        "revenue": 20534,
+        "fees": 14671,
+        "revenue": 14671,
         "supplySide": null,
-        "change": 29.90447270196748
+        "change": -28.55264439466251
       },
       "d7": {
-        "fees": 118633,
-        "revenue": 118633,
+        "fees": 112992,
+        "revenue": 112992,
         "supplySide": null,
-        "change": -18.255171368328213
+        "change": -22.209141417270793
       },
       "d30": {
-        "fees": 647559,
-        "revenue": 647559,
+        "fees": 641875,
+        "revenue": 641875,
         "supplySide": null,
-        "change": -25.271163067122885
+        "change": -24.065510392156167
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 20355
-        },
         {
           "time": 1793836800,
           "value": 24043
@@ -2234,6 +2230,10 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 20534
+        },
+        {
+          "time": 1796342400,
+          "value": 14671
         }
       ]
     },
@@ -2245,7 +2245,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "arbitrum"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "Official 2025-04-25 supported listing chains; verified subset, not all current trading/transfer networks",
       "additionalSupportedChains": [],
@@ -2298,32 +2298,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 3010,
-        "revenue": 1535,
-        "supplySide": 1474,
-        "change": -71.39598973676708
+        "fees": 4500,
+        "revenue": 2256,
+        "supplySide": 2239,
+        "change": 49.501661129568106
       },
       "d7": {
-        "fees": 21453,
-        "revenue": 11199,
-        "supplySide": 10247,
-        "change": -52.361601492239025
+        "fees": 24459,
+        "revenue": 12715,
+        "supplySide": 11733,
+        "change": -44.166457415481545
       },
       "d30": {
-        "fees": 139969,
-        "revenue": 70429,
-        "supplySide": 69535,
-        "change": -57.95969243707575
+        "fees": 140471,
+        "revenue": 70638,
+        "supplySide": 69819,
+        "change": -56.885475846278034
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 3998
-        },
         {
           "time": 1793836800,
           "value": 6043
@@ -2439,17 +2435,21 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 3010
+        },
+        {
+          "time": 1796342400,
+          "value": 4500
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "o1.exchange:0"
       ],
-      "indexedCreated24": 95,
+      "indexedCreated24": 79,
       "indexedCompleted24": null,
-      "indexed7dAvg": 90.42857142857143,
+      "indexed7dAvg": 92.42857142857143,
       "indexed7dCompletionRate": null,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
@@ -2463,7 +2463,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "xlayer"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -2474,12 +2474,12 @@ export const LAUNCHPADS: Launchpad[] = [
       "additionalMetricChains": [],
       "sourceUrl": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/o1-launchpad",
       "methodology": {
-        "Fees": "Quote-denominated swap fees from Hook Trade events plus token-launch payment events across configured suites. Legacy launch-token-denominated swap fees are excluded because reliable historical USD valuation is unavailable. Crypto uses token balances; Stocks use the event-time factory tick reference price under the documented $4,000 opening-cap convention, with historical DefiLlama prices only when that reference is unavailable.",
-        "Revenue": "Actual platform and protocol-owned fixed-component swap credits, plus token-launch fees. Includes anti-snipe surcharges, referral fallback and rounding retained by the protocol. Claims do not count again.",
+        "Fees": "Quote-denominated swap fees from Hook Trade events plus token-launch payment events across configured suites, including Tax v2. Launch-token-denominated legacy fees and Tax token burns are excluded. Crypto uses token balances; Stocks use the event-time factory tick reference price under the documented $4,000 opening-cap convention, with historical DefiLlama prices only when that reference is unavailable.",
+        "Revenue": "Actual protocol swap credits plus token-launch fees. Includes protocol-owned fixed components, anti-snipe surcharges, referral fallback, rounding retained by the protocol and Tax dividends redirected when no holder qualifies. Claims do not count again.",
         "ProtocolRevenue": "Swap and launch fees retained by the protocol treasury.",
-        "SupplySideRevenue": "Actual swap credits allocated to creators and referrers, including amounts still unclaimed."
+        "SupplySideRevenue": "Actual swap credits allocated to creators, referrers, eligible holders and integrators, including amounts still unclaimed."
       },
-      "deliveryDisputed": true,
+      "deliveryDisputed": false,
       "configurationVariants": []
     }
   },
@@ -2509,32 +2509,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 7306,
-        "revenue": 1751,
-        "supplySide": 5555,
-        "change": 121.12590799031477
+        "fees": 6262,
+        "revenue": 1356,
+        "supplySide": 4908,
+        "change": -14.289624965781549
       },
       "d7": {
-        "fees": 66365,
-        "revenue": 16160,
-        "supplySide": 50201,
-        "change": 17.9319046095888
+        "fees": 62388,
+        "revenue": 15234,
+        "supplySide": 47152,
+        "change": -2.6191739768363873
       },
       "d30": {
-        "fees": 430880,
-        "revenue": 78582,
-        "supplySide": 352289,
-        "change": -52.22138195172905
+        "fees": 350310,
+        "revenue": 65466,
+        "supplySide": 284837,
+        "change": -64.18892740567789
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 86832
-        },
         {
           "time": 1793836800,
           "value": 44246
@@ -2650,18 +2646,22 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 7306
+        },
+        {
+          "time": 1796342400,
+          "value": 6262
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "clanker:0",
         "clanker-v4:0"
       ],
-      "indexedCreated24": 90,
+      "indexedCreated24": 53,
       "indexedCompleted24": null,
-      "indexed7dAvg": 168,
+      "indexed7dAvg": 133.71428571428572,
       "indexed7dCompletionRate": null,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
@@ -2675,7 +2675,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "robinhood"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -2723,29 +2723,25 @@ export const LAUNCHPADS: Launchpad[] = [
         "fees": 0,
         "revenue": 0,
         "supplySide": 0,
-        "change": -100
+        "change": null
       },
       "d7": {
         "fees": 0.37,
         "revenue": 0.29000000000000004,
         "supplySide": 0.07,
-        "change": 146.66666666666669
+        "change": 208.33333333333334
       },
       "d30": {
-        "fees": 67.25,
-        "revenue": 11.219999999999999,
-        "supplySide": 55.9,
-        "change": -99.75038166550549
+        "fees": 53.230000000000004,
+        "revenue": 9.11,
+        "supplySide": 43.9,
+        "change": -99.77581846475869
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 14.02
-        },
         {
           "time": 1793836800,
           "value": 27.01
@@ -2861,6 +2857,10 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 0
+        },
+        {
+          "time": 1796342400,
+          "value": 0
         }
       ]
     },
@@ -2869,7 +2869,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "robinhood"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "Nightshades ONLY; not all StonkBrokers products. Matches baseline 7d fee figure and faction-token description.",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -2915,32 +2915,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 1155,
-        "revenue": 580,
-        "supplySide": 575,
-        "change": -49.585333915320824
+        "fees": 1119,
+        "revenue": 559,
+        "supplySide": 559,
+        "change": -3.116883116883117
       },
       "d7": {
-        "fees": 8432,
-        "revenue": 4214,
-        "supplySide": 4216,
-        "change": -47.37564750670911
+        "fees": 8814,
+        "revenue": 4405,
+        "supplySide": 4407,
+        "change": -35.47584187408492
       },
       "d30": {
-        "fees": 355042,
-        "revenue": 177517,
-        "supplySide": 177517,
-        "change": 130.28954674000468
+        "fees": 348725,
+        "revenue": 174366,
+        "supplySide": 174350,
+        "change": 119.74126958121715
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 7436
-        },
         {
           "time": 1793836800,
           "value": 14881
@@ -3056,18 +3052,22 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 1155
+        },
+        {
+          "time": 1796342400,
+          "value": 1119
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "bags:0"
       ],
-      "indexedCreated24": 118,
-      "indexedCompleted24": 0,
-      "indexed7dAvg": 68.14285714285714,
-      "indexed7dCompletionRate": 1.0482180293501049,
+      "indexedCreated24": 24,
+      "indexedCompleted24": 1,
+      "indexed7dAvg": 64.85714285714286,
+      "indexed7dCompletionRate": 1.1013215859030836,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
     "hasBondingCurve": null,
@@ -3076,7 +3076,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "robinhood"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -3125,32 +3125,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 1961,
-        "revenue": 1685,
-        "supplySide": 274,
-        "change": -27.018980275400075
+        "fees": 1189,
+        "revenue": 1020,
+        "supplySide": 168,
+        "change": -39.3676695563488
       },
       "d7": {
-        "fees": 14977,
-        "revenue": 12873,
-        "supplySide": 2096,
-        "change": -3.9935897435897436
+        "fees": 13850,
+        "revenue": 11900,
+        "supplySide": 1940,
+        "change": -12.158305321240565
       },
       "d30": {
-        "fees": 71915,
-        "revenue": 61843,
-        "supplySide": 10073,
-        "change": -44.50146627565982
+        "fees": 69003,
+        "revenue": 59334,
+        "supplySide": 9667,
+        "change": -45.87787756382603
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 4101
-        },
         {
           "time": 1793836800,
           "value": 2866
@@ -3266,6 +3262,10 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 1961
+        },
+        {
+          "time": 1796342400,
+          "value": 1189
         }
       ]
     },
@@ -3274,7 +3274,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "solana"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "Nine chains advertised on homepage; seven fit current ChainId, Stable and Ink retained separately",
       "additionalSupportedChains": [
@@ -3323,32 +3323,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 101,
-        "revenue": 93.89,
-        "supplySide": 8.3,
-        "change": 25.21696007934541
+        "fees": 159,
+        "revenue": 152,
+        "supplySide": 22,
+        "change": 57.42574257425743
       },
       "d7": {
-        "fees": 914.66,
-        "revenue": 780.68,
-        "supplySide": 153.76000000000002,
-        "change": -28.041853512705526
+        "fees": 925.66,
+        "revenue": 813.68,
+        "supplySide": 145.9,
+        "change": -29.236296919195777
       },
       "d30": {
-        "fees": 7135.28,
-        "revenue": 5474.35,
-        "supplySide": 1823.76,
-        "change": -60.71313731967845
+        "fees": 6969.28,
+        "revenue": 5411.35,
+        "supplySide": 1726.76,
+        "change": -59.682517644336464
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 325
-        },
         {
           "time": 1793836800,
           "value": 234
@@ -3464,6 +3460,10 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 101
+        },
+        {
+          "time": 1796342400,
+          "value": 159
         }
       ]
     },
@@ -3473,7 +3473,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "robinhood"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -3520,32 +3520,28 @@ export const LAUNCHPADS: Launchpad[] = [
     "routingNotes": [],
     "metrics": {
       "h24": {
-        "fees": 2810,
-        "revenue": 2784,
-        "supplySide": 26.3,
-        "change": -5.799530673818304
+        "fees": 2155,
+        "revenue": 1941,
+        "supplySide": 212,
+        "change": -23.309608540925268
       },
       "d7": {
-        "fees": 33242,
-        "revenue": 31930,
-        "supplySide": 1311.68,
-        "change": -29.37152084307143
+        "fees": 24855,
+        "revenue": 23471,
+        "supplySide": 1381.68,
+        "change": -53.045301696452185
       },
       "d30": {
-        "fees": 200275,
-        "revenue": 184251,
-        "supplySide": 16023.75,
-        "change": 5.614120203133487
+        "fees": 200823,
+        "revenue": 184748,
+        "supplySide": 16073.75,
+        "change": 13.220726942657564
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 1607
-        },
         {
           "time": 1793836800,
           "value": 17201
@@ -3661,19 +3657,23 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 2810
+        },
+        {
+          "time": 1796342400,
+          "value": 2155
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "four.meme:0",
         "four.meme-fair:0"
       ],
-      "indexedCreated24": 1273,
-      "indexedCompleted24": 1,
-      "indexed7dAvg": 1820,
-      "indexed7dCompletionRate": 0.03924646781789639,
+      "indexedCreated24": 1053,
+      "indexedCompleted24": 0,
+      "indexed7dAvg": 1648.4285714285713,
+      "indexed7dCompletionRate": 0.025998786723286246,
       "coverage": "Provider-reported indexed activity, beta. Exact window cutoffs, creation-event completeness and finality are not independently established."
     },
     "hasBondingCurve": null,
@@ -3681,7 +3681,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "bsc"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -3740,17 +3740,13 @@ export const LAUNCHPADS: Launchpad[] = [
         "fees": 19.6,
         "revenue": 19.6,
         "supplySide": 0,
-        "change": -97.98115053818819
+        "change": -97.82909674918314
       },
       "launched24h": null,
       "launched7dAvg": null,
       "graduated24h": null,
       "graduationRate7d": null,
       "history30d": [
-        {
-          "time": 1793750400,
-          "value": 0
-        },
         {
           "time": 1793836800,
           "value": 10
@@ -3866,11 +3862,15 @@ export const LAUNCHPADS: Launchpad[] = [
         {
           "time": 1796256000,
           "value": 0
+        },
+        {
+          "time": 1796342400,
+          "value": 0
         }
       ]
     },
     "activityObservation": {
-      "sourceAsOf": 1796367729,
+      "sourceAsOf": 1796454129,
       "providerIds": [
         "foci:0"
       ],
@@ -3885,7 +3885,7 @@ export const LAUNCHPADS: Launchpad[] = [
       "arc"
     ],
     "provenance": {
-      "financialAnchor": "2026-12-04T00:00:00Z",
+      "financialAnchor": "2026-12-05T00:00:00Z",
       "scope": "all activity captured by mapped DefiLlama adapter",
       "supportedChainCoverage": "verified subset; not an exhaustive live network availability guarantee",
       "additionalSupportedChains": [],
@@ -3918,8 +3918,8 @@ export const NARRATIVES: Narrative[] = [
     "status": null,
     "mindshare": null,
     "change24h": null,
-    "volume24hUsd": 16619067.539826926,
-    "volume7dUsd": 69900803.81686401,
+    "volume24hUsd": 9017966.793101287,
+    "volume7dUsd": 77168879.69284348,
     "launches24h": null,
     "launches7d": null,
     "startedAt": null,
@@ -3930,100 +3930,100 @@ export const NARRATIVES: Narrative[] = [
         "color": "#34d399",
         "points": [
           {
-            "time": 1796274000,
-            "value": 1295508.4507664922
+            "time": 1796360400,
+            "value": 122158.6356442693
           },
           {
-            "time": 1796277600,
-            "value": 1268014.243515674
+            "time": 1796364000,
+            "value": 265650.5505582366
           },
           {
-            "time": 1796281200,
-            "value": 1020058.1725696945
+            "time": 1796367600,
+            "value": 180183.9112898174
           },
           {
-            "time": 1796284800,
-            "value": 1270236.8983125356
+            "time": 1796371200,
+            "value": 394917.2321806026
           },
           {
-            "time": 1796288400,
-            "value": 901898.2113021304
+            "time": 1796374800,
+            "value": 143430.861219752
           },
           {
-            "time": 1796292000,
-            "value": 702544.0614893469
+            "time": 1796378400,
+            "value": 218702.498945144
           },
           {
-            "time": 1796295600,
-            "value": 647426.7892573972
+            "time": 1796382000,
+            "value": 127739.15054627
           },
           {
-            "time": 1796299200,
-            "value": 860789.02502557
+            "time": 1796385600,
+            "value": 144754.717453595
           },
           {
-            "time": 1796302800,
-            "value": 806546.4370398669
+            "time": 1796389200,
+            "value": 352587.36118310905
           },
           {
-            "time": 1796306400,
-            "value": 772031.395281211
+            "time": 1796392800,
+            "value": 302860.04691515997
           },
           {
-            "time": 1796310000,
-            "value": 821649.0734526835
+            "time": 1796396400,
+            "value": 523415.242476727
           },
           {
-            "time": 1796313600,
-            "value": 705395.3288623147
+            "time": 1796400000,
+            "value": 398319.21559854003
           },
           {
-            "time": 1796317200,
-            "value": 205966.7454452865
+            "time": 1796403600,
+            "value": 272317.087403928
           },
           {
-            "time": 1796320800,
-            "value": 1222974.5324008393
+            "time": 1796407200,
+            "value": 579721.83266621
           },
           {
-            "time": 1796324400,
-            "value": 1105169.6327326
+            "time": 1796410800,
+            "value": 377091.366148386
           },
           {
-            "time": 1796328000,
-            "value": 728739.6180327244
+            "time": 1796414400,
+            "value": 568023.3812448101
           },
           {
-            "time": 1796331600,
-            "value": 318908.8676722335
+            "time": 1796418000,
+            "value": 788090.18663394
           },
           {
-            "time": 1796335200,
-            "value": 332448.0147110219
+            "time": 1796421600,
+            "value": 997186.6141664099
           },
           {
-            "time": 1796338800,
-            "value": 253271.4435684485
+            "time": 1796425200,
+            "value": 889291.246700761
           },
           {
-            "time": 1796342400,
-            "value": 310975.57111283747
+            "time": 1796428800,
+            "value": 283837.69098701
           },
           {
-            "time": 1796346000,
-            "value": 226087.5172653507
+            "time": 1796432400,
+            "value": 208991.287112607
           },
           {
-            "time": 1796349600,
-            "value": 273770.87409255083
+            "time": 1796436000,
+            "value": 242593.802831434
           },
           {
-            "time": 1796353200,
-            "value": 354873.6379267603
+            "time": 1796439600,
+            "value": 238055.276827868
           },
           {
-            "time": 1796356800,
-            "value": 213782.9979913564
+            "time": 1796443200,
+            "value": 398047.5963667
           }
         ]
       }
@@ -4039,7 +4039,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "stonkfun",
         "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
         "explorerUrl": "https://solscan.io/token/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-        "measuredVolumeShare": 98.89935268945402
+        "measuredVolumeShare": 98.02490149460805
       },
       {
         "id": "solana:4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
@@ -4051,19 +4051,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "stonkfun",
         "address": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
         "explorerUrl": "https://solscan.io/token/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
-        "measuredVolumeShare": 0.4763994490014361
-      },
-      {
-        "id": "solana:3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
-        "name": "Basket",
-        "symbol": "BASKET",
-        "share": null,
-        "change24h": null,
-        "color": "#a78bfa",
-        "launchpadSlug": "launchlab",
-        "address": "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
-        "explorerUrl": "https://solscan.io/token/3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
-        "measuredVolumeShare": 0.34931722072484744
+        "measuredVolumeShare": 0.678323189921952
       },
       {
         "id": "solana:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
@@ -4071,11 +4059,23 @@ export const NARRATIVES: Narrative[] = [
         "symbol": "OTC",
         "share": null,
         "change24h": null,
-        "color": "#f59e0b",
+        "color": "#a78bfa",
         "launchpadSlug": "pump.fun",
         "address": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
         "explorerUrl": "https://solscan.io/token/MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
-        "measuredVolumeShare": 0.2619572815046661
+        "measuredVolumeShare": 0.6090537521447393
+      },
+      {
+        "id": "solana:3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
+        "name": "Basket",
+        "symbol": "BASKET",
+        "share": null,
+        "change24h": null,
+        "color": "#f59e0b",
+        "launchpadSlug": "launchlab",
+        "address": "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
+        "explorerUrl": "https://solscan.io/token/3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
+        "measuredVolumeShare": 0.546672277202854
       },
       {
         "id": "bsc:0x080baeead90789c6f94f01435dd01fc75f517777",
@@ -4087,7 +4087,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "flap-sh",
         "address": "0x080baeead90789c6f94f01435dd01fc75f517777",
         "explorerUrl": "https://bscscan.com/token/0x080baeead90789c6f94f01435dd01fc75f517777",
-        "measuredVolumeShare": 0.012973359315038041
+        "measuredVolumeShare": 0.14104928612241605
       }
     ],
     "topLaunchpads": null,
@@ -4107,8 +4107,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "STONK",
         "launchpadSlug": "stonkfun",
         "chain": "solana",
-        "mcapUsd": 41730820,
-        "change24h": -10.8827565857113,
+        "mcapUsd": 33246779,
+        "change24h": -20.22778015518988,
         "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
       },
       {
@@ -4116,35 +4116,35 @@ export const NARRATIVES: Narrative[] = [
         "name": "GTA VI",
         "launchpadSlug": "stonkfun",
         "chain": "solana",
-        "mcapUsd": 1058091,
-        "change24h": -9.20615188686326,
+        "mcapUsd": 990233,
+        "change24h": -6.756398890417479,
         "address": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz"
-      },
-      {
-        "symbol": "BASKET",
-        "name": "Basket",
-        "launchpadSlug": "launchlab",
-        "chain": "solana",
-        "mcapUsd": 79952,
-        "change24h": -41.429609742655046,
-        "address": "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f"
       },
       {
         "symbol": "OTC",
         "name": "OTC",
         "launchpadSlug": "pump.fun",
         "chain": "solana",
-        "mcapUsd": 892119,
-        "change24h": 5.752559318697395,
+        "mcapUsd": 677952,
+        "change24h": -23.972146033031848,
         "address": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump"
+      },
+      {
+        "symbol": "BASKET",
+        "name": "Basket",
+        "launchpadSlug": "launchlab",
+        "chain": "solana",
+        "mcapUsd": 46345,
+        "change24h": -43.5712535783213,
+        "address": "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f"
       },
       {
         "symbol": "牛起来",
         "name": "牛起来",
         "launchpadSlug": "flap-sh",
         "chain": "bsc",
-        "mcapUsd": 822912,
-        "change24h": -8.876986827852313,
+        "mcapUsd": 2911,
+        "change24h": -99.64560889191183,
         "address": "0x080baeead90789c6f94f01435dd01fc75f517777"
       }
     ],
@@ -4155,102 +4155,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Volume",
         "color": "#34d399",
         "points": [
-          {
-            "time": 1795755600,
-            "value": 35266.2884637147
-          },
-          {
-            "time": 1795759200,
-            "value": 61684.395463761204
-          },
-          {
-            "time": 1795762800,
-            "value": 64108.08746172613
-          },
-          {
-            "time": 1795766400,
-            "value": 77947.49941088
-          },
-          {
-            "time": 1795770000,
-            "value": 68885.4734537886
-          },
-          {
-            "time": 1795773600,
-            "value": 76587.350374321
-          },
-          {
-            "time": 1795777200,
-            "value": 81127.959236761
-          },
-          {
-            "time": 1795780800,
-            "value": 108687.02493465999
-          },
-          {
-            "time": 1795784400,
-            "value": 74042.515945993
-          },
-          {
-            "time": 1795788000,
-            "value": 151167.95771307798
-          },
-          {
-            "time": 1795791600,
-            "value": 151861.641960404
-          },
-          {
-            "time": 1795795200,
-            "value": 55803.685663637
-          },
-          {
-            "time": 1795798800,
-            "value": 64023.046071805
-          },
-          {
-            "time": 1795802400,
-            "value": 53304.05110675
-          },
-          {
-            "time": 1795806000,
-            "value": 105304.99405683
-          },
-          {
-            "time": 1795809600,
-            "value": 66136.28201417299
-          },
-          {
-            "time": 1795813200,
-            "value": 61979.64986196
-          },
-          {
-            "time": 1795816800,
-            "value": 148994.01593872
-          },
-          {
-            "time": 1795820400,
-            "value": 45065.49528981
-          },
-          {
-            "time": 1795824000,
-            "value": 47731.052922637
-          },
-          {
-            "time": 1795827600,
-            "value": 51240.80609875
-          },
-          {
-            "time": 1795831200,
-            "value": 36979.242591259004
-          },
-          {
-            "time": 1795834800,
-            "value": 35027.599719605
-          },
-          {
-            "time": 1795838400,
-            "value": 26934.801366786
-          },
           {
             "time": 1795842000,
             "value": 58084.537491056
@@ -4826,6 +4730,102 @@ export const NARRATIVES: Narrative[] = [
           {
             "time": 1796356800,
             "value": 213782.9979913564
+          },
+          {
+            "time": 1796360400,
+            "value": 122158.6356442693
+          },
+          {
+            "time": 1796364000,
+            "value": 265650.5505582366
+          },
+          {
+            "time": 1796367600,
+            "value": 180183.9112898174
+          },
+          {
+            "time": 1796371200,
+            "value": 394917.2321806026
+          },
+          {
+            "time": 1796374800,
+            "value": 143430.861219752
+          },
+          {
+            "time": 1796378400,
+            "value": 218702.498945144
+          },
+          {
+            "time": 1796382000,
+            "value": 127739.15054627
+          },
+          {
+            "time": 1796385600,
+            "value": 144754.717453595
+          },
+          {
+            "time": 1796389200,
+            "value": 352587.36118310905
+          },
+          {
+            "time": 1796392800,
+            "value": 302860.04691515997
+          },
+          {
+            "time": 1796396400,
+            "value": 523415.242476727
+          },
+          {
+            "time": 1796400000,
+            "value": 398319.21559854003
+          },
+          {
+            "time": 1796403600,
+            "value": 272317.087403928
+          },
+          {
+            "time": 1796407200,
+            "value": 579721.83266621
+          },
+          {
+            "time": 1796410800,
+            "value": 377091.366148386
+          },
+          {
+            "time": 1796414400,
+            "value": 568023.3812448101
+          },
+          {
+            "time": 1796418000,
+            "value": 788090.18663394
+          },
+          {
+            "time": 1796421600,
+            "value": 997186.6141664099
+          },
+          {
+            "time": 1796425200,
+            "value": 889291.246700761
+          },
+          {
+            "time": 1796428800,
+            "value": 283837.69098701
+          },
+          {
+            "time": 1796432400,
+            "value": 208991.287112607
+          },
+          {
+            "time": 1796436000,
+            "value": 242593.802831434
+          },
+          {
+            "time": 1796439600,
+            "value": 238055.276827868
+          },
+          {
+            "time": 1796443200,
+            "value": 398047.5963667
           }
         ]
       }
@@ -4836,10 +4836,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Daily volume",
         "color": "#34d399",
         "points": [
-          {
-            "time": 1793750400,
-            "value": 18885890.804367997
-          },
           {
             "time": 1793836800,
             "value": 15363363.932423
@@ -4955,17 +4951,21 @@ export const NARRATIVES: Narrative[] = [
           {
             "time": 1796256000,
             "value": 25147233.25990762
+          },
+          {
+            "time": 1796342400,
+            "value": 9025931.736707602
           }
         ]
       }
     ],
-    "volume30dUsd": 278146858.65110296,
-    "volumeChange24h": -42.532750446032104,
+    "volume30dUsd": 268286899.5834426,
+    "volumeChange24h": -45.73722760624149,
     "volumeCaveat": null,
     "provenance": {
-      "chartAnchor": "2026-12-04T05:00:00+00:00",
+      "chartAnchor": "2026-12-05T05:00:00+00:00",
       "volumeScope": "Sum of 5 identified coins' trading volume across all their indexed pools on BNB Chain, Solana, attributed to launch origin; not all-market coverage. Current membership reconstructed retrospectively.",
-      "dailyEnd": "2026-12-04T00:00:00+00:00",
+      "dailyEnd": "2026-12-05T00:00:00+00:00",
       "dailyScope": "30 complete UTC days of the current constituents' all-pool volume (Codex daily token bars). Membership is today's, applied to past days.",
       "sources": [
         {
@@ -5000,8 +5000,8 @@ export const NARRATIVES: Narrative[] = [
     "status": null,
     "mindshare": null,
     "change24h": null,
-    "volume24hUsd": 2754537.7453122856,
-    "volume7dUsd": 13400912.79835,
+    "volume24hUsd": 2790230.8773598527,
+    "volume7dUsd": 15655560.54644054,
     "launches24h": null,
     "launches7d": null,
     "startedAt": null,
@@ -5012,100 +5012,100 @@ export const NARRATIVES: Narrative[] = [
         "color": "#ef6f6c",
         "points": [
           {
-            "time": 1796274000,
-            "value": 124111.22782949649
+            "time": 1796360400,
+            "value": 183253.02101537978
           },
           {
-            "time": 1796277600,
-            "value": 188218.4448805433
+            "time": 1796364000,
+            "value": 67621.9972129696
           },
           {
-            "time": 1796281200,
-            "value": 185105.69196212798
+            "time": 1796367600,
+            "value": 48067.8496639884
           },
           {
-            "time": 1796284800,
-            "value": 212232.10773031702
+            "time": 1796371200,
+            "value": 168056.02668296982
           },
           {
-            "time": 1796288400,
-            "value": 358794.8305415075
+            "time": 1796374800,
+            "value": 50234.02014726615
           },
           {
-            "time": 1796292000,
-            "value": 215342.136866022
+            "time": 1796378400,
+            "value": 101975.30078288367
           },
           {
-            "time": 1796295600,
-            "value": 109472.9670318933
+            "time": 1796382000,
+            "value": 58557.8174848956
           },
           {
-            "time": 1796299200,
-            "value": 177001.28801933982
+            "time": 1796385600,
+            "value": 57360.6564014345
           },
           {
-            "time": 1796302800,
-            "value": 141407.84864590218
+            "time": 1796389200,
+            "value": 79810.7029930517
           },
           {
-            "time": 1796306400,
-            "value": 166154.7705591078
+            "time": 1796392800,
+            "value": 95325.5927312548
           },
           {
-            "time": 1796310000,
-            "value": 198030.4731231771
+            "time": 1796396400,
+            "value": 170493.1735052167
           },
           {
-            "time": 1796313600,
-            "value": 151657.9016593729
+            "time": 1796400000,
+            "value": 50218.5563879915
           },
           {
-            "time": 1796317200,
-            "value": 111218.7129337154
+            "time": 1796403600,
+            "value": 28060.1380556037
           },
           {
-            "time": 1796320800,
-            "value": 81118.1177573994
+            "time": 1796407200,
+            "value": 102995.53337695175
           },
           {
-            "time": 1796324400,
-            "value": 37824.3895969195
+            "time": 1796410800,
+            "value": 64006.190425939
           },
           {
-            "time": 1796328000,
-            "value": 59048.5793586644
+            "time": 1796414400,
+            "value": 379783.0206051565
           },
           {
-            "time": 1796331600,
-            "value": 42590.25003055125
+            "time": 1796418000,
+            "value": 205386.56235961083
           },
           {
-            "time": 1796335200,
-            "value": 29539.99595367096
+            "time": 1796421600,
+            "value": 202563.81820547782
           },
           {
-            "time": 1796338800,
-            "value": 27566.45666433855
+            "time": 1796425200,
+            "value": 221021.537521075
           },
           {
-            "time": 1796342400,
-            "value": 28957.713847153154
+            "time": 1796428800,
+            "value": 100614.951291797
           },
           {
-            "time": 1796346000,
-            "value": 16880.248384295
+            "time": 1796432400,
+            "value": 113748.3595135842
           },
           {
-            "time": 1796349600,
-            "value": 30288.1688341558
+            "time": 1796436000,
+            "value": 88420.73645846831
           },
           {
-            "time": 1796353200,
-            "value": 42782.329713304396
+            "time": 1796439600,
+            "value": 75107.3640626555
           },
           {
-            "time": 1796356800,
-            "value": 19193.09338931023
+            "time": 1796443200,
+            "value": 77547.95047423101
           }
         ]
       }
@@ -5121,7 +5121,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "stonkfun",
         "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
         "explorerUrl": "https://solscan.io/token/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-        "measuredVolumeShare": 87.17110248888157
+        "measuredVolumeShare": 93.13392799928702
       },
       {
         "id": "bsc:0xa17df9706f3be0ae1bd3c90003f279d124577777",
@@ -5133,7 +5133,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "flap-sh",
         "address": "0xa17df9706f3be0ae1bd3c90003f279d124577777",
         "explorerUrl": "https://bscscan.com/token/0xa17df9706f3be0ae1bd3c90003f279d124577777",
-        "measuredVolumeShare": 10.678282386269071
+        "measuredVolumeShare": 4.804306026262664
       },
       {
         "id": "bsc:0x0f2e80fdb44efd6c91936a6e9f90b7bc4d007777",
@@ -5145,7 +5145,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "flap-sh",
         "address": "0x0f2e80fdb44efd6c91936a6e9f90b7bc4d007777",
         "explorerUrl": "https://bscscan.com/token/0x0f2e80fdb44efd6c91936a6e9f90b7bc4d007777",
-        "measuredVolumeShare": 1.1771750234059273
+        "measuredVolumeShare": 1.109849501485951
       },
       {
         "id": "solana:9aqmJjCnnMQv42TXLk921ceUkN35nea2QP969n1caqjj",
@@ -5157,7 +5157,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "pump.fun",
         "address": "9aqmJjCnnMQv42TXLk921ceUkN35nea2QP969n1caqjj",
         "explorerUrl": "https://solscan.io/token/9aqmJjCnnMQv42TXLk921ceUkN35nea2QP969n1caqjj",
-        "measuredVolumeShare": 0.320599324520793
+        "measuredVolumeShare": 0.36046099040155244
       },
       {
         "id": "solana:68AGsjomsgTtiTaDhF6XGCeVJDnFeh415ngYYgVxGzns",
@@ -5169,7 +5169,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "stonkfun",
         "address": "68AGsjomsgTtiTaDhF6XGCeVJDnFeh415ngYYgVxGzns",
         "explorerUrl": "https://solscan.io/token/68AGsjomsgTtiTaDhF6XGCeVJDnFeh415ngYYgVxGzns",
-        "measuredVolumeShare": 0.3072766030680342
+        "measuredVolumeShare": 0.23682009938277604
       },
       {
         "id": "bsc:0xd1cab9922357fc7ae7a9861b29191b84bdb47777",
@@ -5181,7 +5181,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "flap-sh",
         "address": "0xd1cab9922357fc7ae7a9861b29191b84bdb47777",
         "explorerUrl": "https://bscscan.com/token/0xd1cab9922357fc7ae7a9861b29191b84bdb47777",
-        "measuredVolumeShare": 0.2863637075580639
+        "measuredVolumeShare": 0.17955535166211778
       },
       {
         "id": "bsc:0x6556a6b7066a0bded4a231a5e5fd68a957dd7777",
@@ -5193,7 +5193,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "flap-sh",
         "address": "0x6556a6b7066a0bded4a231a5e5fd68a957dd7777",
         "explorerUrl": "https://bscscan.com/token/0x6556a6b7066a0bded4a231a5e5fd68a957dd7777",
-        "measuredVolumeShare": 0.059200466296537364
+        "measuredVolumeShare": 0.17508003151791196
       }
     ],
     "topLaunchpads": null,
@@ -5229,8 +5229,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "Super Inu",
         "launchpadSlug": "stonkfun",
         "chain": "solana",
-        "mcapUsd": 15233938,
-        "change24h": 4.269670166625534,
+        "mcapUsd": 12727145,
+        "change24h": -16.451635317221207,
         "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP"
       },
       {
@@ -5238,8 +5238,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "紧跟马斯克叙事，TeslaSI启航",
         "launchpadSlug": "flap-sh",
         "chain": "bsc",
-        "mcapUsd": 12718867,
-        "change24h": 11.265173546393244,
+        "mcapUsd": 11454307,
+        "change24h": -9.922927743872961,
         "address": "0xa17df9706f3be0ae1bd3c90003f279d124577777"
       },
       {
@@ -5247,8 +5247,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "SpaceX Super Intelligence",
         "launchpadSlug": "flap-sh",
         "chain": "bsc",
-        "mcapUsd": 119260,
-        "change24h": 2.0653615923534643,
+        "mcapUsd": 121411,
+        "change24h": 2.1915083985851496,
         "address": "0x0f2e80fdb44efd6c91936a6e9f90b7bc4d007777"
       },
       {
@@ -5256,8 +5256,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "Super Intelligence",
         "launchpadSlug": "pump.fun",
         "chain": "solana",
-        "mcapUsd": 129688,
-        "change24h": 7.060793184358014,
+        "mcapUsd": 103236,
+        "change24h": -20.396503798342195,
         "address": "9aqmJjCnnMQv42TXLk921ceUkN35nea2QP969n1caqjj"
       },
       {
@@ -5265,8 +5265,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "Superintelligence Owl",
         "launchpadSlug": "stonkfun",
         "chain": "solana",
-        "mcapUsd": 77731,
-        "change24h": -18.444885754151816,
+        "mcapUsd": 55544,
+        "change24h": -28.543878282777435,
         "address": "68AGsjomsgTtiTaDhF6XGCeVJDnFeh415ngYYgVxGzns"
       },
       {
@@ -5274,8 +5274,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "SpaceX Inu",
         "launchpadSlug": "flap-sh",
         "chain": "bsc",
-        "mcapUsd": 91951,
-        "change24h": -21.247509603246144,
+        "mcapUsd": 85908,
+        "change24h": -6.571680824372524,
         "address": "0xd1cab9922357fc7ae7a9861b29191b84bdb47777"
       },
       {
@@ -5283,8 +5283,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "Apple Super Intelligence",
         "launchpadSlug": "flap-sh",
         "chain": "bsc",
-        "mcapUsd": 54960,
-        "change24h": -16.953748945358956,
+        "mcapUsd": 54522,
+        "change24h": -0.7390821275202473,
         "address": "0x6556a6b7066a0bded4a231a5e5fd68a957dd7777"
       }
     ],
@@ -5295,102 +5295,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Volume",
         "color": "#ef6f6c",
         "points": [
-          {
-            "time": 1795755600,
-            "value": 13285.51357761
-          },
-          {
-            "time": 1795759200,
-            "value": 25133.90029335
-          },
-          {
-            "time": 1795762800,
-            "value": 36916.308901173004
-          },
-          {
-            "time": 1795766400,
-            "value": 28035.242306757464
-          },
-          {
-            "time": 1795770000,
-            "value": 20646.6663419401
-          },
-          {
-            "time": 1795773600,
-            "value": 29111.91700117633
-          },
-          {
-            "time": 1795777200,
-            "value": 35354.77196986117
-          },
-          {
-            "time": 1795780800,
-            "value": 14441.124396424
-          },
-          {
-            "time": 1795784400,
-            "value": 20295.938201394354
-          },
-          {
-            "time": 1795788000,
-            "value": 32745.8100430971
-          },
-          {
-            "time": 1795791600,
-            "value": 32881.207168636
-          },
-          {
-            "time": 1795795200,
-            "value": 20251.777134036998
-          },
-          {
-            "time": 1795798800,
-            "value": 35858.254478215
-          },
-          {
-            "time": 1795802400,
-            "value": 19477.08044240923
-          },
-          {
-            "time": 1795806000,
-            "value": 29566.95724622293
-          },
-          {
-            "time": 1795809600,
-            "value": 15025.663767036589
-          },
-          {
-            "time": 1795813200,
-            "value": 11344.421915229
-          },
-          {
-            "time": 1795816800,
-            "value": 16100.486451579742
-          },
-          {
-            "time": 1795820400,
-            "value": 23306.05316413161
-          },
-          {
-            "time": 1795824000,
-            "value": 16509.4347657721
-          },
-          {
-            "time": 1795827600,
-            "value": 16997.096344541016
-          },
-          {
-            "time": 1795831200,
-            "value": 20345.627649315342
-          },
-          {
-            "time": 1795834800,
-            "value": 13308.352168366999
-          },
-          {
-            "time": 1795838400,
-            "value": 8643.5235410378
-          },
           {
             "time": 1795842000,
             "value": 11102.7100559008
@@ -5966,6 +5870,102 @@ export const NARRATIVES: Narrative[] = [
           {
             "time": 1796356800,
             "value": 19193.09338931023
+          },
+          {
+            "time": 1796360400,
+            "value": 183253.02101537978
+          },
+          {
+            "time": 1796364000,
+            "value": 67621.9972129696
+          },
+          {
+            "time": 1796367600,
+            "value": 48067.8496639884
+          },
+          {
+            "time": 1796371200,
+            "value": 168056.02668296982
+          },
+          {
+            "time": 1796374800,
+            "value": 50234.02014726615
+          },
+          {
+            "time": 1796378400,
+            "value": 101975.30078288367
+          },
+          {
+            "time": 1796382000,
+            "value": 58557.8174848956
+          },
+          {
+            "time": 1796385600,
+            "value": 57360.6564014345
+          },
+          {
+            "time": 1796389200,
+            "value": 79810.7029930517
+          },
+          {
+            "time": 1796392800,
+            "value": 95325.5927312548
+          },
+          {
+            "time": 1796396400,
+            "value": 170493.1735052167
+          },
+          {
+            "time": 1796400000,
+            "value": 50218.5563879915
+          },
+          {
+            "time": 1796403600,
+            "value": 28060.1380556037
+          },
+          {
+            "time": 1796407200,
+            "value": 102995.53337695175
+          },
+          {
+            "time": 1796410800,
+            "value": 64006.190425939
+          },
+          {
+            "time": 1796414400,
+            "value": 379783.0206051565
+          },
+          {
+            "time": 1796418000,
+            "value": 205386.56235961083
+          },
+          {
+            "time": 1796421600,
+            "value": 202563.81820547782
+          },
+          {
+            "time": 1796425200,
+            "value": 221021.537521075
+          },
+          {
+            "time": 1796428800,
+            "value": 100614.951291797
+          },
+          {
+            "time": 1796432400,
+            "value": 113748.3595135842
+          },
+          {
+            "time": 1796436000,
+            "value": 88420.73645846831
+          },
+          {
+            "time": 1796439600,
+            "value": 75107.3640626555
+          },
+          {
+            "time": 1796443200,
+            "value": 77547.95047423101
           }
         ]
       }
@@ -5976,10 +5976,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Daily volume",
         "color": "#ef6f6c",
         "points": [
-          {
-            "time": 1793750400,
-            "value": 1281346.605823838
-          },
           {
             "time": 1793836800,
             "value": 1381900.6803301128
@@ -6095,17 +6091,21 @@ export const NARRATIVES: Narrative[] = [
           {
             "time": 1796256000,
             "value": 3138317.93249801
+          },
+          {
+            "time": 1796342400,
+            "value": 2472893.0695686
           }
         ]
       }
     ],
-    "volume30dUsd": 32015695.851707447,
-    "volumeChange24h": -20.060420378918646,
+    "volume30dUsd": 33207242.315452207,
+    "volumeChange24h": 1.2957938989331392,
     "volumeCaveat": null,
     "provenance": {
-      "chartAnchor": "2026-12-04T05:00:00+00:00",
+      "chartAnchor": "2026-12-05T05:00:00+00:00",
       "volumeScope": "Sum of 7 identified coins' trading volume across all their indexed pools on BNB Chain, Solana, attributed to launch origin; not all-market coverage. Current membership reconstructed retrospectively.",
-      "dailyEnd": "2026-12-04T00:00:00+00:00",
+      "dailyEnd": "2026-12-05T00:00:00+00:00",
       "dailyScope": "30 complete UTC days of the current constituents' all-pool volume (Codex daily token bars). Membership is today's, applied to past days.",
       "sources": [
         {
@@ -6128,1037 +6128,6 @@ export const NARRATIVES: Narrative[] = [
     }
   },
   {
-    "id": "n-ansem-wallet-selloff",
-    "slug": "ansem-wallet-selloff-coins",
-    "title": "Ansem pump-wallet selloff coins",
-    "category": "culture",
-    "summary": "Coins tied to the sale of $ANSEM from the Pump.fun wallet of the trader Ansem (@blknoiz06). On 2026-11-24 at 09:39 UTC Lookonchain posted that Ansem \"appears to be dumping his holdings\" of $ANSEM, down 60% in an hour; at 10:50 UTC Coin Bureau reported that wallets linked to him sold 70.79 million ANSEM for $1.25M and sent the proceeds to an Arbitrum wallet. At 10:59 UTC Ansem posted that his \"pump wallet is hacked\", which he believes came from unauthorized access to his Bullpen profile. Other posts dispute the hack claim, citing on-chain links to wallets he had funded. Three Pump.fun coins are members: The Black Bull (ANSEM, 9cRCn9...), the coin that was sold, whose pool opened on 2026-06-16 and whose description says 65% of its supply was sent to Ansem's wallet; The White Bull (DUVAL), whose description says \"Euris has elected the new leader after Ansem is now gone!\" and whose pool opened at 10:11 UTC on 2026-11-24; and a second The Black Bull (ANSEM, DD23R2...), which copies the original's name and ticker and opened at 09:14 UTC that day, during the selling. The copy is archived from 2026-11-29 (under $1,000 of 24h volume on two consecutive observations; membership open). The hack is Ansem's claim and is not verified here; none of the new coins is shown to be connected to him. Measured: two collected coins across all their pools.",
-    "status": null,
-    "mindshare": null,
-    "change24h": null,
-    "volume24hUsd": 1834962.4460435,
-    "volume7dUsd": 6475874.380862031,
-    "launches24h": null,
-    "launches7d": null,
-    "startedAt": null,
-    "series": [
-      {
-        "id": "volume",
-        "label": "All pools: hourly USD volume",
-        "color": "#eab308",
-        "points": [
-          {
-            "time": 1796274000,
-            "value": 103147.20274981484
-          },
-          {
-            "time": 1796277600,
-            "value": 43473.3771209019
-          },
-          {
-            "time": 1796281200,
-            "value": 58244.952774996
-          },
-          {
-            "time": 1796284800,
-            "value": 25165.6384670287
-          },
-          {
-            "time": 1796288400,
-            "value": 69354.67509396253
-          },
-          {
-            "time": 1796292000,
-            "value": 46986.288056909
-          },
-          {
-            "time": 1796295600,
-            "value": 34853.184662401756
-          },
-          {
-            "time": 1796299200,
-            "value": 63088.99055901441
-          },
-          {
-            "time": 1796302800,
-            "value": 121118.0764381059
-          },
-          {
-            "time": 1796306400,
-            "value": 62115.957009332
-          },
-          {
-            "time": 1796310000,
-            "value": 66690.80475263101
-          },
-          {
-            "time": 1796313600,
-            "value": 12417.4456148606
-          },
-          {
-            "time": 1796317200,
-            "value": 108266.030753
-          },
-          {
-            "time": 1796320800,
-            "value": 24074.747146665002
-          },
-          {
-            "time": 1796324400,
-            "value": 24789.783678
-          },
-          {
-            "time": 1796328000,
-            "value": 257146.51724937893
-          },
-          {
-            "time": 1796331600,
-            "value": 380246.448454082
-          },
-          {
-            "time": 1796335200,
-            "value": 112691.275562487
-          },
-          {
-            "time": 1796338800,
-            "value": 56406.4573579091
-          },
-          {
-            "time": 1796342400,
-            "value": 42636.38552907529
-          },
-          {
-            "time": 1796346000,
-            "value": 32846.45945627
-          },
-          {
-            "time": 1796349600,
-            "value": 33177.683996509
-          },
-          {
-            "time": 1796353200,
-            "value": 18231.974843794
-          },
-          {
-            "time": 1796356800,
-            "value": 37792.088716371
-          }
-        ]
-      }
-    ],
-    "contenders": [
-      {
-        "id": "solana:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
-        "name": "The Black Bull",
-        "symbol": "ANSEM",
-        "share": null,
-        "change24h": null,
-        "color": "#4895ef",
-        "launchpadSlug": "pump.fun",
-        "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
-        "explorerUrl": "https://solscan.io/token/9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
-        "measuredVolumeShare": 99.6428909947106
-      },
-      {
-        "id": "solana:7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump",
-        "name": "The White Bull",
-        "symbol": "DUVAL",
-        "share": null,
-        "change24h": null,
-        "color": "#7c83ff",
-        "launchpadSlug": "pump.fun",
-        "address": "7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump",
-        "explorerUrl": "https://solscan.io/token/7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump",
-        "measuredVolumeShare": 0.35710900528939854
-      }
-    ],
-    "topLaunchpads": null,
-    "signals": [
-      {
-        "id": "x-2125182437063790806",
-        "source": "x",
-        "label": "Ansem's own post; claim not verification",
-        "title": "Ansem (2026-11-24): \"pump wallet is hacked\", believes it came from unauthorized access to his Bullpen profile",
-        "at": "2026-11-24T10:59:11Z",
-        "url": "https://x.com/blknoiz06/status/2125182437063790806"
-      },
-      {
-        "id": "x-2125180329988407327",
-        "source": "x",
-        "label": "Public post; claim not verification",
-        "title": "Coin Bureau (2026-11-24): wallets linked to @blknoiz06 sold 70.79M $ANSEM for $1.25M; proceeds sent to an Arbitrum wallet",
-        "at": "2026-11-24T10:50:49Z",
-        "url": "https://x.com/coinbureau/status/2125180329988407327"
-      },
-      {
-        "id": "x-2125173104934858817",
-        "source": "x",
-        "label": "Public post; claim not verification",
-        "title": "Hodl FM (2026-11-24): on-chain data suggests it is unlikely to be a hack; proceeds went to a wallet he previously funded",
-        "at": "2026-11-24T10:22:06Z",
-        "url": "https://x.com/Hodl_fm/status/2125173104934858817"
-      }
-    ],
-    "exampleTokens": [
-      {
-        "symbol": "ANSEM",
-        "name": "The Black Bull",
-        "launchpadSlug": "pump.fun",
-        "chain": "solana",
-        "mcapUsd": 16778919,
-        "change24h": 1.2398862923953295,
-        "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump"
-      },
-      {
-        "symbol": "DUVAL",
-        "name": "The White Bull",
-        "launchpadSlug": "pump.fun",
-        "chain": "solana",
-        "mcapUsd": 5408,
-        "change24h": -16.616961721462413,
-        "address": "7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump"
-      }
-    ],
-    "suggestedLaunchpads": [],
-    "extendedSeries": [
-      {
-        "id": "volume",
-        "label": "Volume",
-        "color": "#eab308",
-        "points": [
-          {
-            "time": 1795755600,
-            "value": 20716.480404857997
-          },
-          {
-            "time": 1795759200,
-            "value": 19344.65444013
-          },
-          {
-            "time": 1795762800,
-            "value": 19935.988048231
-          },
-          {
-            "time": 1795766400,
-            "value": 23777.653760775
-          },
-          {
-            "time": 1795770000,
-            "value": 18913.046194942002
-          },
-          {
-            "time": 1795773600,
-            "value": 24176.259076478
-          },
-          {
-            "time": 1795777200,
-            "value": 20373.858125143
-          },
-          {
-            "time": 1795780800,
-            "value": 52182.43511047
-          },
-          {
-            "time": 1795784400,
-            "value": 31012.976020893002
-          },
-          {
-            "time": 1795788000,
-            "value": 109567.26786249499
-          },
-          {
-            "time": 1795791600,
-            "value": 69814.04799115
-          },
-          {
-            "time": 1795795200,
-            "value": 18800.213542949
-          },
-          {
-            "time": 1795798800,
-            "value": 33374.308074513996
-          },
-          {
-            "time": 1795802400,
-            "value": 17316.6262202
-          },
-          {
-            "time": 1795806000,
-            "value": 19544.2579374119
-          },
-          {
-            "time": 1795809600,
-            "value": 19610.923249692998
-          },
-          {
-            "time": 1795813200,
-            "value": 13866.631520666
-          },
-          {
-            "time": 1795816800,
-            "value": 23779.567672118
-          },
-          {
-            "time": 1795820400,
-            "value": 20865.8348742684
-          },
-          {
-            "time": 1795824000,
-            "value": 29992.066607396
-          },
-          {
-            "time": 1795827600,
-            "value": 13264.034606707999
-          },
-          {
-            "time": 1795831200,
-            "value": 19229.86627055
-          },
-          {
-            "time": 1795834800,
-            "value": 6934.143538686
-          },
-          {
-            "time": 1795838400,
-            "value": 37580.492703346
-          },
-          {
-            "time": 1795842000,
-            "value": 6707.895541731
-          },
-          {
-            "time": 1795845600,
-            "value": 54145.520313198
-          },
-          {
-            "time": 1795849200,
-            "value": 35440.187939903
-          },
-          {
-            "time": 1795852800,
-            "value": 22529.479945016003
-          },
-          {
-            "time": 1795856400,
-            "value": 15063.9488817154
-          },
-          {
-            "time": 1795860000,
-            "value": 36095.982318828996
-          },
-          {
-            "time": 1795863600,
-            "value": 49206.915337285
-          },
-          {
-            "time": 1795867200,
-            "value": 16927.590818411
-          },
-          {
-            "time": 1795870800,
-            "value": 11928.061739974999
-          },
-          {
-            "time": 1795874400,
-            "value": 8722.444799745
-          },
-          {
-            "time": 1795878000,
-            "value": 14747.829359333
-          },
-          {
-            "time": 1795881600,
-            "value": 40611.678591919685
-          },
-          {
-            "time": 1795885200,
-            "value": 8990.252669376201
-          },
-          {
-            "time": 1795888800,
-            "value": 17138.238312632002
-          },
-          {
-            "time": 1795892400,
-            "value": 38568.779559286
-          },
-          {
-            "time": 1795896000,
-            "value": 27972.504795571
-          },
-          {
-            "time": 1795899600,
-            "value": 18342.805880813197
-          },
-          {
-            "time": 1795903200,
-            "value": 15764.7044445636
-          },
-          {
-            "time": 1795906800,
-            "value": 16383.615761586201
-          },
-          {
-            "time": 1795910400,
-            "value": 137313.10055428802
-          },
-          {
-            "time": 1795914000,
-            "value": 55311.4873044936
-          },
-          {
-            "time": 1795917600,
-            "value": 15813.1548123516
-          },
-          {
-            "time": 1795921200,
-            "value": 11169.327970247
-          },
-          {
-            "time": 1795924800,
-            "value": 115109.656083
-          },
-          {
-            "time": 1795928400,
-            "value": 17136.37625832056
-          },
-          {
-            "time": 1795932000,
-            "value": 13656.02366573523
-          },
-          {
-            "time": 1795935600,
-            "value": 18458.9036684803
-          },
-          {
-            "time": 1795939200,
-            "value": 15950.406298413
-          },
-          {
-            "time": 1795942800,
-            "value": 10742.30448323976
-          },
-          {
-            "time": 1795946400,
-            "value": 47552.4997845837
-          },
-          {
-            "time": 1795950000,
-            "value": 30929.94034568243
-          },
-          {
-            "time": 1795953600,
-            "value": 20422.9089591858
-          },
-          {
-            "time": 1795957200,
-            "value": 26325.162460724
-          },
-          {
-            "time": 1795960800,
-            "value": 20339.145151864
-          },
-          {
-            "time": 1795964400,
-            "value": 72018.7958888714
-          },
-          {
-            "time": 1795968000,
-            "value": 53116.848475278
-          },
-          {
-            "time": 1795971600,
-            "value": 12104.927947864
-          },
-          {
-            "time": 1795975200,
-            "value": 13692.160135131
-          },
-          {
-            "time": 1795978800,
-            "value": 35181.425572474
-          },
-          {
-            "time": 1795982400,
-            "value": 28822.606015595997
-          },
-          {
-            "time": 1795986000,
-            "value": 56838.380090262704
-          },
-          {
-            "time": 1795989600,
-            "value": 16888.712250416895
-          },
-          {
-            "time": 1795993200,
-            "value": 18846.67287285035
-          },
-          {
-            "time": 1795996800,
-            "value": 27996.7190603065
-          },
-          {
-            "time": 1796000400,
-            "value": 24411.541576265376
-          },
-          {
-            "time": 1796004000,
-            "value": 20435.36448319
-          },
-          {
-            "time": 1796007600,
-            "value": 13043.008102539
-          },
-          {
-            "time": 1796011200,
-            "value": 26410.07305374
-          },
-          {
-            "time": 1796014800,
-            "value": 14405.121928215
-          },
-          {
-            "time": 1796018400,
-            "value": 71044.3257212297
-          },
-          {
-            "time": 1796022000,
-            "value": 21473.6747611
-          },
-          {
-            "time": 1796025600,
-            "value": 12030.81476969937
-          },
-          {
-            "time": 1796029200,
-            "value": 10187.316454879001
-          },
-          {
-            "time": 1796032800,
-            "value": 60664.532879741004
-          },
-          {
-            "time": 1796036400,
-            "value": 16086.52266176205
-          },
-          {
-            "time": 1796040000,
-            "value": 17228.8604971143
-          },
-          {
-            "time": 1796043600,
-            "value": 41647.8772060983
-          },
-          {
-            "time": 1796047200,
-            "value": 20072.1335834659
-          },
-          {
-            "time": 1796050800,
-            "value": 29754.9061658989
-          },
-          {
-            "time": 1796054400,
-            "value": 13021.310810509
-          },
-          {
-            "time": 1796058000,
-            "value": 6456.3468542921
-          },
-          {
-            "time": 1796061600,
-            "value": 14392.69581151336
-          },
-          {
-            "time": 1796065200,
-            "value": 35362.142138561
-          },
-          {
-            "time": 1796068800,
-            "value": 20445.997090775818
-          },
-          {
-            "time": 1796072400,
-            "value": 57437.5165310599
-          },
-          {
-            "time": 1796076000,
-            "value": 16512.140676811698
-          },
-          {
-            "time": 1796079600,
-            "value": 31236.2674958
-          },
-          {
-            "time": 1796083200,
-            "value": 17009.110885420527
-          },
-          {
-            "time": 1796086800,
-            "value": 20817.031704863497
-          },
-          {
-            "time": 1796090400,
-            "value": 69988.48859846289
-          },
-          {
-            "time": 1796094000,
-            "value": 15788.488579802959
-          },
-          {
-            "time": 1796097600,
-            "value": 10993.0113071539
-          },
-          {
-            "time": 1796101200,
-            "value": 118676.0130774805
-          },
-          {
-            "time": 1796104800,
-            "value": 39875.174801701
-          },
-          {
-            "time": 1796108400,
-            "value": 11291.14245336288
-          },
-          {
-            "time": 1796112000,
-            "value": 38170.6266347231
-          },
-          {
-            "time": 1796115600,
-            "value": 15520.114330233999
-          },
-          {
-            "time": 1796119200,
-            "value": 31210.303783973002
-          },
-          {
-            "time": 1796122800,
-            "value": 14951.275490554
-          },
-          {
-            "time": 1796126400,
-            "value": 9657.6755012841
-          },
-          {
-            "time": 1796130000,
-            "value": 25929.97004817478
-          },
-          {
-            "time": 1796133600,
-            "value": 15523.97871346227
-          },
-          {
-            "time": 1796137200,
-            "value": 16183.542015213
-          },
-          {
-            "time": 1796140800,
-            "value": 14526.901010369
-          },
-          {
-            "time": 1796144400,
-            "value": 63372.62002552886
-          },
-          {
-            "time": 1796148000,
-            "value": 58426.55451433949
-          },
-          {
-            "time": 1796151600,
-            "value": 110555.08511577289
-          },
-          {
-            "time": 1796155200,
-            "value": 148332.838156951
-          },
-          {
-            "time": 1796158800,
-            "value": 69150.76326633553
-          },
-          {
-            "time": 1796162400,
-            "value": 155017.32819474
-          },
-          {
-            "time": 1796166000,
-            "value": 29069.390051200193
-          },
-          {
-            "time": 1796169600,
-            "value": 11185.414169689035
-          },
-          {
-            "time": 1796173200,
-            "value": 18206.593919547
-          },
-          {
-            "time": 1796176800,
-            "value": 13231.62800527408
-          },
-          {
-            "time": 1796180400,
-            "value": 22420.2053661746
-          },
-          {
-            "time": 1796184000,
-            "value": 56096.5060415457
-          },
-          {
-            "time": 1796187600,
-            "value": 21368.36170952614
-          },
-          {
-            "time": 1796191200,
-            "value": 23560.46663128662
-          },
-          {
-            "time": 1796194800,
-            "value": 31948.42237007694
-          },
-          {
-            "time": 1796198400,
-            "value": 54553.766379538
-          },
-          {
-            "time": 1796202000,
-            "value": 26637.2564930457
-          },
-          {
-            "time": 1796205600,
-            "value": 28635.862587468702
-          },
-          {
-            "time": 1796209200,
-            "value": 91159.221271
-          },
-          {
-            "time": 1796212800,
-            "value": 28604.72478577721
-          },
-          {
-            "time": 1796216400,
-            "value": 31631.8914881102
-          },
-          {
-            "time": 1796220000,
-            "value": 34582.3723734736
-          },
-          {
-            "time": 1796223600,
-            "value": 17123.389411442
-          },
-          {
-            "time": 1796227200,
-            "value": 14296.773434676894
-          },
-          {
-            "time": 1796230800,
-            "value": 23990.748572302102
-          },
-          {
-            "time": 1796234400,
-            "value": 12587.481700855
-          },
-          {
-            "time": 1796238000,
-            "value": 28411.46814840572
-          },
-          {
-            "time": 1796241600,
-            "value": 34425.384243494846
-          },
-          {
-            "time": 1796245200,
-            "value": 74356.0690729
-          },
-          {
-            "time": 1796248800,
-            "value": 108205.72291490647
-          },
-          {
-            "time": 1796252400,
-            "value": 17570.502788142
-          },
-          {
-            "time": 1796256000,
-            "value": 7727.986157504
-          },
-          {
-            "time": 1796259600,
-            "value": 18911.785246569
-          },
-          {
-            "time": 1796263200,
-            "value": 17075.3147120263
-          },
-          {
-            "time": 1796266800,
-            "value": 14138.108585456
-          },
-          {
-            "time": 1796270400,
-            "value": 13470.86974833274
-          },
-          {
-            "time": 1796274000,
-            "value": 103147.20274981484
-          },
-          {
-            "time": 1796277600,
-            "value": 43473.3771209019
-          },
-          {
-            "time": 1796281200,
-            "value": 58244.952774996
-          },
-          {
-            "time": 1796284800,
-            "value": 25165.6384670287
-          },
-          {
-            "time": 1796288400,
-            "value": 69354.67509396253
-          },
-          {
-            "time": 1796292000,
-            "value": 46986.288056909
-          },
-          {
-            "time": 1796295600,
-            "value": 34853.184662401756
-          },
-          {
-            "time": 1796299200,
-            "value": 63088.99055901441
-          },
-          {
-            "time": 1796302800,
-            "value": 121118.0764381059
-          },
-          {
-            "time": 1796306400,
-            "value": 62115.957009332
-          },
-          {
-            "time": 1796310000,
-            "value": 66690.80475263101
-          },
-          {
-            "time": 1796313600,
-            "value": 12417.4456148606
-          },
-          {
-            "time": 1796317200,
-            "value": 108266.030753
-          },
-          {
-            "time": 1796320800,
-            "value": 24074.747146665002
-          },
-          {
-            "time": 1796324400,
-            "value": 24789.783678
-          },
-          {
-            "time": 1796328000,
-            "value": 257146.51724937893
-          },
-          {
-            "time": 1796331600,
-            "value": 380246.448454082
-          },
-          {
-            "time": 1796335200,
-            "value": 112691.275562487
-          },
-          {
-            "time": 1796338800,
-            "value": 56406.4573579091
-          },
-          {
-            "time": 1796342400,
-            "value": 42636.38552907529
-          },
-          {
-            "time": 1796346000,
-            "value": 32846.45945627
-          },
-          {
-            "time": 1796349600,
-            "value": 33177.683996509
-          },
-          {
-            "time": 1796353200,
-            "value": 18231.974843794
-          },
-          {
-            "time": 1796356800,
-            "value": 37792.088716371
-          }
-        ]
-      }
-    ],
-    "dailySeries": [
-      {
-        "id": "volume",
-        "label": "Daily volume",
-        "color": "#eab308",
-        "points": [
-          {
-            "time": 1793750400,
-            "value": 1908540.38589
-          },
-          {
-            "time": 1793836800,
-            "value": 2120092.20317
-          },
-          {
-            "time": 1793923200,
-            "value": 2332114.30322
-          },
-          {
-            "time": 1794009600,
-            "value": 1694713.41721
-          },
-          {
-            "time": 1794096000,
-            "value": 19617370.1224
-          },
-          {
-            "time": 1794182400,
-            "value": 3382272.62737
-          },
-          {
-            "time": 1794268800,
-            "value": 2172331.22983
-          },
-          {
-            "time": 1794355200,
-            "value": 4918607.62474
-          },
-          {
-            "time": 1794441600,
-            "value": 1947576.42942
-          },
-          {
-            "time": 1794528000,
-            "value": 1336685.59141
-          },
-          {
-            "time": 1794614400,
-            "value": 2624527.54661
-          },
-          {
-            "time": 1794700800,
-            "value": 1766269.15206
-          },
-          {
-            "time": 1794787200,
-            "value": 726417.311417
-          },
-          {
-            "time": 1794873600,
-            "value": 852928.261492
-          },
-          {
-            "time": 1794960000,
-            "value": 726860.503326
-          },
-          {
-            "time": 1795046400,
-            "value": 1221411.47701
-          },
-          {
-            "time": 1795132800,
-            "value": 1450284.18734
-          },
-          {
-            "time": 1795219200,
-            "value": 1096276.14293
-          },
-          {
-            "time": 1795305600,
-            "value": 1142378.35783
-          },
-          {
-            "time": 1795392000,
-            "value": 633914.721469
-          },
-          {
-            "time": 1795478400,
-            "value": 21795089.22654
-          },
-          {
-            "time": 1795564800,
-            "value": 4991281.346043
-          },
-          {
-            "time": 1795651200,
-            "value": 1069010.4847851
-          },
-          {
-            "time": 1795737600,
-            "value": 738529.1139431
-          },
-          {
-            "time": 1795824000,
-            "value": 562289.04077529
-          },
-          {
-            "time": 1795910400,
-            "value": 863740.92706317
-          },
-          {
-            "time": 1795996800,
-            "value": 621757.21027194
-          },
-          {
-            "time": 1796083200,
-            "value": 1120037.42831224
-          },
-          {
-            "time": 1796169600,
-            "value": 824790.23388086
-          },
-          {
-            "time": 1796256000,
-            "value": 1741601.91840867
-          }
-        ]
-      }
-    ],
-    "volume30dUsd": 87999698.52616736,
-    "volumeChange24h": 136.77730639681127,
-    "volumeCaveat": null,
-    "provenance": {
-      "chartAnchor": "2026-12-04T05:00:00+00:00",
-      "volumeScope": "Sum of 2 identified coins' trading volume across all their indexed pools on Solana, attributed to launch origin; not all-market coverage. Current membership reconstructed retrospectively.",
-      "dailyEnd": "2026-12-04T00:00:00+00:00",
-      "dailyScope": "30 complete UTC days of the current constituents' all-pool volume (Codex daily token bars). Membership is today's, applied to past days.",
-      "sources": [
-        {
-          "label": "Ansem (@blknoiz06) on X: \"pump wallet is hacked, trying to figure out how\" (2026-11-24 10:59 UTC)",
-          "url": "https://x.com/blknoiz06/status/2125182437063790806"
-        },
-        {
-          "label": "Lookonchain on X: Ansem appears to be dumping $ANSEM, price down 60% in one hour (2026-11-24 09:39 UTC)",
-          "url": "https://x.com/lookonchain/status/2125162405110087821"
-        },
-        {
-          "label": "Coin Bureau on X: wallets linked to @blknoiz06 sold 70.79M $ANSEM for $1.25M (2026-11-24 10:50 UTC)",
-          "url": "https://x.com/coinbureau/status/2125180329988407327"
-        },
-        {
-          "label": "Codex token metadata via Frames",
-          "url": "https://www.codex.io/"
-        }
-      ]
-    }
-  },
-  {
     "id": "n-ni-hao-cat",
     "slug": "ni-hao-cat-coins",
     "title": "Ni hao cat coins",
@@ -7167,8 +6136,8 @@ export const NARRATIVES: Narrative[] = [
     "status": null,
     "mindshare": null,
     "change24h": null,
-    "volume24hUsd": 1494908.220817364,
-    "volume7dUsd": 12649322.524321338,
+    "volume24hUsd": 1473138.649941004,
+    "volume7dUsd": 10201740.266212743,
     "launches24h": null,
     "launches7d": null,
     "startedAt": null,
@@ -7179,100 +6148,100 @@ export const NARRATIVES: Narrative[] = [
         "color": "#ef4444",
         "points": [
           {
-            "time": 1796274000,
-            "value": 66972.748387259
+            "time": 1796360400,
+            "value": 23881.5326602126
           },
           {
-            "time": 1796277600,
-            "value": 81249.666568279
+            "time": 1796364000,
+            "value": 27691.615674134
           },
           {
-            "time": 1796281200,
-            "value": 169407.410409049
+            "time": 1796367600,
+            "value": 56325.6880779938
           },
           {
-            "time": 1796284800,
-            "value": 99168.939315749
+            "time": 1796371200,
+            "value": 113166.441018607
           },
           {
-            "time": 1796288400,
-            "value": 56318.437231129
+            "time": 1796374800,
+            "value": 34937.531439756
           },
           {
-            "time": 1796292000,
-            "value": 57265.21396158525
+            "time": 1796378400,
+            "value": 37837.41919532155
           },
           {
-            "time": 1796295600,
-            "value": 54239.452503650995
+            "time": 1796382000,
+            "value": 12318.9952538694
           },
           {
-            "time": 1796299200,
-            "value": 77617.958265451
+            "time": 1796385600,
+            "value": 15232.64617204946
           },
           {
-            "time": 1796302800,
-            "value": 69197.785874
+            "time": 1796389200,
+            "value": 175576.444520879
           },
           {
-            "time": 1796306400,
-            "value": 110282.30565135
+            "time": 1796392800,
+            "value": 35341.491813749904
           },
           {
-            "time": 1796310000,
-            "value": 64679.039939366005
+            "time": 1796396400,
+            "value": 52099.535849034
           },
           {
-            "time": 1796313600,
-            "value": 60586.800344079995
+            "time": 1796400000,
+            "value": 33939.63559145
           },
           {
-            "time": 1796317200,
-            "value": 35686.5189629
+            "time": 1796403600,
+            "value": 35721.443839643995
           },
           {
-            "time": 1796320800,
-            "value": 25713.065770924
+            "time": 1796407200,
+            "value": 54032.003851356
           },
           {
-            "time": 1796324400,
-            "value": 45320.2531654
+            "time": 1796410800,
+            "value": 28938.7767997447
           },
           {
-            "time": 1796328000,
-            "value": 59521.4138113
+            "time": 1796414400,
+            "value": 115979.862365767
           },
           {
-            "time": 1796331600,
-            "value": 84181.1209304
+            "time": 1796418000,
+            "value": 40097.878910603
           },
           {
-            "time": 1796335200,
-            "value": 39650.49797159038
+            "time": 1796421600,
+            "value": 153084.424347241
           },
           {
-            "time": 1796338800,
-            "value": 90906.50814998118
+            "time": 1796425200,
+            "value": 158085.981096903
           },
           {
-            "time": 1796342400,
-            "value": 26430.542680750077
+            "time": 1796428800,
+            "value": 114404.075427337
           },
           {
-            "time": 1796346000,
-            "value": 49857.169759536
+            "time": 1796432400,
+            "value": 47600.638169091995
           },
           {
-            "time": 1796349600,
-            "value": 20326.758734253002
+            "time": 1796436000,
+            "value": 40444.262009505
           },
           {
-            "time": 1796353200,
-            "value": 26233.0853260813
+            "time": 1796439600,
+            "value": 29219.9215559217
           },
           {
-            "time": 1796356800,
-            "value": 24095.5271033
+            "time": 1796443200,
+            "value": 37180.404300833005
           }
         ]
       }
@@ -7288,7 +6257,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "pump.fun",
         "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
         "explorerUrl": "https://solscan.io/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-        "measuredVolumeShare": 99.60712118763033
+        "measuredVolumeShare": 99.57286159032239
       },
       {
         "id": "bsc:0xebe0f167b6bbac37f68ab7b9930b30799f487777",
@@ -7300,7 +6269,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "flap-sh",
         "address": "0xebe0f167b6bbac37f68ab7b9930b30799f487777",
         "explorerUrl": "https://bscscan.com/token/0xebe0f167b6bbac37f68ab7b9930b30799f487777",
-        "measuredVolumeShare": 0.39287881236969446
+        "measuredVolumeShare": 0.4271384096776025
       }
     ],
     "topLaunchpads": null,
@@ -7328,8 +6297,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "ni hao cat",
         "launchpadSlug": "pump.fun",
         "chain": "solana",
-        "mcapUsd": 3421410,
-        "change24h": -5.1507489930372525,
+        "mcapUsd": 2300780,
+        "change24h": -33.02367279752549,
         "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump"
       },
       {
@@ -7337,8 +6306,8 @@ export const NARRATIVES: Narrative[] = [
         "name": "ni hao cat",
         "launchpadSlug": "flap-sh",
         "chain": "bsc",
-        "mcapUsd": 9620,
-        "change24h": -14.608769828996508,
+        "mcapUsd": 10269,
+        "change24h": 6.743455073622181,
         "address": "0xebe0f167b6bbac37f68ab7b9930b30799f487777"
       }
     ],
@@ -7349,102 +6318,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Volume",
         "color": "#ef4444",
         "points": [
-          {
-            "time": 1795755600,
-            "value": 692802.62746
-          },
-          {
-            "time": 1795759200,
-            "value": 869295.045855
-          },
-          {
-            "time": 1795762800,
-            "value": 330734.023118
-          },
-          {
-            "time": 1795766400,
-            "value": 208090.9622944
-          },
-          {
-            "time": 1795770000,
-            "value": 189224.91200820002
-          },
-          {
-            "time": 1795773600,
-            "value": 143221.6677211
-          },
-          {
-            "time": 1795777200,
-            "value": 131030.03554730001
-          },
-          {
-            "time": 1795780800,
-            "value": 168668.4521195
-          },
-          {
-            "time": 1795784400,
-            "value": 129391.0624749
-          },
-          {
-            "time": 1795788000,
-            "value": 83497.39606629999
-          },
-          {
-            "time": 1795791600,
-            "value": 96486.01389809999
-          },
-          {
-            "time": 1795795200,
-            "value": 103500.1430107
-          },
-          {
-            "time": 1795798800,
-            "value": 47342.871220600005
-          },
-          {
-            "time": 1795802400,
-            "value": 97624.0145081
-          },
-          {
-            "time": 1795806000,
-            "value": 89274.78309910001
-          },
-          {
-            "time": 1795809600,
-            "value": 37458.558555330004
-          },
-          {
-            "time": 1795813200,
-            "value": 54002.19273301
-          },
-          {
-            "time": 1795816800,
-            "value": 40596.56461939
-          },
-          {
-            "time": 1795820400,
-            "value": 35466.7234529
-          },
-          {
-            "time": 1795824000,
-            "value": 63174.262673900004
-          },
-          {
-            "time": 1795827600,
-            "value": 42921.8435493
-          },
-          {
-            "time": 1795831200,
-            "value": 148846.2669115
-          },
-          {
-            "time": 1795834800,
-            "value": 70065.44014230001
-          },
-          {
-            "time": 1795838400,
-            "value": 48005.045010669994
-          },
           {
             "time": 1795842000,
             "value": 53208.902732999995
@@ -8020,6 +6893,102 @@ export const NARRATIVES: Narrative[] = [
           {
             "time": 1796356800,
             "value": 24095.5271033
+          },
+          {
+            "time": 1796360400,
+            "value": 23881.5326602126
+          },
+          {
+            "time": 1796364000,
+            "value": 27691.615674134
+          },
+          {
+            "time": 1796367600,
+            "value": 56325.6880779938
+          },
+          {
+            "time": 1796371200,
+            "value": 113166.441018607
+          },
+          {
+            "time": 1796374800,
+            "value": 34937.531439756
+          },
+          {
+            "time": 1796378400,
+            "value": 37837.41919532155
+          },
+          {
+            "time": 1796382000,
+            "value": 12318.9952538694
+          },
+          {
+            "time": 1796385600,
+            "value": 15232.64617204946
+          },
+          {
+            "time": 1796389200,
+            "value": 175576.444520879
+          },
+          {
+            "time": 1796392800,
+            "value": 35341.491813749904
+          },
+          {
+            "time": 1796396400,
+            "value": 52099.535849034
+          },
+          {
+            "time": 1796400000,
+            "value": 33939.63559145
+          },
+          {
+            "time": 1796403600,
+            "value": 35721.443839643995
+          },
+          {
+            "time": 1796407200,
+            "value": 54032.003851356
+          },
+          {
+            "time": 1796410800,
+            "value": 28938.7767997447
+          },
+          {
+            "time": 1796414400,
+            "value": 115979.862365767
+          },
+          {
+            "time": 1796418000,
+            "value": 40097.878910603
+          },
+          {
+            "time": 1796421600,
+            "value": 153084.424347241
+          },
+          {
+            "time": 1796425200,
+            "value": 158085.981096903
+          },
+          {
+            "time": 1796428800,
+            "value": 114404.075427337
+          },
+          {
+            "time": 1796432400,
+            "value": 47600.638169091995
+          },
+          {
+            "time": 1796436000,
+            "value": 40444.262009505
+          },
+          {
+            "time": 1796439600,
+            "value": 29219.9215559217
+          },
+          {
+            "time": 1796443200,
+            "value": 37180.404300833005
           }
         ]
       }
@@ -8030,10 +6999,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Daily volume",
         "color": "#ef4444",
         "points": [
-          {
-            "time": 1793750400,
-            "value": 49877.9101041
-          },
           {
             "time": 1793836800,
             "value": 146763.108518
@@ -8149,17 +7114,21 @@ export const NARRATIVES: Narrative[] = [
           {
             "time": 1796256000,
             "value": 1668026.530914
+          },
+          {
+            "time": 1796342400,
+            "value": 1351232.4321040502
           }
         ]
       }
     ],
-    "volume30dUsd": 241650972.32503048,
-    "volumeChange24h": 5.015787219893883,
+    "volume30dUsd": 242952326.84703043,
+    "volumeChange24h": -1.4562479872146996,
     "volumeCaveat": null,
     "provenance": {
-      "chartAnchor": "2026-12-04T05:00:00+00:00",
+      "chartAnchor": "2026-12-05T05:00:00+00:00",
       "volumeScope": "Sum of 2 identified coins' trading volume across all their indexed pools on BNB Chain, Solana, attributed to launch origin; not all-market coverage. Current membership reconstructed retrospectively.",
-      "dailyEnd": "2026-12-04T00:00:00+00:00",
+      "dailyEnd": "2026-12-05T00:00:00+00:00",
       "dailyScope": "30 complete UTC days of the current constituents' all-pool volume (Codex daily token bars). Membership is today's, applied to past days.",
       "sources": [
         {
@@ -8182,6 +7151,1037 @@ export const NARRATIVES: Narrative[] = [
     }
   },
   {
+    "id": "n-ansem-wallet-selloff",
+    "slug": "ansem-wallet-selloff-coins",
+    "title": "Ansem pump-wallet selloff coins",
+    "category": "culture",
+    "summary": "Coins tied to the sale of $ANSEM from the Pump.fun wallet of the trader Ansem (@blknoiz06). On 2026-11-24 at 09:39 UTC Lookonchain posted that Ansem \"appears to be dumping his holdings\" of $ANSEM, down 60% in an hour; at 10:50 UTC Coin Bureau reported that wallets linked to him sold 70.79 million ANSEM for $1.25M and sent the proceeds to an Arbitrum wallet. At 10:59 UTC Ansem posted that his \"pump wallet is hacked\", which he believes came from unauthorized access to his Bullpen profile. Other posts dispute the hack claim, citing on-chain links to wallets he had funded. Three Pump.fun coins are members: The Black Bull (ANSEM, 9cRCn9...), the coin that was sold, whose pool opened on 2026-06-16 and whose description says 65% of its supply was sent to Ansem's wallet; The White Bull (DUVAL), whose description says \"Euris has elected the new leader after Ansem is now gone!\" and whose pool opened at 10:11 UTC on 2026-11-24; and a second The Black Bull (ANSEM, DD23R2...), which copies the original's name and ticker and opened at 09:14 UTC that day, during the selling. The copy is archived from 2026-11-29 (under $1,000 of 24h volume on two consecutive observations; membership open). The hack is Ansem's claim and is not verified here; none of the new coins is shown to be connected to him. Measured: two collected coins across all their pools.",
+    "status": null,
+    "mindshare": null,
+    "change24h": null,
+    "volume24hUsd": 1248982.6810384071,
+    "volume7dUsd": 7040883.428046367,
+    "launches24h": null,
+    "launches7d": null,
+    "startedAt": null,
+    "series": [
+      {
+        "id": "volume",
+        "label": "All pools: hourly USD volume",
+        "color": "#eab308",
+        "points": [
+          {
+            "time": 1796360400,
+            "value": 10977.955824263001
+          },
+          {
+            "time": 1796364000,
+            "value": 29220.314782274
+          },
+          {
+            "time": 1796367600,
+            "value": 18617.6373643894
+          },
+          {
+            "time": 1796371200,
+            "value": 23305.262408001003
+          },
+          {
+            "time": 1796374800,
+            "value": 22511.76916756
+          },
+          {
+            "time": 1796378400,
+            "value": 212933.5049671243
+          },
+          {
+            "time": 1796382000,
+            "value": 17518.6944605098
+          },
+          {
+            "time": 1796385600,
+            "value": 8687.2646605375
+          },
+          {
+            "time": 1796389200,
+            "value": 7848.3275877174
+          },
+          {
+            "time": 1796392800,
+            "value": 88565.46321498201
+          },
+          {
+            "time": 1796396400,
+            "value": 22585.68584813
+          },
+          {
+            "time": 1796400000,
+            "value": 25345.8594610059
+          },
+          {
+            "time": 1796403600,
+            "value": 53737.272242025996
+          },
+          {
+            "time": 1796407200,
+            "value": 51699.4985415048
+          },
+          {
+            "time": 1796410800,
+            "value": 148242.1126227023
+          },
+          {
+            "time": 1796414400,
+            "value": 134224.4075770059
+          },
+          {
+            "time": 1796418000,
+            "value": 42721.685036536
+          },
+          {
+            "time": 1796421600,
+            "value": 49734.71711366
+          },
+          {
+            "time": 1796425200,
+            "value": 177063.654825467
+          },
+          {
+            "time": 1796428800,
+            "value": 27832.456787096602
+          },
+          {
+            "time": 1796432400,
+            "value": 27622.327349010902
+          },
+          {
+            "time": 1796436000,
+            "value": 17391.423590174
+          },
+          {
+            "time": 1796439600,
+            "value": 15455.1418325293
+          },
+          {
+            "time": 1796443200,
+            "value": 15140.24377419994
+          }
+        ]
+      }
+    ],
+    "contenders": [
+      {
+        "id": "solana:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+        "name": "The Black Bull",
+        "symbol": "ANSEM",
+        "share": null,
+        "change24h": null,
+        "color": "#4895ef",
+        "launchpadSlug": "pump.fun",
+        "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+        "explorerUrl": "https://solscan.io/token/9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+        "measuredVolumeShare": 99.45990401216382
+      },
+      {
+        "id": "solana:7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump",
+        "name": "The White Bull",
+        "symbol": "DUVAL",
+        "share": null,
+        "change24h": null,
+        "color": "#7c83ff",
+        "launchpadSlug": "pump.fun",
+        "address": "7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump",
+        "explorerUrl": "https://solscan.io/token/7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump",
+        "measuredVolumeShare": 0.5400959878361675
+      }
+    ],
+    "topLaunchpads": null,
+    "signals": [
+      {
+        "id": "x-2125182437063790806",
+        "source": "x",
+        "label": "Ansem's own post; claim not verification",
+        "title": "Ansem (2026-11-24): \"pump wallet is hacked\", believes it came from unauthorized access to his Bullpen profile",
+        "at": "2026-11-24T10:59:11Z",
+        "url": "https://x.com/blknoiz06/status/2125182437063790806"
+      },
+      {
+        "id": "x-2125180329988407327",
+        "source": "x",
+        "label": "Public post; claim not verification",
+        "title": "Coin Bureau (2026-11-24): wallets linked to @blknoiz06 sold 70.79M $ANSEM for $1.25M; proceeds sent to an Arbitrum wallet",
+        "at": "2026-11-24T10:50:49Z",
+        "url": "https://x.com/coinbureau/status/2125180329988407327"
+      },
+      {
+        "id": "x-2125173104934858817",
+        "source": "x",
+        "label": "Public post; claim not verification",
+        "title": "Hodl FM (2026-11-24): on-chain data suggests it is unlikely to be a hack; proceeds went to a wallet he previously funded",
+        "at": "2026-11-24T10:22:06Z",
+        "url": "https://x.com/Hodl_fm/status/2125173104934858817"
+      }
+    ],
+    "exampleTokens": [
+      {
+        "symbol": "ANSEM",
+        "name": "The Black Bull",
+        "launchpadSlug": "pump.fun",
+        "chain": "solana",
+        "mcapUsd": 15427862,
+        "change24h": -8.052107139050229,
+        "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump"
+      },
+      {
+        "symbol": "DUVAL",
+        "name": "The White Bull",
+        "launchpadSlug": "pump.fun",
+        "chain": "solana",
+        "mcapUsd": 5393,
+        "change24h": -0.2845087472649308,
+        "address": "7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump"
+      }
+    ],
+    "suggestedLaunchpads": [],
+    "extendedSeries": [
+      {
+        "id": "volume",
+        "label": "Volume",
+        "color": "#eab308",
+        "points": [
+          {
+            "time": 1795842000,
+            "value": 6707.895541731
+          },
+          {
+            "time": 1795845600,
+            "value": 54145.520313198
+          },
+          {
+            "time": 1795849200,
+            "value": 35440.187939903
+          },
+          {
+            "time": 1795852800,
+            "value": 22529.479945016003
+          },
+          {
+            "time": 1795856400,
+            "value": 15063.9488817154
+          },
+          {
+            "time": 1795860000,
+            "value": 36095.982318828996
+          },
+          {
+            "time": 1795863600,
+            "value": 49206.915337285
+          },
+          {
+            "time": 1795867200,
+            "value": 16927.590818411
+          },
+          {
+            "time": 1795870800,
+            "value": 11928.061739974999
+          },
+          {
+            "time": 1795874400,
+            "value": 8722.444799745
+          },
+          {
+            "time": 1795878000,
+            "value": 14747.829359333
+          },
+          {
+            "time": 1795881600,
+            "value": 40611.678591919685
+          },
+          {
+            "time": 1795885200,
+            "value": 8990.252669376201
+          },
+          {
+            "time": 1795888800,
+            "value": 17138.238312632002
+          },
+          {
+            "time": 1795892400,
+            "value": 38568.779559286
+          },
+          {
+            "time": 1795896000,
+            "value": 27972.504795571
+          },
+          {
+            "time": 1795899600,
+            "value": 18342.805880813197
+          },
+          {
+            "time": 1795903200,
+            "value": 15764.7044445636
+          },
+          {
+            "time": 1795906800,
+            "value": 16383.615761586201
+          },
+          {
+            "time": 1795910400,
+            "value": 137313.10055428802
+          },
+          {
+            "time": 1795914000,
+            "value": 55311.4873044936
+          },
+          {
+            "time": 1795917600,
+            "value": 15813.1548123516
+          },
+          {
+            "time": 1795921200,
+            "value": 11169.327970247
+          },
+          {
+            "time": 1795924800,
+            "value": 115109.656083
+          },
+          {
+            "time": 1795928400,
+            "value": 17136.37625832056
+          },
+          {
+            "time": 1795932000,
+            "value": 13656.02366573523
+          },
+          {
+            "time": 1795935600,
+            "value": 18458.9036684803
+          },
+          {
+            "time": 1795939200,
+            "value": 15950.406298413
+          },
+          {
+            "time": 1795942800,
+            "value": 10742.30448323976
+          },
+          {
+            "time": 1795946400,
+            "value": 47552.4997845837
+          },
+          {
+            "time": 1795950000,
+            "value": 30929.94034568243
+          },
+          {
+            "time": 1795953600,
+            "value": 20422.9089591858
+          },
+          {
+            "time": 1795957200,
+            "value": 26325.162460724
+          },
+          {
+            "time": 1795960800,
+            "value": 20339.145151864
+          },
+          {
+            "time": 1795964400,
+            "value": 72018.7958888714
+          },
+          {
+            "time": 1795968000,
+            "value": 53116.848475278
+          },
+          {
+            "time": 1795971600,
+            "value": 12104.927947864
+          },
+          {
+            "time": 1795975200,
+            "value": 13692.160135131
+          },
+          {
+            "time": 1795978800,
+            "value": 35181.425572474
+          },
+          {
+            "time": 1795982400,
+            "value": 28822.606015595997
+          },
+          {
+            "time": 1795986000,
+            "value": 56838.380090262704
+          },
+          {
+            "time": 1795989600,
+            "value": 16888.712250416895
+          },
+          {
+            "time": 1795993200,
+            "value": 18846.67287285035
+          },
+          {
+            "time": 1795996800,
+            "value": 27996.7190603065
+          },
+          {
+            "time": 1796000400,
+            "value": 24411.541576265376
+          },
+          {
+            "time": 1796004000,
+            "value": 20435.36448319
+          },
+          {
+            "time": 1796007600,
+            "value": 13043.008102539
+          },
+          {
+            "time": 1796011200,
+            "value": 26410.07305374
+          },
+          {
+            "time": 1796014800,
+            "value": 14405.121928215
+          },
+          {
+            "time": 1796018400,
+            "value": 71044.3257212297
+          },
+          {
+            "time": 1796022000,
+            "value": 21473.6747611
+          },
+          {
+            "time": 1796025600,
+            "value": 12030.81476969937
+          },
+          {
+            "time": 1796029200,
+            "value": 10187.316454879001
+          },
+          {
+            "time": 1796032800,
+            "value": 60664.532879741004
+          },
+          {
+            "time": 1796036400,
+            "value": 16086.52266176205
+          },
+          {
+            "time": 1796040000,
+            "value": 17228.8604971143
+          },
+          {
+            "time": 1796043600,
+            "value": 41647.8772060983
+          },
+          {
+            "time": 1796047200,
+            "value": 20072.1335834659
+          },
+          {
+            "time": 1796050800,
+            "value": 29754.9061658989
+          },
+          {
+            "time": 1796054400,
+            "value": 13021.310810509
+          },
+          {
+            "time": 1796058000,
+            "value": 6456.3468542921
+          },
+          {
+            "time": 1796061600,
+            "value": 14392.69581151336
+          },
+          {
+            "time": 1796065200,
+            "value": 35362.142138561
+          },
+          {
+            "time": 1796068800,
+            "value": 20445.997090775818
+          },
+          {
+            "time": 1796072400,
+            "value": 57437.5165310599
+          },
+          {
+            "time": 1796076000,
+            "value": 16512.140676811698
+          },
+          {
+            "time": 1796079600,
+            "value": 31236.2674958
+          },
+          {
+            "time": 1796083200,
+            "value": 17009.110885420527
+          },
+          {
+            "time": 1796086800,
+            "value": 20817.031704863497
+          },
+          {
+            "time": 1796090400,
+            "value": 69988.48859846289
+          },
+          {
+            "time": 1796094000,
+            "value": 15788.488579802959
+          },
+          {
+            "time": 1796097600,
+            "value": 10993.0113071539
+          },
+          {
+            "time": 1796101200,
+            "value": 118676.0130774805
+          },
+          {
+            "time": 1796104800,
+            "value": 39875.174801701
+          },
+          {
+            "time": 1796108400,
+            "value": 11291.14245336288
+          },
+          {
+            "time": 1796112000,
+            "value": 38170.6266347231
+          },
+          {
+            "time": 1796115600,
+            "value": 15520.114330233999
+          },
+          {
+            "time": 1796119200,
+            "value": 31210.303783973002
+          },
+          {
+            "time": 1796122800,
+            "value": 14951.275490554
+          },
+          {
+            "time": 1796126400,
+            "value": 9657.6755012841
+          },
+          {
+            "time": 1796130000,
+            "value": 25929.97004817478
+          },
+          {
+            "time": 1796133600,
+            "value": 15523.97871346227
+          },
+          {
+            "time": 1796137200,
+            "value": 16183.542015213
+          },
+          {
+            "time": 1796140800,
+            "value": 14526.901010369
+          },
+          {
+            "time": 1796144400,
+            "value": 63372.62002552886
+          },
+          {
+            "time": 1796148000,
+            "value": 58426.55451433949
+          },
+          {
+            "time": 1796151600,
+            "value": 110555.08511577289
+          },
+          {
+            "time": 1796155200,
+            "value": 148332.838156951
+          },
+          {
+            "time": 1796158800,
+            "value": 69150.76326633553
+          },
+          {
+            "time": 1796162400,
+            "value": 155017.32819474
+          },
+          {
+            "time": 1796166000,
+            "value": 29069.390051200193
+          },
+          {
+            "time": 1796169600,
+            "value": 11185.414169689035
+          },
+          {
+            "time": 1796173200,
+            "value": 18206.593919547
+          },
+          {
+            "time": 1796176800,
+            "value": 13231.62800527408
+          },
+          {
+            "time": 1796180400,
+            "value": 22420.2053661746
+          },
+          {
+            "time": 1796184000,
+            "value": 56096.5060415457
+          },
+          {
+            "time": 1796187600,
+            "value": 21368.36170952614
+          },
+          {
+            "time": 1796191200,
+            "value": 23560.46663128662
+          },
+          {
+            "time": 1796194800,
+            "value": 31948.42237007694
+          },
+          {
+            "time": 1796198400,
+            "value": 54553.766379538
+          },
+          {
+            "time": 1796202000,
+            "value": 26637.2564930457
+          },
+          {
+            "time": 1796205600,
+            "value": 28635.862587468702
+          },
+          {
+            "time": 1796209200,
+            "value": 91159.221271
+          },
+          {
+            "time": 1796212800,
+            "value": 28604.72478577721
+          },
+          {
+            "time": 1796216400,
+            "value": 31631.8914881102
+          },
+          {
+            "time": 1796220000,
+            "value": 34582.3723734736
+          },
+          {
+            "time": 1796223600,
+            "value": 17123.389411442
+          },
+          {
+            "time": 1796227200,
+            "value": 14296.773434676894
+          },
+          {
+            "time": 1796230800,
+            "value": 23990.748572302102
+          },
+          {
+            "time": 1796234400,
+            "value": 12587.481700855
+          },
+          {
+            "time": 1796238000,
+            "value": 28411.46814840572
+          },
+          {
+            "time": 1796241600,
+            "value": 34425.384243494846
+          },
+          {
+            "time": 1796245200,
+            "value": 74356.0690729
+          },
+          {
+            "time": 1796248800,
+            "value": 108205.72291490647
+          },
+          {
+            "time": 1796252400,
+            "value": 17570.502788142
+          },
+          {
+            "time": 1796256000,
+            "value": 7727.986157504
+          },
+          {
+            "time": 1796259600,
+            "value": 18911.785246569
+          },
+          {
+            "time": 1796263200,
+            "value": 17075.3147120263
+          },
+          {
+            "time": 1796266800,
+            "value": 14138.108585456
+          },
+          {
+            "time": 1796270400,
+            "value": 13470.86974833274
+          },
+          {
+            "time": 1796274000,
+            "value": 103147.20274981484
+          },
+          {
+            "time": 1796277600,
+            "value": 43473.3771209019
+          },
+          {
+            "time": 1796281200,
+            "value": 58244.952774996
+          },
+          {
+            "time": 1796284800,
+            "value": 25165.6384670287
+          },
+          {
+            "time": 1796288400,
+            "value": 69354.67509396253
+          },
+          {
+            "time": 1796292000,
+            "value": 46986.288056909
+          },
+          {
+            "time": 1796295600,
+            "value": 34853.184662401756
+          },
+          {
+            "time": 1796299200,
+            "value": 63088.99055901441
+          },
+          {
+            "time": 1796302800,
+            "value": 121118.0764381059
+          },
+          {
+            "time": 1796306400,
+            "value": 62115.957009332
+          },
+          {
+            "time": 1796310000,
+            "value": 66690.80475263101
+          },
+          {
+            "time": 1796313600,
+            "value": 12417.4456148606
+          },
+          {
+            "time": 1796317200,
+            "value": 108266.030753
+          },
+          {
+            "time": 1796320800,
+            "value": 24074.747146665002
+          },
+          {
+            "time": 1796324400,
+            "value": 24789.783678
+          },
+          {
+            "time": 1796328000,
+            "value": 257146.51724937893
+          },
+          {
+            "time": 1796331600,
+            "value": 380246.448454082
+          },
+          {
+            "time": 1796335200,
+            "value": 112691.275562487
+          },
+          {
+            "time": 1796338800,
+            "value": 56406.4573579091
+          },
+          {
+            "time": 1796342400,
+            "value": 42636.38552907529
+          },
+          {
+            "time": 1796346000,
+            "value": 32846.45945627
+          },
+          {
+            "time": 1796349600,
+            "value": 33177.683996509
+          },
+          {
+            "time": 1796353200,
+            "value": 18231.974843794
+          },
+          {
+            "time": 1796356800,
+            "value": 37792.088716371
+          },
+          {
+            "time": 1796360400,
+            "value": 10977.955824263001
+          },
+          {
+            "time": 1796364000,
+            "value": 29220.314782274
+          },
+          {
+            "time": 1796367600,
+            "value": 18617.6373643894
+          },
+          {
+            "time": 1796371200,
+            "value": 23305.262408001003
+          },
+          {
+            "time": 1796374800,
+            "value": 22511.76916756
+          },
+          {
+            "time": 1796378400,
+            "value": 212933.5049671243
+          },
+          {
+            "time": 1796382000,
+            "value": 17518.6944605098
+          },
+          {
+            "time": 1796385600,
+            "value": 8687.2646605375
+          },
+          {
+            "time": 1796389200,
+            "value": 7848.3275877174
+          },
+          {
+            "time": 1796392800,
+            "value": 88565.46321498201
+          },
+          {
+            "time": 1796396400,
+            "value": 22585.68584813
+          },
+          {
+            "time": 1796400000,
+            "value": 25345.8594610059
+          },
+          {
+            "time": 1796403600,
+            "value": 53737.272242025996
+          },
+          {
+            "time": 1796407200,
+            "value": 51699.4985415048
+          },
+          {
+            "time": 1796410800,
+            "value": 148242.1126227023
+          },
+          {
+            "time": 1796414400,
+            "value": 134224.4075770059
+          },
+          {
+            "time": 1796418000,
+            "value": 42721.685036536
+          },
+          {
+            "time": 1796421600,
+            "value": 49734.71711366
+          },
+          {
+            "time": 1796425200,
+            "value": 177063.654825467
+          },
+          {
+            "time": 1796428800,
+            "value": 27832.456787096602
+          },
+          {
+            "time": 1796432400,
+            "value": 27622.327349010902
+          },
+          {
+            "time": 1796436000,
+            "value": 17391.423590174
+          },
+          {
+            "time": 1796439600,
+            "value": 15455.1418325293
+          },
+          {
+            "time": 1796443200,
+            "value": 15140.24377419994
+          }
+        ]
+      }
+    ],
+    "dailySeries": [
+      {
+        "id": "volume",
+        "label": "Daily volume",
+        "color": "#eab308",
+        "points": [
+          {
+            "time": 1793836800,
+            "value": 2120092.20317
+          },
+          {
+            "time": 1793923200,
+            "value": 2332114.30322
+          },
+          {
+            "time": 1794009600,
+            "value": 1694713.41721
+          },
+          {
+            "time": 1794096000,
+            "value": 19617370.1224
+          },
+          {
+            "time": 1794182400,
+            "value": 3382272.62737
+          },
+          {
+            "time": 1794268800,
+            "value": 2172331.22983
+          },
+          {
+            "time": 1794355200,
+            "value": 4918607.62474
+          },
+          {
+            "time": 1794441600,
+            "value": 1947576.42942
+          },
+          {
+            "time": 1794528000,
+            "value": 1336685.59141
+          },
+          {
+            "time": 1794614400,
+            "value": 2624527.54661
+          },
+          {
+            "time": 1794700800,
+            "value": 1766269.15206
+          },
+          {
+            "time": 1794787200,
+            "value": 726417.311417
+          },
+          {
+            "time": 1794873600,
+            "value": 852928.261492
+          },
+          {
+            "time": 1794960000,
+            "value": 726860.503326
+          },
+          {
+            "time": 1795046400,
+            "value": 1221411.47701
+          },
+          {
+            "time": 1795132800,
+            "value": 1450284.18734
+          },
+          {
+            "time": 1795219200,
+            "value": 1096276.14293
+          },
+          {
+            "time": 1795305600,
+            "value": 1142378.35783
+          },
+          {
+            "time": 1795392000,
+            "value": 633914.721469
+          },
+          {
+            "time": 1795478400,
+            "value": 21795089.22654
+          },
+          {
+            "time": 1795564800,
+            "value": 4991281.346043
+          },
+          {
+            "time": 1795651200,
+            "value": 1069010.4847851
+          },
+          {
+            "time": 1795737600,
+            "value": 738529.1139431
+          },
+          {
+            "time": 1795824000,
+            "value": 562289.04077529
+          },
+          {
+            "time": 1795910400,
+            "value": 863740.92706317
+          },
+          {
+            "time": 1795996800,
+            "value": 621757.21027194
+          },
+          {
+            "time": 1796083200,
+            "value": 1120037.42831224
+          },
+          {
+            "time": 1796169600,
+            "value": 824790.23388086
+          },
+          {
+            "time": 1796256000,
+            "value": 1741601.91840867
+          },
+          {
+            "time": 1796342400,
+            "value": 1310225.6800866001
+          }
+        ]
+      }
+    ],
+    "volume30dUsd": 87401383.82036397,
+    "volumeChange24h": -31.93415572447097,
+    "volumeCaveat": null,
+    "provenance": {
+      "chartAnchor": "2026-12-05T05:00:00+00:00",
+      "volumeScope": "Sum of 2 identified coins' trading volume across all their indexed pools on Solana, attributed to launch origin; not all-market coverage. Current membership reconstructed retrospectively.",
+      "dailyEnd": "2026-12-05T00:00:00+00:00",
+      "dailyScope": "30 complete UTC days of the current constituents' all-pool volume (Codex daily token bars). Membership is today's, applied to past days.",
+      "sources": [
+        {
+          "label": "Ansem (@blknoiz06) on X: \"pump wallet is hacked, trying to figure out how\" (2026-11-24 10:59 UTC)",
+          "url": "https://x.com/blknoiz06/status/2125182437063790806"
+        },
+        {
+          "label": "Lookonchain on X: Ansem appears to be dumping $ANSEM, price down 60% in one hour (2026-11-24 09:39 UTC)",
+          "url": "https://x.com/lookonchain/status/2125162405110087821"
+        },
+        {
+          "label": "Coin Bureau on X: wallets linked to @blknoiz06 sold 70.79M $ANSEM for $1.25M (2026-11-24 10:50 UTC)",
+          "url": "https://x.com/coinbureau/status/2125180329988407327"
+        },
+        {
+          "label": "Codex token metadata via Frames",
+          "url": "https://www.codex.io/"
+        }
+      ]
+    }
+  },
+  {
     "id": "n-warren-buffett",
     "slug": "warren-buffett-coins",
     "title": "Warren Buffett tribute coins",
@@ -8190,8 +8190,8 @@ export const NARRATIVES: Narrative[] = [
     "status": null,
     "mindshare": null,
     "change24h": null,
-    "volume24hUsd": 825283.0085696919,
-    "volume7dUsd": 23045299.843441237,
+    "volume24hUsd": 294775.07952288,
+    "volume7dUsd": 14107215.80072362,
     "launches24h": null,
     "launches7d": null,
     "startedAt": null,
@@ -8202,100 +8202,100 @@ export const NARRATIVES: Narrative[] = [
         "color": "#a3e635",
         "points": [
           {
-            "time": 1796274000,
-            "value": 70387.87337335681
+            "time": 1796360400,
+            "value": 11005.8501311
           },
           {
-            "time": 1796277600,
-            "value": 85748.4478935
+            "time": 1796364000,
+            "value": 16256.4243089
           },
           {
-            "time": 1796281200,
-            "value": 33465.56203837637
+            "time": 1796367600,
+            "value": 12910.7369908
           },
           {
-            "time": 1796284800,
-            "value": 40777.7432636
+            "time": 1796371200,
+            "value": 6210.76948873
           },
           {
-            "time": 1796288400,
-            "value": 31505.3901171
+            "time": 1796374800,
+            "value": 19814.3734086
           },
           {
-            "time": 1796292000,
-            "value": 48729.208853
+            "time": 1796378400,
+            "value": 32820.2743664
           },
           {
-            "time": 1796295600,
-            "value": 14475.9251602
+            "time": 1796382000,
+            "value": 12913.1692498
           },
           {
-            "time": 1796299200,
-            "value": 26153.4926442
+            "time": 1796385600,
+            "value": 17637.8800288
           },
           {
-            "time": 1796302800,
-            "value": 39118.5210948
+            "time": 1796389200,
+            "value": 13438.5693146
           },
           {
-            "time": 1796306400,
-            "value": 73970.0047295
+            "time": 1796392800,
+            "value": 10622.2419521
           },
           {
-            "time": 1796310000,
-            "value": 29680.4503861
+            "time": 1796396400,
+            "value": 11048.3073625
           },
           {
-            "time": 1796313600,
-            "value": 24813.20472339321
+            "time": 1796400000,
+            "value": 9353.09670713
           },
           {
-            "time": 1796317200,
-            "value": 29128.8457804
+            "time": 1796403600,
+            "value": 7599.57443243
           },
           {
-            "time": 1796320800,
-            "value": 36114.9673371
+            "time": 1796407200,
+            "value": 13945.0476235
           },
           {
-            "time": 1796324400,
-            "value": 18875.6886788
+            "time": 1796410800,
+            "value": 7743.27717046
           },
           {
-            "time": 1796328000,
-            "value": 19798.651782005494
+            "time": 1796414400,
+            "value": 7770.11142203
           },
           {
-            "time": 1796331600,
-            "value": 27466.8343775031
+            "time": 1796418000,
+            "value": 5186.65908108
           },
           {
-            "time": 1796335200,
-            "value": 27203.9985716
+            "time": 1796421600,
+            "value": 12823.1931003
           },
           {
-            "time": 1796338800,
-            "value": 20587.049982792007
+            "time": 1796425200,
+            "value": 9843.29331195
           },
           {
-            "time": 1796342400,
-            "value": 23462.87346047851
+            "time": 1796428800,
+            "value": 6971.71816827
           },
           {
-            "time": 1796346000,
-            "value": 37976.0072298
+            "time": 1796432400,
+            "value": 11280.3348933
           },
           {
-            "time": 1796349600,
-            "value": 41822.3298323
+            "time": 1796436000,
+            "value": 19306.4812734
           },
           {
-            "time": 1796353200,
-            "value": 16488.332955602396
+            "time": 1796439600,
+            "value": 12954.4753623
           },
           {
-            "time": 1796356800,
-            "value": 7531.604304184036
+            "time": 1796443200,
+            "value": 5319.2203744
           }
         ]
       }
@@ -8311,43 +8311,7 @@ export const NARRATIVES: Narrative[] = [
         "launchpadSlug": "bonk.fun",
         "address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
         "explorerUrl": "https://solscan.io/token/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-        "measuredVolumeShare": 99.99054014233407
-      },
-      {
-        "id": "solana:8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
-        "name": "Warren Buffet",
-        "symbol": "BUFFET",
-        "share": null,
-        "change24h": null,
-        "color": "#7c83ff",
-        "launchpadSlug": "pump.fun",
-        "address": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
-        "explorerUrl": "https://solscan.io/token/8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
-        "measuredVolumeShare": 0.009458326457212715
-      },
-      {
-        "id": "solana:B7vhiAYmNJRjQqensPC1gWcUzuFCDdHYX4pEvmpbW4yc",
-        "name": "BuffettCoin",
-        "symbol": "BUFFETT",
-        "share": null,
-        "change24h": null,
-        "color": "#a78bfa",
-        "launchpadSlug": "meteora-dbc",
-        "address": "B7vhiAYmNJRjQqensPC1gWcUzuFCDdHYX4pEvmpbW4yc",
-        "explorerUrl": "https://solscan.io/token/B7vhiAYmNJRjQqensPC1gWcUzuFCDdHYX4pEvmpbW4yc",
-        "measuredVolumeShare": 0.0000010180079172089887
-      },
-      {
-        "id": "solana:FRdxBPLo41BmvfZiJv9LjQQCkYZ3Xy3g7ms3xjd6sgsv",
-        "name": "致敬一代股神巴菲特",
-        "symbol": "巴菲特",
-        "share": null,
-        "change24h": null,
-        "color": "#f59e0b",
-        "launchpadSlug": "meteora-dbc",
-        "address": "FRdxBPLo41BmvfZiJv9LjQQCkYZ3Xy3g7ms3xjd6sgsv",
-        "explorerUrl": "https://solscan.io/token/FRdxBPLo41BmvfZiJv9LjQQCkYZ3Xy3g7ms3xjd6sgsv",
-        "measuredVolumeShare": 5.13200815321565e-7
+        "measuredVolumeShare": 100
       }
     ],
     "topLaunchpads": null,
@@ -8383,36 +8347,9 @@ export const NARRATIVES: Narrative[] = [
         "name": "Warren Currency",
         "launchpadSlug": "bonk.fun",
         "chain": "solana",
-        "mcapUsd": 353201,
-        "change24h": -24.2724584090954,
+        "mcapUsd": 191773,
+        "change24h": -44.85790839323324,
         "address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4"
-      },
-      {
-        "symbol": "BUFFET",
-        "name": "Warren Buffet",
-        "launchpadSlug": "pump.fun",
-        "chain": "solana",
-        "mcapUsd": 1586,
-        "change24h": -11.586539937383911,
-        "address": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump"
-      },
-      {
-        "symbol": "BUFFETT",
-        "name": "BuffettCoin",
-        "launchpadSlug": "meteora-dbc",
-        "chain": "solana",
-        "mcapUsd": 162752,
-        "change24h": 0,
-        "address": "B7vhiAYmNJRjQqensPC1gWcUzuFCDdHYX4pEvmpbW4yc"
-      },
-      {
-        "symbol": "巴菲特",
-        "name": "致敬一代股神巴菲特",
-        "launchpadSlug": "meteora-dbc",
-        "chain": "solana",
-        "mcapUsd": 159397,
-        "change24h": -31.084331540509126,
-        "address": "FRdxBPLo41BmvfZiJv9LjQQCkYZ3Xy3g7ms3xjd6sgsv"
       }
     ],
     "suggestedLaunchpads": [],
@@ -8422,102 +8359,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Volume",
         "color": "#a3e635",
         "points": [
-          {
-            "time": 1795755600,
-            "value": 0
-          },
-          {
-            "time": 1795759200,
-            "value": 0
-          },
-          {
-            "time": 1795762800,
-            "value": 0
-          },
-          {
-            "time": 1795766400,
-            "value": 0
-          },
-          {
-            "time": 1795770000,
-            "value": 0
-          },
-          {
-            "time": 1795773600,
-            "value": 0
-          },
-          {
-            "time": 1795777200,
-            "value": 0
-          },
-          {
-            "time": 1795780800,
-            "value": 0
-          },
-          {
-            "time": 1795784400,
-            "value": 0
-          },
-          {
-            "time": 1795788000,
-            "value": 0
-          },
-          {
-            "time": 1795791600,
-            "value": 0
-          },
-          {
-            "time": 1795795200,
-            "value": 0
-          },
-          {
-            "time": 1795798800,
-            "value": 0
-          },
-          {
-            "time": 1795802400,
-            "value": 0
-          },
-          {
-            "time": 1795806000,
-            "value": 0
-          },
-          {
-            "time": 1795809600,
-            "value": 0
-          },
-          {
-            "time": 1795813200,
-            "value": 0
-          },
-          {
-            "time": 1795816800,
-            "value": 0
-          },
-          {
-            "time": 1795820400,
-            "value": 0
-          },
-          {
-            "time": 1795824000,
-            "value": 0
-          },
-          {
-            "time": 1795827600,
-            "value": 0
-          },
-          {
-            "time": 1795831200,
-            "value": 0
-          },
-          {
-            "time": 1795834800,
-            "value": 0
-          },
-          {
-            "time": 1795838400,
-            "value": 0
-          },
           {
             "time": 1795842000,
             "value": 0
@@ -8892,79 +8733,79 @@ export const NARRATIVES: Narrative[] = [
           },
           {
             "time": 1796176800,
-            "value": 1009809.4940150001
+            "value": 788804.196187
           },
           {
             "time": 1796180400,
-            "value": 3067587.051359
+            "value": 2196232.11456
           },
           {
             "time": 1796184000,
-            "value": 4145089.1716937
+            "value": 808158.008319
           },
           {
             "time": 1796187600,
-            "value": 5048852.039875
+            "value": 367303.347689
           },
           {
             "time": 1796191200,
-            "value": 455204.3520758
+            "value": 421134.22061
           },
           {
             "time": 1796194800,
-            "value": 410008.66110180004
+            "value": 383666.726151
           },
           {
             "time": 1796198400,
-            "value": 450479.95133300003
+            "value": 427583.133074
           },
           {
             "time": 1796202000,
-            "value": 232361.65219599998
+            "value": 208921.70239
           },
           {
             "time": 1796205600,
-            "value": 1033423.6709434
+            "value": 1018959.90743
           },
           {
             "time": 1796209200,
-            "value": 294286.404546858
+            "value": 294151.023116
           },
           {
             "time": 1796212800,
-            "value": 213557.34307487894
+            "value": 213553.006979
           },
           {
             "time": 1796216400,
-            "value": 200490.662623525
+            "value": 200390.366671
           },
           {
             "time": 1796220000,
-            "value": 159484.5126965273
+            "value": 159427.729055
           },
           {
             "time": 1796223600,
-            "value": 142563.927051527
+            "value": 142295.928135
           },
           {
             "time": 1796227200,
-            "value": 688811.3049033136
+            "value": 688741.885069
           },
           {
             "time": 1796230800,
-            "value": 318121.6901104353
+            "value": 318092.227602
           },
           {
             "time": 1796234400,
-            "value": 231980.73465270674
+            "value": 231979.588192
           },
           {
             "time": 1796238000,
-            "value": 161492.7803996125
+            "value": 161476.338671
           },
           {
             "time": 1796241600,
-            "value": 118286.80976431465
+            "value": 118281.401154
           },
           {
             "time": 1796245200,
@@ -8976,7 +8817,7 @@ export const NARRATIVES: Narrative[] = [
           },
           {
             "time": 1796252400,
-            "value": 109197.8848503446
+            "value": 109196.311542
           },
           {
             "time": 1796256000,
@@ -8996,11 +8837,11 @@ export const NARRATIVES: Narrative[] = [
           },
           {
             "time": 1796270400,
-            "value": 39897.0724264027
+            "value": 39856.9574546
           },
           {
             "time": 1796274000,
-            "value": 70387.87337335681
+            "value": 70387.8483159
           },
           {
             "time": 1796277600,
@@ -9008,7 +8849,7 @@ export const NARRATIVES: Narrative[] = [
           },
           {
             "time": 1796281200,
-            "value": 33465.56203837637
+            "value": 33462.516481
           },
           {
             "time": 1796284800,
@@ -9044,7 +8885,7 @@ export const NARRATIVES: Narrative[] = [
           },
           {
             "time": 1796313600,
-            "value": 24813.20472339321
+            "value": 24813.1418987
           },
           {
             "time": 1796317200,
@@ -9060,11 +8901,11 @@ export const NARRATIVES: Narrative[] = [
           },
           {
             "time": 1796328000,
-            "value": 19798.651782005494
+            "value": 19798.6391452
           },
           {
             "time": 1796331600,
-            "value": 27466.8343775031
+            "value": 27392.224046
           },
           {
             "time": 1796335200,
@@ -9072,11 +8913,11 @@ export const NARRATIVES: Narrative[] = [
           },
           {
             "time": 1796338800,
-            "value": 20587.049982792007
+            "value": 20586.8973571
           },
           {
             "time": 1796342400,
-            "value": 23462.87346047851
+            "value": 23462.8692889
           },
           {
             "time": 1796346000,
@@ -9088,11 +8929,107 @@ export const NARRATIVES: Narrative[] = [
           },
           {
             "time": 1796353200,
-            "value": 16488.332955602396
+            "value": 16488.3198726
           },
           {
             "time": 1796356800,
-            "value": 7531.604304184036
+            "value": 7531.45999434
+          },
+          {
+            "time": 1796360400,
+            "value": 11005.8501311
+          },
+          {
+            "time": 1796364000,
+            "value": 16256.4243089
+          },
+          {
+            "time": 1796367600,
+            "value": 12910.7369908
+          },
+          {
+            "time": 1796371200,
+            "value": 6210.76948873
+          },
+          {
+            "time": 1796374800,
+            "value": 19814.3734086
+          },
+          {
+            "time": 1796378400,
+            "value": 32820.2743664
+          },
+          {
+            "time": 1796382000,
+            "value": 12913.1692498
+          },
+          {
+            "time": 1796385600,
+            "value": 17637.8800288
+          },
+          {
+            "time": 1796389200,
+            "value": 13438.5693146
+          },
+          {
+            "time": 1796392800,
+            "value": 10622.2419521
+          },
+          {
+            "time": 1796396400,
+            "value": 11048.3073625
+          },
+          {
+            "time": 1796400000,
+            "value": 9353.09670713
+          },
+          {
+            "time": 1796403600,
+            "value": 7599.57443243
+          },
+          {
+            "time": 1796407200,
+            "value": 13945.0476235
+          },
+          {
+            "time": 1796410800,
+            "value": 7743.27717046
+          },
+          {
+            "time": 1796414400,
+            "value": 7770.11142203
+          },
+          {
+            "time": 1796418000,
+            "value": 5186.65908108
+          },
+          {
+            "time": 1796421600,
+            "value": 12823.1931003
+          },
+          {
+            "time": 1796425200,
+            "value": 9843.29331195
+          },
+          {
+            "time": 1796428800,
+            "value": 6971.71816827
+          },
+          {
+            "time": 1796432400,
+            "value": 11280.3348933
+          },
+          {
+            "time": 1796436000,
+            "value": 19306.4812734
+          },
+          {
+            "time": 1796439600,
+            "value": 12954.4753623
+          },
+          {
+            "time": 1796443200,
+            "value": 5319.2203744
           }
         ]
       }
@@ -9103,10 +9040,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Daily volume",
         "color": "#a3e635",
         "points": [
-          {
-            "time": 1793750400,
-            "value": 0
-          },
           {
             "time": 1793836800,
             "value": 0
@@ -9217,22 +9150,26 @@ export const NARRATIVES: Narrative[] = [
           },
           {
             "time": 1796169600,
-            "value": 21030811.74082
+            "value": 11798070.8045
           },
           {
             "time": 1796256000,
-            "value": 1109143.9989553294
+            "value": 1109025.97495
+          },
+          {
+            "time": 1796342400,
+            "value": 366223.835669
           }
         ]
       }
     ],
-    "volume30dUsd": 22918018.70205633,
-    "volumeChange24h": -92.46659403896203,
+    "volume30dUsd": 14051383.5774,
+    "volumeChange24h": -64.27856088120319,
     "volumeCaveat": null,
     "provenance": {
-      "chartAnchor": "2026-12-04T05:00:00+00:00",
-      "volumeScope": "Sum of 4 identified coins' trading volume across all their indexed pools on Solana, attributed to launch origin; not all-market coverage. Current membership reconstructed retrospectively.",
-      "dailyEnd": "2026-12-04T00:00:00+00:00",
+      "chartAnchor": "2026-12-05T05:00:00+00:00",
+      "volumeScope": "Sum of 1 identified coins' trading volume across all their indexed pools on Solana, attributed to launch origin; not all-market coverage. Current membership reconstructed retrospectively.",
+      "dailyEnd": "2026-12-05T00:00:00+00:00",
       "dailyScope": "30 complete UTC days of the current constituents' all-pool volume (Codex daily token bars). Membership is today's, applied to past days.",
       "sources": [
         {
@@ -9267,8 +9204,8 @@ export const NARRATIVES: Narrative[] = [
     "status": null,
     "mindshare": null,
     "change24h": null,
-    "volume24hUsd": 368865.3871870323,
-    "volume7dUsd": 12839961.288628172,
+    "volume24hUsd": 156229.77127613092,
+    "volume7dUsd": 12996191.059904303,
     "launches24h": null,
     "launches7d": null,
     "startedAt": null,
@@ -9279,128 +9216,128 @@ export const NARRATIVES: Narrative[] = [
         "color": "#38bdf8",
         "points": [
           {
-            "time": 1796274000,
-            "value": 86992.2454543
+            "time": 1796360400,
+            "value": 10082.9541486
           },
           {
-            "time": 1796277600,
-            "value": 67950.40740484999
+            "time": 1796364000,
+            "value": 3617.18375403
           },
           {
-            "time": 1796281200,
-            "value": 62414.25254182
+            "time": 1796367600,
+            "value": 2000.047227
           },
           {
-            "time": 1796284800,
-            "value": 9531.1617060595
+            "time": 1796371200,
+            "value": 2816.117134823303
           },
           {
-            "time": 1796288400,
-            "value": 5125.5025699548005
+            "time": 1796374800,
+            "value": 2938.50898516
           },
           {
-            "time": 1796292000,
-            "value": 2919.70561308568
+            "time": 1796378400,
+            "value": 5456.7411750317315
           },
           {
-            "time": 1796295600,
-            "value": 5087.988457948611
+            "time": 1796382000,
+            "value": 2396.52795199
           },
           {
-            "time": 1796299200,
-            "value": 3488.5567133356
+            "time": 1796385600,
+            "value": 1857.2157585
           },
           {
-            "time": 1796302800,
-            "value": 2169.571221062393
+            "time": 1796389200,
+            "value": 3235.06312752
           },
           {
-            "time": 1796306400,
-            "value": 2182.82963639
+            "time": 1796392800,
+            "value": 8111.16965594
           },
           {
-            "time": 1796310000,
-            "value": 5807.462248081517
+            "time": 1796396400,
+            "value": 6055.16338481
           },
           {
-            "time": 1796313600,
-            "value": 3422.165890818133
+            "time": 1796400000,
+            "value": 10470.5920364
           },
           {
-            "time": 1796317200,
-            "value": 8521.499631840596
+            "time": 1796403600,
+            "value": 3865.90927678
           },
           {
-            "time": 1796320800,
-            "value": 2206.2841168008
+            "time": 1796407200,
+            "value": 7035.28164736
           },
           {
-            "time": 1796324400,
-            "value": 5037.77607458
+            "time": 1796410800,
+            "value": 2217.53757614
           },
           {
-            "time": 1796328000,
-            "value": 7872.12146627
+            "time": 1796414400,
+            "value": 4998.00620802
           },
           {
-            "time": 1796331600,
-            "value": 2675.0050761
+            "time": 1796418000,
+            "value": 10566.7608117
           },
           {
-            "time": 1796335200,
-            "value": 1834.61312178
+            "time": 1796421600,
+            "value": 6891.34525132
           },
           {
-            "time": 1796338800,
-            "value": 13874.805184103732
+            "time": 1796425200,
+            "value": 4677.82145718
           },
           {
-            "time": 1796342400,
-            "value": 25752.6918098
+            "time": 1796428800,
+            "value": 6578.4388897
           },
           {
-            "time": 1796346000,
-            "value": 9151.77221756668
+            "time": 1796432400,
+            "value": 7290.19491225
           },
           {
-            "time": 1796349600,
-            "value": 6670.870055850783
+            "time": 1796436000,
+            "value": 22122.734577905903
           },
           {
-            "time": 1796353200,
-            "value": 5613.863216733501
+            "time": 1796439600,
+            "value": 13037.9424828
           },
           {
-            "time": 1796356800,
-            "value": 22562.2357579
+            "time": 1796443200,
+            "value": 7910.51384517
           }
         ]
       }
     ],
     "contenders": [
       {
-        "id": "solana:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-        "name": "Fortnite Inu",
-        "symbol": "FI",
-        "share": null,
-        "change24h": null,
-        "color": "#4895ef",
-        "launchpadSlug": "pump.fun",
-        "address": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-        "explorerUrl": "https://solscan.io/token/MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-        "measuredVolumeShare": 52.357953009338885
-      },
-      {
         "id": "solana:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
         "name": "FORTNITE INFINITE",
         "symbol": "INFINITE",
         "share": null,
         "change24h": null,
-        "color": "#7c83ff",
+        "color": "#4895ef",
         "launchpadSlug": "pump.fun",
         "address": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
         "explorerUrl": "https://solscan.io/token/daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
-        "measuredVolumeShare": 47.642046990661115
+        "measuredVolumeShare": 99.98655987533016
+      },
+      {
+        "id": "solana:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
+        "name": "Fortnite Inu",
+        "symbol": "FI",
+        "share": null,
+        "change24h": null,
+        "color": "#7c83ff",
+        "launchpadSlug": "pump.fun",
+        "address": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
+        "explorerUrl": "https://solscan.io/token/MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
+        "measuredVolumeShare": 0.013440124669850319
       }
     ],
     "topLaunchpads": null,
@@ -9432,22 +9369,22 @@ export const NARRATIVES: Narrative[] = [
     ],
     "exampleTokens": [
       {
-        "symbol": "FI",
-        "name": "Fortnite Inu",
-        "launchpadSlug": "pump.fun",
-        "chain": "solana",
-        "mcapUsd": 1775,
-        "change24h": -99.83138542191284,
-        "address": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
-      },
-      {
         "symbol": "INFINITE",
         "name": "FORTNITE INFINITE",
         "launchpadSlug": "pump.fun",
         "chain": "solana",
-        "mcapUsd": 123770,
-        "change24h": 10.435015201557313,
+        "mcapUsd": 113336,
+        "change24h": -8.425400617774498,
         "address": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or"
+      },
+      {
+        "symbol": "FI",
+        "name": "Fortnite Inu",
+        "launchpadSlug": "pump.fun",
+        "chain": "solana",
+        "mcapUsd": 1483,
+        "change24h": -16.45036779575441,
+        "address": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
       }
     ],
     "suggestedLaunchpads": [],
@@ -9457,102 +9394,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Volume",
         "color": "#38bdf8",
         "points": [
-          {
-            "time": 1795755600,
-            "value": 0
-          },
-          {
-            "time": 1795759200,
-            "value": 0
-          },
-          {
-            "time": 1795762800,
-            "value": 0
-          },
-          {
-            "time": 1795766400,
-            "value": 0
-          },
-          {
-            "time": 1795770000,
-            "value": 0
-          },
-          {
-            "time": 1795773600,
-            "value": 0
-          },
-          {
-            "time": 1795777200,
-            "value": 0
-          },
-          {
-            "time": 1795780800,
-            "value": 0
-          },
-          {
-            "time": 1795784400,
-            "value": 0
-          },
-          {
-            "time": 1795788000,
-            "value": 0
-          },
-          {
-            "time": 1795791600,
-            "value": 0
-          },
-          {
-            "time": 1795795200,
-            "value": 0
-          },
-          {
-            "time": 1795798800,
-            "value": 0
-          },
-          {
-            "time": 1795802400,
-            "value": 0
-          },
-          {
-            "time": 1795806000,
-            "value": 0
-          },
-          {
-            "time": 1795809600,
-            "value": 0
-          },
-          {
-            "time": 1795813200,
-            "value": 0
-          },
-          {
-            "time": 1795816800,
-            "value": 0
-          },
-          {
-            "time": 1795820400,
-            "value": 0
-          },
-          {
-            "time": 1795824000,
-            "value": 0
-          },
-          {
-            "time": 1795827600,
-            "value": 0
-          },
-          {
-            "time": 1795831200,
-            "value": 0
-          },
-          {
-            "time": 1795834800,
-            "value": 0
-          },
-          {
-            "time": 1795838400,
-            "value": 0
-          },
           {
             "time": 1795842000,
             "value": 0
@@ -10128,6 +9969,102 @@ export const NARRATIVES: Narrative[] = [
           {
             "time": 1796356800,
             "value": 22562.2357579
+          },
+          {
+            "time": 1796360400,
+            "value": 10082.9541486
+          },
+          {
+            "time": 1796364000,
+            "value": 3617.18375403
+          },
+          {
+            "time": 1796367600,
+            "value": 2000.047227
+          },
+          {
+            "time": 1796371200,
+            "value": 2816.117134823303
+          },
+          {
+            "time": 1796374800,
+            "value": 2938.50898516
+          },
+          {
+            "time": 1796378400,
+            "value": 5456.7411750317315
+          },
+          {
+            "time": 1796382000,
+            "value": 2396.52795199
+          },
+          {
+            "time": 1796385600,
+            "value": 1857.2157585
+          },
+          {
+            "time": 1796389200,
+            "value": 3235.06312752
+          },
+          {
+            "time": 1796392800,
+            "value": 8111.16965594
+          },
+          {
+            "time": 1796396400,
+            "value": 6055.16338481
+          },
+          {
+            "time": 1796400000,
+            "value": 10470.5920364
+          },
+          {
+            "time": 1796403600,
+            "value": 3865.90927678
+          },
+          {
+            "time": 1796407200,
+            "value": 7035.28164736
+          },
+          {
+            "time": 1796410800,
+            "value": 2217.53757614
+          },
+          {
+            "time": 1796414400,
+            "value": 4998.00620802
+          },
+          {
+            "time": 1796418000,
+            "value": 10566.7608117
+          },
+          {
+            "time": 1796421600,
+            "value": 6891.34525132
+          },
+          {
+            "time": 1796425200,
+            "value": 4677.82145718
+          },
+          {
+            "time": 1796428800,
+            "value": 6578.4388897
+          },
+          {
+            "time": 1796432400,
+            "value": 7290.19491225
+          },
+          {
+            "time": 1796436000,
+            "value": 22122.734577905903
+          },
+          {
+            "time": 1796439600,
+            "value": 13037.9424828
+          },
+          {
+            "time": 1796443200,
+            "value": 7910.51384517
           }
         ]
       }
@@ -10138,10 +10075,6 @@ export const NARRATIVES: Narrative[] = [
         "label": "Daily volume",
         "color": "#38bdf8",
         "points": [
-          {
-            "time": 1793750400,
-            "value": 0
-          },
           {
             "time": 1793836800,
             "value": 0
@@ -10257,21 +10190,21 @@ export const NARRATIVES: Narrative[] = [
           {
             "time": 1796256000,
             "value": 710448.258684
+          },
+          {
+            "time": 1796342400,
+            "value": 169041.3796488659
           }
         ]
       }
     ],
-    "volume30dUsd": 12770209.854256,
-    "volumeChange24h": -82.67576632178654,
-    "volumeCaveat": {
-      "text": "Fortnite Inu traded over 10× its market cap in 24h (52% of this volume); it may include wash or bot trading.",
-      "flaggedShare": 52.357953009338885,
-      "threshold": 10
-    },
+    "volume30dUsd": 12939251.233904867,
+    "volumeChange24h": -57.645857620976784,
+    "volumeCaveat": null,
     "provenance": {
-      "chartAnchor": "2026-12-04T05:00:00+00:00",
+      "chartAnchor": "2026-12-05T05:00:00+00:00",
       "volumeScope": "Sum of 2 identified coins' trading volume across all their indexed pools on Solana, attributed to launch origin; not all-market coverage. Current membership reconstructed retrospectively.",
-      "dailyEnd": "2026-12-04T00:00:00+00:00",
+      "dailyEnd": "2026-12-05T00:00:00+00:00",
       "dailyScope": "30 complete UTC days of the current constituents' all-pool volume (Codex daily token bars). Membership is today's, applied to past days.",
       "sources": [
         {
