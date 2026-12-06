@@ -1,8 +1,8 @@
 // Generated offline by import-frames-snapshot.mjs.
 export const FEE_COVERAGE = {
-  "value": 1571962,
+  "value": 1311116.14,
   "kind": "covered subtotal",
-  "financialAnchor": "2026-12-05T00:00:00Z",
+  "financialAnchor": "2026-12-06T00:00:00Z",
   "includedSlugs": [
     "pump.fun",
     "pons",
@@ -27,10 +27,6 @@ export const FEE_COVERAGE = {
     "binance-alpha": "Execution-route fees may overlap underlying venues; no component partition"
   },
   "history30d": [
-    {
-      "time": 1793836800,
-      "value": 2272911.01
-    },
     {
       "time": 1793923200,
       "value": 2325730.37
@@ -146,6 +142,10 @@ export const FEE_COVERAGE = {
     {
       "time": 1796342400,
       "value": 1571962
+    },
+    {
+      "time": 1796428800,
+      "value": 1311116.14
     }
   ],
   "change30d": null,
