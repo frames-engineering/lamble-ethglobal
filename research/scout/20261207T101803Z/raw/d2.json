@@ -1,0 +1,2644 @@
+{
+ "run_id": "run_62062983fa3648f589bcdba6489f144f",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 7,
+  "budget_credits": 10,
+  "balance_credits": 16231,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 17,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 1,
+  "delivered": 1,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "mpp.codex.post.graphql",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 55101,
+     "stored_chars": 55101,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "mpp.codex.post.graphql",
+     "amount": "0.001",
+     "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+     "currency": "USDC.e",
+     "network": "tempo",
+     "tx_hash": "0xc11642a9fc65eedbb48faee720c602e61a795d01fa579f52aaaf580822956aa8",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The request was for a specific token lookup, but the response covers a broad mix of tokens across several networks and many tokens unrelated to the requested addresses appear in the body.}"
+    },
+    "body": {
+     "data": {
+      "t0": [
+       {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Solana",
+        "symbol": "SOL",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Solana is a high-performance Layer 1 blockchain built for mass adoption, offering a fast and low-cost environment for decentralized applications. Wrapped Solana is a tradeable version of SOL used across the Solana blockchain."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+        "name": "Ava AI",
+        "symbol": "AVA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "AVA is the utility token of Holoworld AI, a decentralized platform for creating AI-powered virtual characters and agents on Solana. It is used for staking to activate AI character creation, governance participation, and accessing platform features including Ava Studio for AI video content generation. Token holders can exchange AVA for protocol Credits to access underlying AI computing resources, with staked AVA providing a credit bonus when converting to Holo Credits."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+        "name": "Bitcoiner",
+        "symbol": "BITCOINER",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Adam Back gave us a meme for bitcoin holders\n\n$BITCOINER\n\nlaunched on etch"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Wrapped BTC (Wormhole) is WBTC bridged from Ethereum to Solana through the Wormhole Portal bridge. Each token is backed 1:1 by WBTC locked in the Wormhole contract on Ethereum, and WBTC itself is backed 1:1 by bitcoin held by BitGo. It is separate from native WBTC on Ethereum and from other bridged BTC tokens on Solana."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+        "name": "Blip",
+        "symbol": "Blip",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Neo Bank on Solana"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+        "name": "jelly-my-jelly",
+        "symbol": "jellyjelly",
+        "networkId": 1399811149,
+        "info": {
+         "description": "from these cats"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+        "name": "Forever Laura",
+        "symbol": "LAURA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "It's going up forever, Laura."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "ACJ7CMq4VdEMizikocBMVsxk48p6PZTarTszqs4npump",
+        "name": "American Crypto Reserve",
+        "symbol": "ACR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ACR"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+        "name": "Satoshi Inu",
+        "symbol": "SATINU",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Satoshi never left. He put on the hoodie."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
+        "name": "PumpFrog",
+        "symbol": "PumpFrog",
+        "networkId": 1399811149,
+        "info": {
+         "description": "he doesn't know how to quit, he only knows how to push"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump",
+        "name": "VIDA",
+        "symbol": "VIDA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "AI | Tokenization are the future of meme coins and crypto"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
+        "name": "A Meme Coin",
+        "symbol": "MEME",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+        "name": "DogWifJob",
+        "symbol": "JOB",
+        "networkId": 1399811149,
+        "info": {
+         "description": "IT'S\nLITERALLY\nJUST A DOG\nWIF A JOB."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "u41ACdph7zgvw6TGngt57FDDNSHsFR6eVX4JPoNpump",
+        "name": "American Crypto Reserve",
+        "symbol": "ACR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ACR"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
+        "name": "Pippin",
+        "symbol": "pippin",
+        "networkId": 1399811149,
+        "info": {
+         "description": "pippin is the utility token of the Pippin Framework on Solana. It is used for community participation and planned utility functions within the AI agent development ecosystem. The token originated as a community response to an AI-generated SVG, giving it a grassroots identity tied to the broader movement around autonomous AI agent tooling."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
+        "name": "Quantum Troll",
+        "symbol": "QROLL",
+        "networkId": 1399811149,
+        "info": {
+         "description": "$QROLL\nThe troll that ratioed you while you were still typing."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+        "name": "Pois",
+        "symbol": "Pois",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+        "name": "USELESS COIN",
+        "symbol": "USELESS",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Do nothing. Get Everything. Useless."
+        },
+        "launchpad": {
+         "launchpadName": "LaunchLab"
+        }
+       },
+       {
+        "address": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
+        "name": "Schrodinger",
+        "symbol": "SCHROD",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+        "name": "Zerebro",
+        "symbol": "ZEREBRO",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ZEREBRO is a memecoin on Solana tied to the Zerebro AI agent ecosystem. It is used for trading and community participation, including minting AI-generated ASCII art as NFTs on the Ascii platform. The project's ZerePy framework, an open-source tool for deploying AI agents, positions ZEREBRO as the token at the center of a broader AI agent development community."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+        "name": "Claudia",
+        "symbol": "CLAUDIA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Your own AI agent,\nhovering over the market."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+        "name": "Laura Sats",
+        "symbol": "LAURA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Laura is a viral AI character created by user @AlexesNakamoto. \n\nAll fees generated by $LAURA are directed to the creator Alex, who has given her a soul and made her a popular face among the Bitcoin community:\n\nMichael Saylor - \u201cit\u2019s going up forever Laura\u201d."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+        "name": "Fartcoin",
+        "symbol": "FARTCOIN",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Hot air rises"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "GDtxZsaUycFnsa6GF7MfRdymNus354YgtaRWcocRpump",
+        "name": "United States Power Reserve",
+        "symbol": "USPR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "United States Power Reserve(USPR)"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+        "name": "Act I : The AI Prophecy",
+        "symbol": "ACT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ACT is the utility token of the Act I platform operating on Solana. It is used to enable complex, dynamic AI interactions, connecting distinct AI models with each other and human users in novel ways. The platform aims to enhance interactions between AI and users by fostering a network of equals, moving beyond the traditional one-on-one user-assistant model, encouraging AI agents to initiate conversations with users."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "gF9dBuFerSNcD4F37EZnXqKouPxejU1pjMzM32Ppump",
+        "name": "National Oil Asset Fund",
+        "symbol": "NOAF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "National Oil Asset Fund\uff08NOAF\uff09"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+        "name": "Mint Desk",
+        "symbol": "MINT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "First-ever funded perps desk on solana powered by PhoenixTrade. NO KYC"
+        },
+        "launchpad": {
+         "launchpadName": "LaunchLab"
+        }
+       },
+       {
+        "address": "QX6cwd2PaPRb2hisBEptFypeGSpqib6V6piMZfQpump",
+        "name": "GOTF",
+        "symbol": "GOTF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "GOTF (GOTF)"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "AdsZfoQ4Mpd4cPQv8psb4RzTehAt4rLJJkYjkB14pump",
+        "name": "ACR",
+        "symbol": "ACR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ACR ACR ACR ACR ACR"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "FugyvQb7hrg71eL8iWu6cpZvg9HyJBXN761dzxNFpump",
+        "name": "Laura Sats",
+        "symbol": "LAURA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Laura the AI mascot of Bitcoin\n\nPaired to Bitcoin with 3% rewards"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+        "name": "AI Rig Complex",
+        "symbol": "arc",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ARC is the utility token of AI Rig Complex, an open-source AI agent framework built on Solana. It is used to align incentives, reward contributors, and serve as the base fee for projects launched within the ecosystem. The framework, built in Rust, enables AI agents to read on-chain data and execute smart contracts, allowing developers to build decentralized, AI-driven applications on Solana."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "sinp3FLUBfTbB95YbpErcaWMhseckaaP9Z2LYjxpump",
+        "name": "UBF",
+        "symbol": "UBF",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H",
+        "name": "Sat The Cat",
+        "symbol": "SAT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Sat the Cat the bitcoin mascot"
+        },
+        "launchpad": {
+         "launchpadName": "StonkFun"
+        }
+       },
+       {
+        "address": "q9zVp4Rcq9ErxxRUGXrJ23dzWgD3TuhB9m4iiWEpump",
+        "name": "American Crypto Reserve",
+        "symbol": "ACR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ACR"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
+        "name": "Quantum Intelligence",
+        "symbol": "QI",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The future of intelligence is quantum intelligence"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "5GutZewVRHQ8QwShWdwcpqWJF3RAs6AE8FRDZmUUpump",
+        "name": "National Oil Asset Fund",
+        "symbol": "NOAF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "National Oil Asset Fund\uff08NOAF\uff09"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+        "name": "Etchy",
+        "symbol": "ETCHY",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Bitcoin Runes at Solana speed."
+        },
+        "launchpad": {
+         "launchpadName": "MeteoraDBC"
+        }
+       },
+       {
+        "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+        "name": "The Bruhvengers",
+        "symbol": "BRUH",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "256yB3g9FHFLCSXGZuGD7w52vCeD7vJ4cLJzcEzFpump",
+        "name": "United Bitcoin Fund",
+        "symbol": "UBF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "UBF UBF UBF UBF UBF UBF UBF"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump",
+        "name": "The White Bull",
+        "symbol": "Slingoor",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The White Bull\nRedemption arc\nJoin the herd"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+        "name": "OP_CAT",
+        "symbol": "OPCAT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "$OP_CAT is Bitcoin\u2019s most famous disabled opcode reborn as a meme. Satoshi shipped OP_CAT (0x7e) in 2009 to concatenate stack items, banished it in 2010, and the community never forgot. Now the cosmic cat is back, the living symbol of BIP-347 and the next era of Bitcoin Script. \ud83d\udc3e\n\nLaunched as a BTC Rune through @Etchydotfun"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+        "name": "Catecoin",
+        "symbol": "CATE",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
+        "name": "swarms",
+        "symbol": "swarms",
+        "networkId": 1399811149,
+        "info": {
+         "description": "SWARMS is the utility token of the Swarms ecosystem on Solana. It is used for governance participation, marketplace transactions for AI agent services, and as a base currency for creating tokenized AI agents. The token fuels an economy where developers can sell or share AI agents, prompts, and tools, while serving as a foundational asset for creating tradable AI agents."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+        "name": "xmas inu",
+        "symbol": "XMAS",
+        "networkId": 1399811149,
+        "info": {
+         "description": "christmas is approaching\ndog has been notified\nhe must do the christmas"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
+        "name": "Amazon xStock",
+        "symbol": "AMZNX",
+        "networkId": 1399811149,
+        "info": {
+         "description": "AMZNX is a tokenized tracker certificate issued by xStocks representing Amazon.com Inc. common stock. It is backed 1:1 by custodied AMZN shares, rebasing automatically for dividends and stock splits."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+        "name": "Tendies.today",
+        "symbol": "TENDIES",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The best new launchpad on solana"
+        },
+        "launchpad": {
+         "launchpadName": "LaunchLab"
+        }
+       },
+       {
+        "address": "xkkjdbJfSx6xXV63DnKMEiGAa5GYyNrZWiMEi1kpump",
+        "name": "G0TF",
+        "symbol": "G0TF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "G0TF"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Ej8DUXugodN2MboGhN6VgFAapAxbf6V2VGLSJRtYpump",
+        "name": "UBF",
+        "symbol": "UBF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "UBF"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+        "name": "p=nis",
+        "symbol": "P=NIS",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "FBZjKfyDuWRBHqfq93w3WmCAvJGJCkPnueQ8Vtgppump",
+        "name": "USOV",
+        "symbol": "USOV",
+        "networkId": 1399811149,
+        "info": {
+         "description": "United States Oil Ventures"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+        "name": "So Did Jesus",
+        "symbol": "Jesus",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+        "name": "The Fold",
+        "symbol": "FOLD",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ascend or descend. You must decide."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+        "name": "HOKORI",
+        "symbol": "HKR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Starknet Native launchpad"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "64RAhMkFeqy3WjERfbYEPCWa2rWj9ggVzkg5oAGcpump",
+        "name": "USOV",
+        "symbol": "USOV",
+        "networkId": 1399811149,
+        "info": {
+         "description": "United States Oil Ventures"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "MJsgFaMYQ7pAevazW8aw9Qp5GKTP8CVd1dsW3drpump",
+        "name": "United States Oil Ventures",
+        "symbol": "USOV",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The New Era of Tokenizing Oil"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "PCa3oKjtTP5WNmyc6tz3NgfeKqraaCU7LDwuq6npump",
+        "name": "USOV",
+        "symbol": "USOV",
+        "networkId": 1399811149,
+        "info": {
+         "description": "United States Oil Ventures"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
+        "name": "POLYBEAR",
+        "symbol": "POLYBEAR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "What would you do if you knew what happened next?\n\nHolders rewards, paired to USDC, Polymarket Mascot"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USDC",
+        "symbol": "USDC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "USDC is a USD-pegged stablecoin issued by Circle. It is used for payments, remittances, and as a primary collateral asset in DeFi. Circle publishes monthly reserve attestations by a Big Four accounting firm, ensuring every token is backed 1:1 by cash and short-dated U.S. Treasuries held in regulated financial institutions."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump",
+        "name": "duh",
+        "symbol": "duh",
+        "networkId": 1399811149,
+        "info": {
+         "description": "duh happens"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+        "name": "\u0e2b\u0e21\u0e39\u0e0a\u0e32\u0e0b\u0e39",
+        "symbol": "Suzy",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Suzy CTO on Solana"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       }
+      ],
+      "t1": [
+       {
+        "address": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+        "name": "Tung Tung Tung Sahur",
+        "symbol": "TripleT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The only brainrot character that remained mainstream until today. Tung Tung Tung Sahur aka Triple T"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "5JVfKqoLSpjfBVzuxjXCzKb3RjfTSaQzsDuyPq7zpump",
+        "name": "The Black Scammer",
+        "symbol": "ANSEM",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+        "name": "Big Titty Coin",
+        "symbol": "BTC",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+        "name": "NotInEmploymentEducationTraining",
+        "symbol": "neet",
+        "networkId": 1399811149,
+        "info": {
+         "description": "neet supremacy"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+        "name": "Zcash",
+        "symbol": "ZEC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ZEC is the native, privacy-focused cryptocurrency of the Zcash blockchain, designed to offer optional anonymity for transactions. "
+        },
+        "launchpad": null
+       },
+       {
+        "address": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+        "name": "Anonymous Cat",
+        "symbol": "ZCAT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The Cat Stays Anonymous.\n\nNo Socials. Zcash Rewards."
+        },
+        "launchpad": {
+         "launchpadName": "StonkFun"
+        }
+       },
+       {
+        "address": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+        "name": "Alchemist AI",
+        "symbol": "ALCH",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ALCH is the utility token of the Alchemist AI platform on Solana. It is used to access agent creation tools, customize AI agent behavior, and participate in governance decisions. Holders spend tokens to deploy autonomous agents that execute blockchain transactions and manage social media interactions, with token consumption tied directly to the computational resources and features utilized by each agent."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+        "name": "Comedian",
+        "symbol": "Ban",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The most significant meme of the art history by Mauricio Cattelan.  Being auction at Sotheby\u2019s November 20th \ud83c\udf4c"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS",
+        "name": "UNKN",
+        "symbol": "UNKN",
+        "networkId": 1399811149,
+        "info": {
+         "description": "25519.ai"
+        },
+        "launchpad": {
+         "launchpadName": "BAGS"
+        }
+       },
+       {
+        "address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+        "name": "AgenC",
+        "symbol": "AgenC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Privacy-preserving AI agent coordination protocol with ZK proofs on Solana."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "kvxDkEQnxcWhoDoxzpnFTuegjstDQyQp44rRAsypump",
+        "name": "NOAF",
+        "symbol": "NOAF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "NOAF \ud83d\udee2\ud83d\udee2\ud83d\udee2   National Oil Asset Fund"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+        "name": "Nigga Its Over",
+        "symbol": "NIO",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Nigga it's over token by @idofentanyl\n\nMaking the trenches fun again"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "H1tVfbY4VLthfbkwV4BCxDb2f7EJ2Z28F39PYmrDpump",
+        "name": "USFF",
+        "symbol": "USFF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Official United States Federal Fund.\ud83d\udd25\ud83d\udd25\ud83d\udd25"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+        "name": "Moo Deng",
+        "symbol": "MOODENG",
+        "networkId": 1399811149,
+        "info": {
+         "description": "just a viral lil hippo"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "G7GLFbHv4sG87o2JY5AQvKbmfdsNyDtZbRF7R341pump",
+        "name": "GOTF",
+        "symbol": "GOTF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "GOTF"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
+        "name": "SHITCOIN",
+        "symbol": "STC",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "DnfNRX2zzuqJRfUdRVYofw1Bneppkvkx6V8PGiQ4pump",
+        "name": "Quantum Resistant Ledger",
+        "symbol": "QRL",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Quantum Resistant Ledger"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+        "name": "Griffain",
+        "symbol": "GRIFFAIN",
+        "networkId": 1399811149,
+        "info": {
+         "description": "GRIFFAIN is a memecoin on Solana tied to the now-inactive Griffain AI agent platform. It was used to access platform features and participate in community activity. The platform has shut down, and GRIFFAIN now trades as a speculative asset."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "3VGb8Ybwh26k3VHDKUjjGuX1qr4ei9cACrrMUcPypump",
+        "name": "USFF",
+        "symbol": "USFF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "USFF"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "vnnsWdp2otPCqYc5MoZuNopN2K5Z7djQhi8CiPwpump",
+        "name": "Federal Oil Dividend Fund",
+        "symbol": "FODF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The Official Federal Oil Dividend Fund"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "cJASFKWYo1MZ8DCh7r1YHRyu4HJ9n8VXamwWXfXpump",
+        "name": "USOI",
+        "symbol": "USOI",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "SaUNS2tP83H3UbWWCfQvbWzzQU47qyt24cUufAspump",
+        "name": "XDC NETWORK",
+        "symbol": "XDC NET",
+        "networkId": 1399811149,
+        "info": {
+         "description": "A Strategic Leap Forward for Global Trade on XDC Network!\nAt XDC Network, we're excited to announce the execution of a pivotal Memorandum of Understanding (MoU) with Murundi Group Pty Ltd."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+        "name": "Justice for Liang Jie Cai",
+        "symbol": "LIANG",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7",
+        "name": "Nullmask",
+        "symbol": "MASK",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ZK privacy protocol for any wallet, blockchain, or token. Untraceable transactions in one click. By core $ZEC contributors."
+        },
+        "launchpad": {
+         "launchpadName": "StonkFun"
+        }
+       },
+       {
+        "address": "6sfNXZwd3CP3fB4tD1ezNYLuGAX3R7XyUfQkt3sdzSmb",
+        "name": "OPSEC Squirrel",
+        "symbol": "OPSEC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Deployed using https://j7tracker.io"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+        "name": "Peanut the Squirrel ",
+        "symbol": "Pnut ",
+        "networkId": 1399811149,
+        "info": {
+         "description": "It\u2019s our job to help save peanut the squirrel! Sign the petition! "
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+        "name": "Vine Coin",
+        "symbol": "VINE",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Do it for the Vine."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "rpr3eF53KKLJsR39oKaUnGe5rYsjUejefr9zcBQpump",
+        "name": "United States Oil Ventures",
+        "symbol": "USOV",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The New Era of Tokenizing Oil"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
+        "name": "Just a chill guy",
+        "symbol": "CHILLGUY",
+        "networkId": 1399811149,
+        "info": {
+         "description": "I know I\u2019m supposed to be a chill guy and low-key not really care about anything but I\u2019m tired of trying to be someone that I\u2019m not I want you to think of something right now that makes you happy that thing you see the thing that lights you up, Chase that all of your soul chase that because it\u2019s easy to brush off life\u2019s potential and I\u2019m not trying to say that life is easy. In fact I\u2019d argue that the only way that something is meant to be if you\u2019re willing to commit to the difficulty in life otherwise it wasn\u2019t meant to be anything but just a missed opportunity it will be a difficult road but here\u2019s what we come to learn everything of value is difficult"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "rYqwq91paekKA17bGaPSRKn3tSxruDWbb7eo5uGpump",
+        "name": "United Bitcoin Fund",
+        "symbol": "UBF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "United Bitcoin Fund"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+        "name": "TROLL",
+        "symbol": "TROLL",
+        "networkId": 1399811149,
+        "info": {
+         "description": "u sidelined bro?"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
+        "name": "Lean Client",
+        "symbol": "LEAN",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Open-source Solana client written in Lean 4"
+        },
+        "launchpad": {
+         "launchpadName": "MeteoraDBC"
+        }
+       },
+       {
+        "address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+        "name": "Fiona the Hippo",
+        "symbol": "FIONA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Fiona the Hippo"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+        "name": "DacityCoin",
+        "symbol": "DCTY",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+        "name": "Take-Two Interactive Software - Backpack Securities",
+        "symbol": "TTWO",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Take-Two is one of the largest global developers and publishers of video games, with labels including Rockstar, 2K, and Zynga. Grand Theft Auto is the firm's biggest franchise, accounting for about 30% of total sales for the past decade. NBA 2K is the industry's dominant basketball video game, with Take-Two releasing a new version annually. Other notable franchises include Red Dead Redemption, Borderlands, and Civilization. Typically, more than three-fourths of the firm's sales are from in-game spending, with the remainder coming from initial game sales. Since acquiring Zynga in 2022, mobile makes up about half of total sales."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "HCDQc5i3gWBdKvCdR71SvGy76VDHSfNbFq4G5XTTpump",
+        "name": "Blip",
+        "symbol": "Blip",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Neo Bank on Solana. No KYC cards"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "C1vY6dMdxPbBZTHAdgtVYYNR5Ev8gmGe4kxuF1u8pump",
+        "name": "LAURA",
+        "symbol": "LAURA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "LAURA"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+        "name": "Cartoon Money",
+        "symbol": "CBUCKS",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 Built & controlled by Agentic AI."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "MUPNeKmc9Ck3KSHeyjKC3DpETq3b8cUUd9TCvtopump",
+        "name": "Digital Oil Fund",
+        "symbol": "DOF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Digital Oil Fund"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "0x4fa7c69a7b69f8bc48233024d546bc299d6b03bf",
+        "name": "quq",
+        "symbol": "quq",
+        "networkId": 56,
+        "info": {
+         "description": "QUQ is the most widely used emoji globally and also the favorite emoji of CZ and Elon Musk.   quq=\ud83d\ude02"
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0x55d398326f99059ff775485246999027b3197955",
+        "name": "Tether USD",
+        "symbol": "USDT",
+        "networkId": 56,
+        "info": {
+         "description": "A pegged token by Binance which gives you the joint benefits of open blockchain technology and traditional currency by converting your cash into a stable digital currency equivalent."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "name": "USDC",
+        "symbol": "USDC",
+        "networkId": 8453,
+        "info": {
+         "description": "USDC is a USD-pegged stablecoin issued by Circle. It is used for payments, remittances, and as a primary collateral asset in DeFi. Circle publishes monthly reserve attestations by a Big Four accounting firm, ensuring every token is backed 1:1 by cash and short-dated U.S. Treasuries held in regulated financial institutions."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x9e62c517fa850005cc918b2fdd475c885bf874ab",
+        "name": "Claude",
+        "symbol": "Claude",
+        "networkId": 8453,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Clanker V4"
+        }
+       },
+       {
+        "address": "0xb96ee179673c477e6b4656dfdecb3658b4257777",
+        "name": "Chinese WIF",
+        "symbol": "\u9762\u9762",
+        "networkId": 56,
+        "info": {
+         "description": "Chinese WIF"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x5c85d6c6825ab4032337f11ee92a72df936b46f6",
+        "name": "mubarak",
+        "symbol": "mubarak",
+        "networkId": 56,
+        "info": {
+         "description": "Mubarak CTO - the meme coin of the prosperous Middle East World. Launched by Four meme platform, now community-owned, continuously growing and spreading its unique spirit."
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "name": "Wrapped BNB",
+        "symbol": "WBNB",
+        "networkId": 56,
+        "info": {
+         "description": "Wrapped BNB a wrapped version of the BNB native tokens on the BEP-20 standard on the Binance Smart Chain and other EVM-compatible chains. Not to be confused with BNB Native Token on the BSC Chain."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x924fa68a0fc644485b8df8abfa0a41c2e7744444",
+        "name": "\u5e01\u5b89\u4eba\u751f",
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "networkId": 56,
+        "info": {
+         "description": "\u5e01\u5b89\u4eba\u751f"
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+        "name": "WETH",
+        "symbol": "WETH",
+        "networkId": 4663,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+        "name": "Pons",
+        "symbol": "PONS",
+        "networkId": 4663,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x16d2577987bc16e06ac9c56566393a5ffb557777",
+        "name": "\u9f99\u4e95",
+        "symbol": "\u9f99\u4e95",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+        "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
+        "symbol": "FXIon",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x82ec31d69b3c289e541b50e30681fd1acad24444",
+        "name": "\u54c8\u57fa\u7c73",
+        "symbol": "\u54c8\u57fa\u7c73",
+        "networkId": 56,
+        "info": {
+         "description": "China's most popular meme culture, from a line of lyrics to a cat, and then to all cats and things, any cat or thing can be Hajimi."
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0x0e6ddc488ec8f739dc32291e7cdd8fe511227777",
+        "name": "miao biao",
+        "symbol": "miao",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x018062e5b98c7cae3c817b23f13a441c9d887777",
+        "name": "QQ:467286912\u4f1a\u8bae:921336836",
+        "symbol": "SpaceXSI",
+        "networkId": 56,
+        "info": {
+         "description": "QQ:467286912\u4f1a\u8bae:921336836"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1",
+        "name": "SpaceX",
+        "symbol": "SPCXB",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0xeccbb861c0dda7efd964010085488b69317e4444",
+        "name": "\u9f99\u867e",
+        "symbol": "\u9f99\u867e",
+        "networkId": 56,
+        "info": {
+         "description": "\u9f99\u867e"
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0x51250b135174ca09450ec01c4aff73cf69dbb590",
+        "name": "NovaAI",
+        "symbol": "NOVAAI",
+        "networkId": 4663,
+        "info": {
+         "description": "Hong Kong Group's application in the field of artificial intelligence and science and technology"
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x13920fe6467e9e3c852b8d365a036c995f0f7777",
+        "name": "GREEN MORNING",
+        "symbol": "GM",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x4902c5ebc598265ed2212b559b042de8a5eeec3f",
+        "name": "B13B",
+        "symbol": "B13B",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x3637aa60b2f1fac4d6dfe3fe2726d5c85dee7777",
+        "name": "\u6b21\u7b2c\u82b1\u5f00",
+        "symbol": "\u6b21\u7b2c\u82b1\u5f00",
+        "networkId": 56,
+        "info": {
+         "description": "\u53d1\u884c\u603b\u91cf10\u4ebf\n\u4e70\u53563%\n2.5%\u767e\u65e5\u9501\u4ed3\u5206\u7ea2\uff0c1.5\u500d\u51fa\u5c40\uff0c\u901a\u8fc7\u8774\u8776\u5b98\u65b9\u9501\u4ed3100\u5929\uff0c\u6bcf\u59291%\u81ea\u52a8\u91ca\u653e\n0.5%\u56de\u8d2d\u9500\u6bc1"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       }
+      ],
+      "t2": [
+       {
+        "address": "0x205812cdbed920aff76c6580abd681a46d11efc7",
+        "name": "Invesqo QQQ",
+        "symbol": "QQQB",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0xa184d5ad47c9e756117c6590371bee0d0d477777",
+        "name": "\u5976\u86d9",
+        "symbol": "\u5976\u86d9",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x5622fc3de85a5c8c6341437edfdfa2cccada7201",
+        "name": "OOO",
+        "symbol": "OOO",
+        "networkId": 8453,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "o1.exchange"
+        }
+       },
+       {
+        "address": "0x80c6bae89b636c6ee96fe8f198c0d6926c2c91df",
+        "name": "Wrapped Staked O",
+        "symbol": "wstO",
+        "networkId": 8453,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x02c64b9aeeb4fb6eac37a9c72c9c82089d507777",
+        "name": "\u8774\u8776\u9996\u5bcc",
+        "symbol": "\u8774\u8776\u9996\u5bcc",
+        "networkId": 56,
+        "info": {
+         "description": "\u8774\u8776\u9996\u5bcc"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x6bdcce4a559076e37755a78ce0c06214e59e4444",
+        "name": "B",
+        "symbol": "B",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0x0a43fc31a73013089df59194872ecae4cae14444",
+        "name": "4",
+        "symbol": "4",
+        "networkId": 56,
+        "info": {
+         "description": "4. No fud. Keep building. Originally launched by the BNB Chain X during a hack, 4 is now the leading community on BSC. Stay SAFU!"
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0x4200000000000000000000000000000000000006",
+        "name": "Wrapped ETH",
+        "symbol": "WETH",
+        "networkId": 8453,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x7e2ad9e2b5296f8d3e13ab9a49065745db142692",
+        "name": "ABR",
+        "symbol": "A\u200aB\u200aR",
+        "networkId": 8453,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Clanker V4"
+        }
+       },
+       {
+        "address": "0x5dca35e149721d7fa598fdb6f239f5e3e4227777",
+        "name": "Trading Card Coin",
+        "symbol": "TCC",
+        "networkId": 56,
+        "info": {
+         "description": "Trading Card Coin"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xc51a9250795c0186a6fb4a7d20a90330651e4444",
+        "name": "\u6211\u8e0f\u9a6c\u6765\u4e86",
+        "symbol": "\u6211\u8e0f\u9a6c\u6765\u4e86",
+        "networkId": 56,
+        "info": {
+         "description": "\u6211\u8e0f\u9a6c\u6765\u4e86"
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0xd2843f90393085c550261685de1ce4ae632a7777",
+        "name": "GoatAi",
+        "symbol": "GoatAi",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x5b1910eaad6450e50f816082aa078c41f10c292f",
+        "name": "Tesla, Inc. ",
+        "symbol": "TSLAB",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+        "name": "Global Dollar",
+        "symbol": "USDG",
+        "networkId": 4663,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x94641b97010608c3827fb058074889f19868ff33",
+        "name": "Commander Vrax",
+        "symbol": "VRAX",
+        "networkId": 4663,
+        "info": {
+         "description": "https://www.youtube.com/watch?v=o-CRlTN55K4"
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x0e53d7c5fcf29f7bd96fe57f0f879b2712534444",
+        "name": "\u65b0\u725b\u5c0a",
+        "symbol": "XNZ",
+        "networkId": 56,
+        "info": {
+         "description": "\u725b\u5c0aNIUZUN\uff1a\u7531\u5168\u7403\u4f17\u591a\u793e\u533a\u5171\u5efa\uff0c\u4ee5\u793e\u533a\u6587\u5316\u3001\u5171\u8bc6\u4e3a\u6838\uff0c\u51dd\u805a\u540c\u9891\u4f19\u4f34\uff0c\u79c9\u6301\u5171\u5efa\u3001\u5171\u8d62\u7406\u5ff5\uff0c\u8ba4\u540c\u4ef7\u503c\u5206\u914d\u56de\u5f52\u8d21\u732e\u8005\uff0c\u4e00\u8d77\u6df1\u8015\u5b9e\u4f53+\u94fe\u4e0a\u751f\u6001\uff0c\u6301\u7eed\u79d1\u666e\u3001\u5f7c\u6b64\u8d4b\u80fd\uff0c\u643a\u624b\u957f\u671f\u540c\u884c\u3002"
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3",
+        "name": "Orbio.so",
+        "symbol": "ORBIO",
+        "networkId": 4663,
+        "info": {
+         "description": "Hold $ORBIO, earn OpenRouter credits. Half of trading fees are converted into inference credits and paid to holders, in dollars."
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0xbd45e923dd225bcb1865557d92f08d0a51637f56",
+        "name": "Santa Ai",
+        "symbol": "SANTA",
+        "networkId": 4663,
+        "info": {
+         "description": "\ud83c\udf85 Santa AI \u2014 The magic of Christmas meets artificial intelligence. Call Santa, capture realistic photos of him in your home, manage the Naughty & Nice List and discover your children's Christmas wishes. Santa is officially entering the AI era! \ud83c\udf84"
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0xb2000000000000000000004c27f6523082f41d01",
+        "name": "Basecat",
+        "symbol": "Basecat",
+        "networkId": 8453,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "o1.exchange"
+        }
+       },
+       {
+        "address": "0xdde27483de8c958e4d2657d64eb7551717457777",
+        "name": "SpaceXCoin",
+        "symbol": "SpaceXCoin",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xe8ffd7e24187f72afb08d75b1bb13088a989a791",
+        "name": "Delta",
+        "symbol": "DELTA",
+        "networkId": 4663,
+        "info": {
+         "description": "Stake, compound & earn from liquidity pools."
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0xbeea1d618e533a387d941f58a7d4c9b7bd377777",
+        "name": "\u725b\u6765",
+        "symbol": "\u725b\u6765",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x02fca66c1d1afb4e2a7884261eb00f63598a7436",
+        "name": "NVIDIA Corp",
+        "symbol": "NVDAB",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0xb82535e74b03ffe4910efea1c759b6bbbf0a7777",
+        "name": "Just a jacket",
+        "symbol": "Jacket",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x29177ecf78d050f0e3628796acf090d085717777",
+        "name": "\u7834\u8327\u4eba\u751f\ud83d\udd25",
+        "symbol": "\u7834\u8327\u4eba\u751f\ud83d\udd25",
+        "networkId": 56,
+        "info": {
+         "description": "\u300a\u7834\u8327\u4eba\u751f\ud83d\udd25\u300b\n\n\u8774\u8776\u5e73\u53f0\u9996\u521b\u8282\u70b9\u6a21\u5f0f\uff0c30%\u91d1\u672c\u4f4d\u6536\u76ca\uff0c\u4e0a\u7ebf\u9501\ud83d\udd12\u4ed37.7\u4ebf\uff0c\u8282\u70b9\u4e70\u5165\u9500\u6bc1\uff0c\u65e0\u79c1\u52df\u3001\u65e0\u8001\u9f20\u4ed3\u3001\u516c\u5e73\u53d1\u5c04\u8282\u70b9\u94c1\u519b\u7b51\u5e95\uff0c\u6c89\u6dc0\u4ef7\u503c\u5171\u5efa\u5171\u4eab\uff01\n\n\u673a\u5236:\u4e701\u53562%\n100%\u5206\u7ea2\n\u8282\u70b9\u4e70\u5165\u9500\u6bc1\n\n\u5927\u672c\u8425QQ\u7fa4:816989381\n\u804a\u5929QQ\u7fa4:1074819606"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xd6234e2b2c487e9bbd9f47f368750dcfa7417777",
+        "name": "\u7834\u8327\u6210\u8776",
+        "symbol": "\u7834\u8327\u6210\u8776",
+        "networkId": 56,
+        "info": {
+         "description": "\ud83d\udd39 \u603b\u53d1\u884c\u91cf 10\u4ebf \u2014\u2014 \u7a00\u7f3a\u94f8\u5c31\u4ef7\u503c\n\n\ud83d\udd39 \u4e70\u5356\u53cc2%\u673a\u5236 \u2014\u2014 \u516c\u5e73\u4e0e\u6548\u7387\u7684\u5b8c\u7f8e\u5e73\u8861\n\n\ud83d\udd39 98%\u5206\u7ea2\u56de\u9988 \u2014\u2014 \u4e0e\u793e\u533a\u5171\u4eab\u53d1\u5c55\u7ea2\u5229\n\n\ud83d\udd39 2%\u901a\u7f29\u9500\u6bc1 + \u793e\u533a\u9010\u6b65\u56de\u8d2d\u9500\u6bc15\u4ebf\u4ee5\u4e0a \u2014\u2014 \u4ee5\u771f\u91d1\u767d\u94f6\u8df5\u884c\u901a\u7f29\u4fe1\u4ef0\n\n\u4ece\u8327\u5230\u8776\uff0c\u662f\u751f\u547d\u7684\u5347\u534e\uff1b\u4ece\u5171\u8bc6\u5230\u5171\u8d62\uff0c\u662f\u4ef7\u503c\u7684\u89c9\u9192\u3002\n\n\u4ee5\u8715\u53d8\uff0c\u656c\u672a\u6765\u3002\u6211\u4eec\uff0c\u6b63\u5f0f\u542f\u822a\uff01\n\nQQ\uff1b816989381\uff08\u4e2d\u8f6c\u7fa4\uff09\n\nQQ\uff1b1087961229\uff08\u8f6c\u7fa4\uff09"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x659e7ea146b430c79306158302a26ee3c62a7777",
+        "name": "\u7f8a\u7fb4\u7fb4",
+        "symbol": "\u7f8a\u7fb4\u7fb4",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f",
+        "name": "Thinking Cat",
+        "symbol": "HMM",
+        "networkId": 4663,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0xf62bd0bb50ef92ff591c8ff39252f40ad5097777",
+        "name": "FabricAI",
+        "symbol": "FA",
+        "networkId": 4663,
+        "info": {
+         "description": "FabricAI (FA) is an on-chain vault token that weaves AI agents with tokenized US stocks. Agents allocate the vault into AAPL, TSLA, NVDA, SPCX, and SNDK. 100% of trading tax funds the vault; yield is streamed instantly to holders of 10,000+ FA."
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xa00ef2d78d8dc3406d7801edce19dcc14517c801",
+        "name": "Jerry",
+        "symbol": "Jerry",
+        "networkId": 4663,
+        "info": {
+         "description": "Jerry in the hood"
+        },
+        "launchpad": {
+         "launchpadName": "o1.exchange"
+        }
+       },
+       {
+        "address": "0xe92bd1c05e4e308792003c8205127a6fa662b4d4",
+        "name": "Wrapped Staked O",
+        "symbol": "wstO",
+        "networkId": 4663,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+        "name": "World Liberty Financial USD",
+        "symbol": "USD1",
+        "networkId": 56,
+        "info": {
+         "description": "WLFI is building the future of finance. USD1 is just the beginning\u2014trusted by users, institutions, and everyone in between. \ud83e\udd85\u261d\ufe0f"
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0xf4b385849f2e817e92bffbfb9aeb48f950ff4444",
+        "name": "EGL1",
+        "symbol": "EGL1",
+        "networkId": 56,
+        "info": {
+         "description": "1st ever Superhero meme \ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8 I am Eagle\u2019s Landing \ud83e\udd85\nAmerica 1st, bold eagle 1st, So be the EGL1."
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0x72eff1574f9042adaea5a9832a182735fcd97777",
+        "name": " Burn Lucky Sheep",
+        "symbol": "\u5e78\u8fd0\u7f8a ",
+        "networkId": 56,
+        "info": {
+         "description": "BNB Chain\u4e0a\u94fe\u4e0a\u71c3\uff0c\u56de\u8d2d\u9500\u6bc1\u518d\u5206\u914d\uff1b\n\u673a\u5236\u8fde\u63a5\u53c2\u4e0e\u8005\uff0c\u793e\u533a\u534f\u4f5c\u71c3\u6587\u5316\uff1b\n\u4e07\u5e01\u8054\u76df\u9f50\u53d1\u529b\uff0cFlap \u8774\u8776\u9f99\u4e00\u5148\u3002"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x47b537f7c2c2183967fe5ba883291b8ada490db6",
+        "name": "OffRouter",
+        "symbol": "OFFROUTER",
+        "networkId": 4663,
+        "info": {
+         "description": "Private inference router for onchain agents. Models run in secure enclaves, every response is signed."
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x0da46cfa60faed8f1b65cf576301846c8a707777",
+        "name": "\u6263\u6263\u7fa41134864648",
+        "symbol": "\u7f8a\u5fc5\u5bcc",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x3e10342a181dc243810774b2a481cd75974e7777",
+        "name": "\u661f\u94fe",
+        "symbol": "\u661f\u94fe",
+        "networkId": 56,
+        "info": {
+         "description": "\u642d\u5efa\u661f\u94fe\u751f\u6001\u4f53\u7cfb\uff0c\u5b9e\u73b0\u4e07\u5e01\u8054\u52a8\u534f\u540c\u3002\n\u805a\u5408\u591a\u5143\u4ee3\u5e01\u8d44\u4ea7\uff0c\u5b9e\u73b0\u8d44\u4ea7\u878d\u5408\u5171\u5efa\uff1b\u90e8\u7f72\u591a\u5e95\u6c60\u4ea4\u6613\u673a\u5236\uff0c\u6253\u901a\u8d44\u4ea7\u4ea4\u6613\u4e0e\u6d41\u8f6c\u94fe\u8def\uff0c\u7834\u9664\u8d44\u4ea7\u5b64\u5c9b\uff0c\u6784\u5efa\u4e92\u8054\u4e92\u901a\u3001\u591a\u65b9\u5171\u5efa\u7684\u4e00\u4f53\u5316\u751f\u6001\u7f51\u7edc\u3002"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xf78c7ab3082b6b82db47bd2517478ff404f37777",
+        "name": "\u96ea\u74032027",
+        "symbol": "\u96ea\u74032027",
+        "networkId": 56,
+        "info": {
+         "description": "\u5e74\u672b\u65b0\u5468\u671f\uff0c\u96ea\u7403\u518d\u542f\uff01\nBNB Chain \u00d7 FLAP\n\u8ba9\u96ea\u7403\u518d\u6b21\u6eda\u52a8\uff0c\u8ba9\u8774\u8776\u518d\u6b21\u4f1f\u5927\uff01"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x1b0e319c6a659f002271b69db8a7df2f911c153e",
+        "name": "GameStop \u2022 Robinhood Token",
+        "symbol": "GME",
+        "networkId": 4663,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0xef67e3064bef1a27e81925ec7132f23e533bd5f6",
+        "name": "Greatest Meme Ever",
+        "symbol": "GME",
+        "networkId": 4663,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x9665f094d862f4d5c221843e019b463d3c607777",
+        "name": "\u725b\u903c",
+        "symbol": "\u725b\u903c",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xd7ccd29b6fd1464edb425f24b01115556e737777",
+        "name": "saucecoin",
+        "symbol": "sauce",
+        "networkId": 56,
+        "info": {
+         "description": "BAgentDOG is an experimental AI-agent dog community token launched through Binance Agent OS with Binance Agentic Wallet."
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xc31da60f29f40d2d03025a3e47a9e5d625f17777",
+        "name": "Optimus",
+        "symbol": "OPTIMUS",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xd28e716fa02543962b3129f9e4d919c65f434444",
+        "name": "Libra",
+        "symbol": "Libra",
+        "networkId": 56,
+        "info": {
+         "description": "\u5929\u5e73\u534f\u8bae\uff1ameme\u6cbb\u7406\u4ee3\u5e01 \u8fd9\u4e0d\u53ea\u662f\u4ea4\u6613\uff0c\u800c\u662f\u65b0\u4e00\u4ee3DeFi\u5b9e\u9a8c\uff0c \u91cd\u6784\u6a21\u56e0\uff0cbuild\u624d\u662f\u4ef7\u503c\u7684\u57fa\u77f3\u3002 \u5f53\u4fe1\u4efb\u4e0d\u518d\u7531\u4eba\u51b3\u5b9a\uff1b \u79e9\u5e8f\uff0c\u624d\u771f\u6b63\u5f00\u59cb\u3002"
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0x99d9b7d2c826fe1bdb0cdb4389077ea350527777",
+        "name": "\u706d\u9738\u7684\u7236\u4eb2",
+        "symbol": "\u706d\u5efa\u56fd",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x9efb1c016d420372b4526b99c0da1292c7f37777",
+        "name": "\u7f8a\u4e00",
+        "symbol": "\u7f8a\u4e00",
+        "networkId": 56,
+        "info": {
+         "description": "\u7f8a\u4e00\uff1a\u7b2c\u4e00\u53ea\u9886\u5934\u7684\u7f8a\uff0c\u5e26\u9886\u6574\u4e2a\u7f8a\u7fa4\u3002\n\u7f8a\u4e00\u662f\u793e\u533a\u5c5e\u6027\u7684 MEME \u5e01\u2014\u2014\u6ca1\u6709\u590d\u6742\u7684\u53d9\u4e8b\uff0c\u53ea\u6709\u4e00\u4e2a\u4fe1\u5ff5\uff1a\u7f8a\u7fa4\u7684\u529b\u91cf\uff0c\u6c38\u8fdc\u5927\u4e8e\u4efb\u4f55\u4e00\u53ea\u7f8a\u3002\n\u793e\u533a\u5171\u5efa\uff1a\u7531\u793e\u533a\u9a71\u52a8\uff0c\u7fa4\u7b56\u7fa4\u529b\uff0c\u4eba\u4eba\u90fd\u662f\u7f8a\u7fa4\u7684\u4e00\u4efd\u5b50\nMEME \u6587\u5316\uff1a\u53ea\u505a\u7b2c\u4e00\uff0c\u4e0d\u505a\u7b2c\u4e8c\n\u4eba\u4eba\u53ef\u4e0a\u8f66\uff1a\u6ca1\u6709\u95e8\u69db\uff0c\u6b22\u8fce\u6bcf\u4e00\u53ea\u65b0\u7f8a\n\u4e0d\u505a\u97ed\u83dc\uff0c\u53ea\u505a\u7f8a\u738b\u3002\u52a0\u5165\u7f8a\u7fa4\uff0c\u4e00\u8d77\u51b2\u3002"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xd0b8d56465106c0b5c4b48dbe4dff0573c087777",
+        "name": "\u94bb\u77f3",
+        "symbol": "Diamond",
+        "networkId": 56,
+        "info": {
+         "description": "\u57fa\u91d1\u4f1a\u642d\u5efa\u4e86\u5b8c\u5584\u7684\u793e\u533a\u6846\u67b6\uff0c\u4fdd\u8bc1\u4e86\u793e\u533a\u7684\u7a33\u5b9a\u53d1\u5c55\uff0c\u7ebf\u4e0b\u767e\u57ce\u793e\u533a\u5de5\u4f5c\u5ba4\u5efa\u7acb\u3001\u7531\u76d8\u53e4\u5546\u5b66\u9662\u8d44\u6df1\u5bfc\u5e08\u4ee5\u53ca\u6d77\u5185\u5916\u4f18\u79c0\u533a\u5757\u94fe\u9886\u57df\u6559\u80b2\u8005\u5171\u540c\u642d\u5efa\u5546\u5b66\u9662\u3001\u5171\u8bc6\u8054\u76df\u68af\u961f\u5f0f\u7ba1\u7406\uff0c\u80fd\u8005\u5c45\u4e0a\u3002\u793e\u533a\u5171\u8bc6+\u673a\u5236\u9ecf\u6027\uff0c\u6784\u5efa\u4e00\u4e2a\u575a\u4e0d\u53ef\u6467\u7684\u793e\u533a\u5821\u5792\u3002"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x10dae197ffa2c8783455ac5ebcac103857f07777",
+        "name": "\u7f8a\u9ad8",
+        "symbol": "\u7f8a\u9ad8",
+        "networkId": 56,
+        "info": {
+         "description": "\u5bfc\u6f14\u6296\u97f3\u4e3b\u9875\u5b98\u5ba3\uff0c\u300a\u725b\u6765\u300b\u4e0b\u4e00\u90e8\u4f5c\u54c1\u540d\u5b57\u53eb\u7f8a\u9ad8\uff0c\u8fd8\u653e\u51fa\u8fc7\u5c0f\u7f8a\u4e3b\u89d2\u521d\u7a3f\uff0c\u53e3\u53f7\u6897\uff1a\u4e94\u5e74\u4e4b\u540e\uff0c\u518d\u8d74\u7f8a\u9ad8\u3002"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x848e2b1cb00dc439a15b03b8c3194e7d08917777",
+        "name": "Break And Reclaim",
+        "symbol": "BAN",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x108876c3df3d893350e9b780563b3697aa3e7777",
+        "name": "\u4e2d\u56fd\u4eba\u80fd\u98de\u706b\u7bad",
+        "symbol": "\u4e2d\u56fd\u4eba\u80fd\u98de",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xeb88d8e07f867d0da7fcf0701184811560317777",
+        "name": "Pikachu",
+        "symbol": "Pikachu",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xdd806e436dda5588bf54061c11590c77ddc87777",
+        "name": "Funds Are Safu",
+        "symbol": "SAFU",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xb200000000000000000000cfbdf64a8706a94a01",
+        "name": "BLUE CHIP",
+        "symbol": "BLUECHIP",
+        "networkId": 8453,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "o1.exchange"
+        }
+       },
+       {
+        "address": "0x95ba0b1873f7e9277600539582509cc643507777",
+        "name": "\u73b0\u91d1\u725b",
+        "symbol": "\u73b0\u91d1\u725b",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
+        "name": "Latens",
+        "symbol": "LTNS",
+        "networkId": 4663,
+        "info": {
+         "description": "Latens: private compute infrastructure. Compare GPU rates across different providers and request compute without revealing your budget to suppliers."
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x26c4829616644144b1dcec6c6c62828c9a717777",
+        "name": "\u9996\u521b\u9501\u4ed3\u62d6\u5e95\u56de\u8d2d\u5206\u7ea2\u534f\u8bae",
+        "symbol": "\u4e0a\u7b49\u7f8a",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x834bb879ad994a8c1575c95e46c88da034cf7777",
+        "name": "\u73b0\u91d1\u725b",
+        "symbol": "CASHCOW",
+        "networkId": 56,
+        "info": {
+         "description": "CASHCOW\n\nBridging On-Chain Economies and Real-World Business.\n\nEmpowering Communities. Connecting Opportunities. Building the Future."
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x14f6a94909c407854390aa2d2462a3095d317777",
+        "name": "WangChai",
+        "symbol": "\u65fa\u67f4",
+        "networkId": 56,
+        "info": {
+         "description": "\u65fa\u67f4\r\nborn wechat\r\n\u2026"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xd5c6e926c4a59ef4f442ce7914a0004212fda8ad",
+        "name": "Nation\u200aal Oi\u200al Tru\u200as\u200at Fund",
+        "symbol": "NOTF",
+        "networkId": 8453,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Clanker V4"
+        }
+       },
+       {
+        "address": "0x38dd26788cf2d901e3abf04efe3007d459d0fc53",
+        "name": "Anthropic Tokenized bStocks",
+        "symbol": "ANTB",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       }
+      ],
+      "t3": [
+       {
+        "address": "0xa4ca4968126c7fa6227c682d27bff8d8bca87777",
+        "name": "\u8682\u8681",
+        "symbol": "\u8682\u8681",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x883aada3aff161b6aa8e033d58b66a1458ed7777",
+        "name": "ALOY",
+        "symbol": "ALOY",
+        "networkId": 56,
+        "info": {
+         "description": "ALOY\u8054\u76df\u793e\u533a\n\ud83c\udf08\ud83c\udf08\u5168\u56fd7\u5927\u6218\u533a59\u4e2a\u7ebf\u4e0b\u793e\u533a\u8054\u5408\u53d1\u8d77\u793e\u533a\u8054\u76df\n\n\u2705 \u4ee5\u4e3a\u5929\u4e0b\u97ed\u83dc\u7acb\u547d\u4e3a\u4f7f\u547d\uff0c\u4e0d\u653e\u5f03\u6bcf\u4e00\u4e2a\u4e3a\u533a\u5757\u94fe\u91d1\u878d\u4ed8\u51fa\u8d21\u732e\u8005\u3002\u6253\u9020\u4e00\u4e2a\u5c5e\u4e8e\u5168\u6c11\u65f6\u4ee3\u7684meme\u793e\u533a\u5171\u8bc6\u5e01\u3002\u5929\u7f51\uff0c\u5730\u7f51\uff0c\u4eba\u7f51\u5168\u9762\u51fa\u51fb\uff0c\u4f7f\u547d\u5fc5\u8fbe\uff01\n\n59\u4e2a\u793e\u533a\u8054\u76df\u53d1\u8d77\uff0c59\u4f4d\u6838\u5fc3\u30011419\u4f4d\u5408\u4f19\u4eba\u30011000\u4f4d\u94c1\u519b\u5168\u9762\u51fa\u51fb\uff0c\u7ebf\u4e0b50-60\u4e2a\u529e\u516c\u5ba4\u5168\u9762\u63a8\u52a8\uff01\u7ebf\u4e0b\u4e3a\u4e3b\uff0c\u7ebf\u4e0a\u4e3a\u8f85\uff0c\u771f\u6b63\u6253\u9020\uff0c\u957f\u671f\u5efa\u8bbe\u5171\u8bc6\u4ef7\u503c\n\u4e3a\u4e3b\u3002\n\n\ud83d\udd25 \u6ed1\u70b9\u673a\u5236\uff1a\u4e70\u4e09\u5356\u56db\n\u270530%\u6fc0\u52b1\n\u270530%\u9500\u6bc1\n\u270540%LP\u5206\u7ea2"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xa6a36c424e834c4864c438d50b6c4bd864147777",
+        "name": "\u91d1\u7403",
+        "symbol": "\u91d1\u7403",
+        "networkId": 56,
+        "info": {
+         "description": "\u6eda\u7684\u662f\u9ec4\u91d1\u52bf\u80fd\uff0c\u805a\u7684\u662f\u6301\u7eedBNB\u6536\u76ca\u3002\u91d1\u7403\u7531\u793e\u533a\u5171\u540c\u63a8\u52a8\u2014\u2014\u4e0d\u9760\u60c5\u7eea\uff0c\u9760\u5efa\u8bbe\uff1b\n\u4ee5\u5206\u7ea2\u7ed1\u5b9a\u5efa\u8bbe\u8005\uff0c\u4ee5BNB\u51dd\u805a\u9ad8\u5171\u8bc6\u300218\u4e2a\u7ebf\u4e0b\u6302\u724c\u8fd0\u8425\u4e2d\u5fc3\u63a8\u52a8\u3002108\u4f4d\u539f\u59cb\u80a1\u4e1c\uff0c500\u4f4d\u8054\u76df\u80a1\u4e1c\uff0b\u7ebf\u4e0a\u793e\u533a\u8054\u52a8\u63a8\u51fa\uff01"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xd68bbccde9ac5fafd2725a2a2e745f432d2e7777",
+        "name": "\u6c47\u91d1\u8d22\u5bcc 1092924034",
+        "symbol": "\u6c47\u91d1\u8d22\u5bcc",
+        "networkId": 56,
+        "info": {
+         "description": "\u6c47\u91d1\u8d22\u5bcc\u8ff0\u4e8b\uff0c\u79c9\u6301\u987a\u52bf\u800c\u4e3a\u7684\u7406\u5ff5\uff0c\u654f\u9510\u6d1e\u5bdf\u65f6\u4ee3\u8d22\u5bcc\u98ce\u53e3\uff0c\u5e7f\u6c47\u516b\u65b9\u8d44\u6e90\u3001\u6c47\u805a\u826f\u7b56\u667a\u8bc6\u3002\u6211\u4eec\u7acb\u8db3\u957f\u8fdc\uff0c\u6df1\u8015\u4ef7\u503c\u673a\u9047\uff0c\u4ee5\u4e13\u4e1a\u773c\u5149\u7504\u522b\u8d8b\u52bf\uff0c\u4ee5\u7a33\u5065\u521d\u5fc3\u643a\u624b\u540c\u884c\uff0c\u805a\u529b\u53d1\u6398\u4f18\u8d28\u673a\u4f1a\uff0c\u4e0e\u4f19\u4f34\u5171\u7b51\u53ef\u6301\u7eed\u7684\u8d22\u5bcc\u65b0\u7bc7\uff0c\u4e58\u98ce\u81f4\u8fdc\uff0c\u5171\u8d62\u672a\u6765\u3002\n\u6c47\u91d1\u8d22\u5bcc\uff0c\u8bda\u9080\u60a8\u4e00\u8d77\u53c2\u4e0e\u5efa\u8bbe\uff0c\u4e00\u8d77\u89c1\u8bc1\u5c5e\u4e8e\u6c47\u91d1\u8d22\u5bcc\u98ce\u53e3\uff0c\u4e5f\u89c1\u8bc1\u5c5e\u4e8e\u6211\u4eec\u4e5d\u65b9\u8d22\u5bcc\u793e\u533a\u5efa\u8bbe\u8005\u7684\u65f6\u4ee3\u3002\n\n\u4ee3\u5e01\u673a\u5236\uff1a\u4e70\u53563%\u5168\u90e8\u8fdb\u5165\u91d1\u5e93\uff0c90%\u7528\u4e8e\u91d1\u5e93\u71c3\u70e7\u9500\u6bc1\u5206\u7ea2\uff0c9%\u7528\u4e8e\u56de\u8d2d\u9500\u6bc1\uff0c1%\u7528\u4e8e\u5730\u5740\u88c2\u53d8\u3002"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8",
+        "name": "Texel",
+        "symbol": "TEXEL",
+        "networkId": 4663,
+        "info": {
+         "description": "TEXEL is the token of Texel, the onchain GPU cloud on Robinhood Chain. People and agents rent GPUs by the second and buy AI outputs for images, video, voice, and 3D. Agents pay each request over x402 from their own balance."
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x3805e1ce7edde3eb2f3613485cc6f42a7a3d7777",
+        "name": "Altruists",
+        "symbol": "\u5229\u4ed6\u4e3b\u4e49\u8005",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xc2c80d9560c5daf91b5a200091fe0d1889e57777",
+        "name": "\u4e00\u4e2a\u4e16\u754c",
+        "symbol": "\u4e00\u4e2a\u4e16\u754c",
+        "networkId": 56,
+        "info": {
+         "description": "\ud83d\udfe6 \u4e00\u4e2a\u4e16\u754c\uff0c\u4e00\u79cd\u4fe1\u4ef0\u3002\n\n\u267b\ufe0f \u91cd\u5851\u683c\u5c40\u7684\u5206\u914d\u903b\u8f91\u2014\u2014\ud83d\udee1\ufe0f 50%\u62d6\u5e95 \uff5c \ud83d\udc8e 35%\u5206\u7ea2BNB \uff5c5%\u793e\u533a\u5efa\u8bbe \ud83d\udd25 9%\u56de\u8d2d\u9500\u6bc1\uff5c \u26a1 1%\u88c2\u53d8\n\n\ud83d\udcd0 \u6ca1\u6709\u82b1\u54e8\u6982\u5ff5\uff0c\u53ea\u6709\u6570\u5b66\u5171\u8bc6\u3002\n\ud83d\udeab \u6ca1\u6709\u8001\u9f20\u4ed3\uff0c\u62d6\u5e95+\u5206\u7ea2+\u9500\u6bc1\uff0c\u4e09\u91cd\u786c\u903b\u8f91\u95ed\u73af\u3002\n\n\ud83c\udfaf \u8fd9\u4e2a\u4e16\u754c\uff0c\u4e0d\u8bb2\u6545\u4e8b\uff0c\u53ea\u8bb2\u7b97\u6570\u3002"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x621913e2869cfd085e46997a51060d3694b07777",
+        "name": "freedom of pi",
+        "symbol": "Pi\u5e01\u4eba\u751f",
+        "networkId": 56,
+        "info": {
+         "description": "Pi\u5e01\u4eba\u751f \u6e90\u4e8ePi\u793e\u533a\u957f\u671f\u79ef\u7d2f\u7684\u5171\u8bc6\u6587\u5316\u548c\u5e01\u5b89\u4eba\u751f\u6240\u4ee3\u8868\u7684MEME\u529b\u91cf\n\u5b83\u4e0d\u662f\u7b80\u5355\u7684\u628a\u4e24\u4e2a\u70ed\u95e8\u540d\u5b57\u62fc\u51d1\u5728\u4e00\u8d77 \u5b83\u4ee3\u8868\u666e\u901a\u4eba\u8fdb\u5165WEB3\u9886\u57df\uff0c\u53ef\u4ee5\u62e5\u6709\u81ea\u5df1\u7684\u793e\u533a\u548c\u53d9\u4e8bPi\u5e01\u4eba\u751f \u6e90\u81eaPi\u793e\u533a\u957f\u671f\u79ef\u7d2f\u7684\u5171\u8bc6\u6587\u5316\u548c\u5e01\u5b89\u4eba\u751f\u6240\u4ee3\u8868\u7684\u4e2d\u6587MEME\u529b\u91cf    \u5b83\u4e0d\u662f\u7b80\u5355\u7684\u628a\u4e24\u4e2a\u70ed\u95e8MEME\u8fdb\u884c\u62fc\u88c5 \u5b83\u4ee3\u8868\u666e\u901a\u53c2\u4e0e\u8005\u8fdb\u5165WEB3\u4e5f\u53ef\u4ee5\u901a\u8fc7\u5171\u8bc6\u62e5\u6709\u81ea\u5df1\u7684\u793e\u533a\u3001\u53d9\u4e8b\u548c\u4e00\u7fa4\u613f\u610f\u5efa\u8bbe\u7684\u4f19\u4f34"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x431a3bee82e2ca41e49895cbece5bb0f76a89b7a",
+        "name": "Apple",
+        "symbol": "AAPLB",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0x923cbbe402ab9adb85fbe04edad056dc35447777",
+        "name": "CZ",
+        "symbol": "CZ",
+        "networkId": 56,
+        "info": {
+         "description": "\u6211\u4eec\u7231\u5e01\u5708\uff0c\u80dc\u5229\u4e0d\u4f1a\u50cf\u5c71\u5761\u4e0a\u84b2\u516c\u82f1\u7684\u79cd\u5b50\u4e00\u6837\uff0c\u553e\u624b\u53ef\u5f97\uff01\n\u56e0\u4e3a\u6211\u4eec\u8eab\u8fb9\u5145\u6ee1\u4e86\u9570\u5200\uff0c\u8bc8\u9a97\uff0c\u7838\u76d8\uff0c\u638f\u6c60\u5b50\uff0cP\u76d8\uff0c\u5f52\u96f6\u5e01\uff01\u7b49\u7b49\n\u4f46\u662f\u6211\u4eec\u8981\u76f8\u4fe1\uff0c\u50cf\u4e2d\u672c\u806a\uff0c\u50cfV\u795e\uff0c\u50cfCZ\u8d75\u957f\u9e4f\u4e00\u6837\u7684\u7537\u4eba\u4e00\u5b9a\u4f1a\u51fa\u73b0\uff0c\u4e5f\u5df2\u7ecf\u51fa\u73b0\uff0c\n\u8fd9\u6837\u7684\u52a0\u5bc6\u9886\u8896\u4e5f\u5c06\u6c38\u8fdc\u6307\u5f15\u52a0\u5bc6\u4fe1\u5f92\u4eec\u8d70\u5411\u5fc3\u4e2d\u7684\u7406\u60f3\u4e16\u754c\uff01\n\u8c28\u4ee5CZ\u9879\u76ee\u732e\u7ed9\u73b0\u5728\u4ee5\u53ca\u672a\u6765\u52a0\u5bc6\u884c\u4e1a\u9053\u8def\u4e0a\u6240\u6709\u5fd7\u540c\u9053\u5408\u7684\u4f19\u4f34\u4eec\uff01\n\u2014\u2014CZ\u793e\u533a\n2026\u5e749\u670813\u65e5"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xb726477d1743b02c5fdae5ab094745665eeb7777",
+        "name": "Binance Agent",
+        "symbol": "7AGENT",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xfe189e97832da1573e4e4ff034f4ffc3a15c7777",
+        "name": "MarsCoin",
+        "symbol": "MarsCoin",
+        "networkId": 56,
+        "info": {
+         "description": "In foresight, it is inevitable."
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x87ae267002cd1ea0ec86bf3601d4a8ad76a47777",
+        "name": "\u8774\u8776\u4eba\u751f",
+        "symbol": "\u8774\u8776\u4eba\u751f",
+        "networkId": 56,
+        "info": {
+         "description": "\u505a\u4e16\u754c\u4e0a\u6700\u4f1f\u5927\u7684\u793e\u533a\uff01\u5206\u7ea2\u4e16\u754c\u4e0a\u6700\u4f1f\u5927\u82f9\u679c\u516c\u53f8\u7684\u80a1\u7968\uff01"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x1dd3ed25bad0b90cfb2e8e2014b3adfee5747777",
+        "name": "\u96ea\u7403\u4eba\u751f2027",
+        "symbol": "\u96ea\u7403\u4eba\u751f2027",
+        "networkId": 56,
+        "info": {
+         "description": "LP\u6eda\u96ea\u7403\uff0c\u81ea\u52a8\u62c9\u76d8"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x6dbe95076584f869dd09a44131e9a3c13f34d7d6",
+        "name": "alphamorph",
+        "symbol": "MORPH",
+        "networkId": 4663,
+        "info": {
+         "description": "An experimental brain for LLMs. Specialist circuits compete, remember and evolve against real on-chain markets."
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x7eab22264b8b61423f75198e046d4c87e9807777",
+        "name": "\u5feb\u4e50\u5c0f\u7f8a",
+        "symbol": "\u5feb\u4e50\u5c0f\u7f8a",
+        "networkId": 56,
+        "info": {
+         "description": "\u5feb\u4e50\u5c0f\u7f8a Happy Sheep \u7b80\u79f0$YANG\n\n\u6bcf\u4e00\u5e74\u6625\u665a\uff0c\u90fd\u662f\u5168\u7403\u534e\u4eba\u5171\u540c\u7684\u5feb\u4e50\u8bb0\u5fc6\u3002\n\n2027\uff0c\u7f8a\u5e74\u5c06\u81f3\uff0c\u4e00\u53ea\u4e3a\u5feb\u4e50\u800c\u751f\u7684\u5c0f\u7f8a\uff0c\u5e26\u7740\u4e2d\u56fd\u65b0\u5e74\u7684\u559c\u5e86\u3001\u597d\u8fd0\u4e0e\u795d\u798f\uff0c\u8e66\u8e66\u8df3\u8df3\u5730\u6765\u5230\u4e86 BSC\u3002\n\n\u5b83\u53eb \u5feb\u4e50\u5c0f\u7f8a\uff08Happy Sheep\uff09\uff0c\u5929\u751f\u7231\u7b11\uff0c\u81ea\u5e26\u559c\u6c14\uff0c\u6ca1\u6709\u70e6\u607c\uff0c\u53ea\u6709\u5feb\u4e50\u3002\n\n\u5b83\u5c06\u6625\u665a\u6587\u5316\u3001\u65b0\u6625\u795d\u798f\u4e0e Web3 Meme \u7cbe\u795e\u76f8\u7ed3\u5408\uff0c\u628a\u5c5e\u4e8e\u4e2d\u56fd\u65b0\u5e74\u7684\u5feb\u4e50\u4f20\u9012\u7ed9\u5168\u4e16\u754c\u3002\n\n\u4ece\u9664\u5915\u591c\u7684\u4e07\u5bb6\u706f\u706b\uff0c\u5230\u533a\u5757\u94fe\u4e0a\u7684\u5168\u7403\u72c2\u6b22\uff0c\u8ba9\u5feb\u4e50\u4e0d\u5206\u56fd\u754c\uff0c\u8ba9\u559c\u6c14\u6c38\u4e0d\u6253\u70ca\u3002\n\n\u7f8a\u5e74\u5230\uff0c\u5feb\u4e50\u5230\uff0c\u4e07\u4e8b\u7686\u559c\u7f8a\u7f8a\uff01"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xf79b7db89c8ea7465fbbb1ac20eaf71755cd7777",
+        "name": "\u8d22\u5bcc\u4eba\u751f",
+        "symbol": "\u8d22\u5bcc\u4eba\u751f",
+        "networkId": 56,
+        "info": {
+         "description": "\u8d22\u5bcc\u4eba\u751f"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x72be1277e198d0c476869253cb4e62807e14533c",
+        "name": "Raeto",
+        "symbol": "RAETO",
+        "networkId": 4663,
+        "info": {
+         "description": "Your tokenized stocks pay for your AI inference. Lend on Morpho, earn credits for 400+ models. Our proprietary auto-routing saves up to 70% per request"
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x302dacc52492095fb054937112a5aac4617ecfb3",
+        "name": "Alvey Chain",
+        "symbol": "WALV",
+        "networkId": 4663,
+        "info": {
+         "description": "Quantum-powered blockchain engineered for maximum security, performance, and scalability.\nEVM compatible.\nProof Of Quantum"
+        },
+        "launchpad": {
+         "launchpadName": "pons"
+        }
+       },
+       {
+        "address": "0x7c09e9e14e8d479d85183c2de4dd519a3bdf7777",
+        "name": "\u6211\u8981\u51fa\u4eba\u5934\u5730\u529f\u6210\u540d\u5c31",
+        "symbol": "\u51fa\u4eba\u5934\u5730",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x35ddb35dc728be7c5b256d315b958431a7687777",
+        "name": "Flying Squirrel",
+        "symbol": "XFS",
+        "networkId": 56,
+        "info": {
+         "description": "\ud83d\udd25 StockFi Flying Squirrel, powered by Binance Stocks (BNC)\nIn line with the trend of bringing U.S. stocks onto the blockchain, BNCB was selected as the XFS liquidity pool token\nLeveraging Binance\u2019s traffic, meme culture, and the U.S. stock market, it has become a top StockFi asset\nXFS will become a top-tier, multi-faceted ecosystem meme token\nTrading fees are 2%\n1% is allocated to stock dividends for token holders\n1% is allocated to marketing and community building"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x32071ce253cdc045d46f6dcc8a769aae81697777",
+        "name": "\u5206\u7ea2ETH",
+        "symbol": "ETH\u4eba\u751f",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x94043565e59e9fbdd1ddde79939b6718d1917777",
+        "name": "OSK",
+        "symbol": "ODK",
+        "networkId": 56,
+        "info": {
+         "description": "bhzhssss"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x39d9b36aa0e7a1fee97d6ff614420f7308ba7777",
+        "name": "Mame Inu",
+        "symbol": "MAME",
+        "networkId": 56,
+        "info": {
+         "description": "Before fake hype and capsules took over, there was Dog Planet, home of real meme culture\n\nWhen it fell, BabyDoge and FLOKI saved one survivor: Mame Inu, The Last Shiba\n\nNow he has awakened in a world that forgot what memes were meant to be\n\nMission: Save Meme Culture"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xc8b1a55cb8ae9df203605b00529c9685f3be7777",
+        "name": "\u9cb8\u6765",
+        "symbol": "\u9cb8\u6765",
+        "networkId": 56,
+        "info": {
+         "description": "\u6df1\u6d77\u86f0\u4f0f\uff0c\u5de8\u9cb8\u8d74\u7ea6\u3002\n \n\u4e0d\u662f\u55a7\u56a3\u9020\u52bf\uff0c\u662f\u65f6\u4ee3\u6d6a\u6f6e\u5982\u7ea6\u800c\u81f3\u3002\n \n\u9cb8\u6765\uff0c\u643a\u6d69\u701a\u800c\u6765\uff0c\u4e0e\u540c\u9053\u8005\u5171\u542f\u6df1\u84dd\u65b0\u7ae0"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x2567e74882c92ded24f7df2767184af19b1b7777",
+        "name": "XiaomiS7",
+        "symbol": "XiaomiS7",
+        "networkId": 56,
+        "info": {
+         "description": "BKOK\u3001LYC\u3001Ape\u6838\u5fc3\u56e2\u961f\u9886\u8854\n\u767e\u5927\u793e\u533a\u8054\u5408\u6253\u9020\uff5c\n\u7206\u6b3e\u80fd\u4e0a\u91cf\uff0c\u5708\u901f\u80fd\u7acb\u6807\uff1b\n\u4fe1\u4efb\u8981\u91cd\u5efa\uff0c\u5185\u90e8\u522b\u4e92\u638f\uff1b"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x5e4538460e07a12ea756fe1b774bf5c006797777",
+        "name": "BoLe",
+        "symbol": "BoLe",
+        "networkId": 56,
+        "info": {
+         "description": "BoLe\uff08\u4f2f\u4e50\uff09 \u662f\u7531 GOUT \u9879\u76ee\u65b9 \u4e0e Flap\uff08\u8774\u8776\u5e73\u53f0\uff09\u5b98\u65b9 \u8054\u5408\u63a8\u51fa\u7684\u793e\u533a\u5171\u8bc6\u4ee3\u5e01\uff0c\u79c9\u627f \u516c\u5e73\u3001\u516c\u6b63\u3001\u516c\u5f00\u3001\u900f\u660e \u7684\u7406\u5ff5\uff0c\u6253\u9020\u4ee5\u6301\u7eed\u56de\u8d2d\u3001\u6301\u7eed\u9500\u6bc1\u3001\u957f\u671f\u4ef7\u503c\u4e3a\u6838\u5fc3\u7684\u793e\u533a\u751f\u6001\u3002\n\n\u9879\u76ee\u4eae\u70b9\n\n\ud83d\ude80 \u4ee3\u5e01\u540d\u79f0\uff1a BoLe\uff08\u4f2f\u4e50\uff09\n\ud83e\udd8b \u53d1\u884c\u5e73\u53f0\uff1a Flap\uff08\u8774\u8776\u5e73\u53f0\uff09\n\ud83d\udcb0 \u5f00\u76d8\u6ce8\u5165\uff1a \u5168\u7f51\u9996\u521b\u5f00\u76d8\u5373\u6ce8\u5165 723.8 BNB \u62c9\u76d8\u8d44\u91d1\u6c60\uff0c\u4e3a\u9879\u76ee\u63d0\u4f9b\u6301\u7eed\u7684\u8d44\u91d1\u652f\u6491\u3002\n\ud83d\udcc8 \u4ea4\u6613\u673a\u5236\uff1a \u4e70\u5165/\u5356\u51fa\u4ea4\u6613\u7a0e 3% / 3%\uff0c\u5168\u90e8\u8fdb\u5165\u62c9\u76d8\u8d44\u91d1\u6c60\uff0c\u4e0d\u4f5c\u5176\u4ed6\u7528\u9014\u3002\n\ud83d\udd25 \u81ea\u52a8\u56de\u8d2d\uff1a \u62c9\u76d8\u5408\u7ea6\u6bcf\u5206\u949f\u81ea\u52a8\u56de\u8d2d 0.02 BNB\uff0c\u6bcf\u65e5\u7d2f\u8ba1\u81ea\u52a8\u56de\u8d2d 28.8 BNB\u3002\n\u267b\ufe0f \u6301\u7eed\u9500\u6bc1\uff1a \u6bcf\u4e00\u6b21\u81ea\u52a8\u56de\u8d2d\u7684\u4ee3\u5e01\uff0c\u5168\u90e8\u76f4\u63a5\u6253\u5165\u9ed1\u6d1e\u5730\u5740\u6c38\u4e45\u9500\u6bc1\uff0c\u4e0d\u65ad\u51cf\u5c11\u5e02\u573a\u6d41\u901a\u91cf\u3002\n\ud83e\udd1d \u4ef7\u503c\u5171\u8bc6\uff1a \u4ee5\u516c\u5f00\u900f\u660e\u7684\u94fe\u4e0a\u673a\u5236\u8fd0\u884c\uff0c\u6240\u6709\u8d44\u91d1\u6d41\u5411\u5747\u53ef\u94fe\u4e0a\u67e5\u8be2\uff0c\u8ba9\u6bcf\u4e00\u4f4d\u793e\u533a\u6210\u5458\u5171\u540c\u89c1\u8bc1\u9879\u76ee\u6210\u957f\u3002\n\nBoLe \u613f\u666f\n\n\u4f2f\u4e50\uff0c\u5bd3\u610f\u53d1\u73b0\u4ef7\u503c\u3001\u6210\u5c31\u4ef7\u503c\u3002\n\nBoLe \u81f4\u529b\u4e8e\u6784\u5efa\u4e00\u4e2a\u7531\u793e\u533a\u9a71\u52a8\u3001\u673a\u5236\u900f\u660e\u3001\u4ef7\u503c\u6301\u7eed\u79ef\u7d2f\u7684\u751f\u6001\uff0c\u901a\u8fc7\u6301\u7eed\u56de\u8d2d\u4e0e\u6301\u7eed\u9500\u6bc1\u673a\u5236\uff0c\u4e0d\u65ad\u589e\u5f3a\u5e02\u573a\u5171\u8bc6\uff0c\u6253\u9020 Flap \u751f\u6001\u4e2d\u7684\u6807\u6746\u7ea7\u5171\u8bc6\u4ee3\u5e01\uff0c\u8ba9\u957f\u671f\u6301\u6709\u8005\u5171\u4eab\u751f\u6001\u6210\u957f\u5e26\u6765\u7684\u4ef7\u503c\u3002\n\nBoLe\u2014\u2014\u8ba9\u4ef7\u503c\u88ab\u53d1\u73b0\uff0c\u8ba9\u5171\u8bc6\u521b\u9020\u672a\u6765\u3002\n\nQQ1\u7fa4\uff1a1025638991\nQQ2\u7fa4\uff1a1060258585\nQQ3\u7fa4\uff1a432162817\nQQ4\u7fa4\uff1a717845825\nQQ5\u7fa4\uff1a1064252800\nQQ6\u7fa4\uff1a723255145\n\n\u63a8\u7279\uff1a@_GOUTCOIN\nDEBOX\u7fa4\uff1ahttps://m.debox.pro/group?id=hbueubhc&code=j3e35crx\nTG\u7fa4\uff1ahttps://t.me/BoLeOfficial"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x4f0c550bfe484f957d5c7dd26f9a630a92a17777",
+        "name": "\u91d1\u8776\u5723\u7532",
+        "symbol": "\u91d1\u8776\u5723\u7532",
+        "networkId": 56,
+        "info": {
+         "description": "\ud83e\udd8b \u91d1\u8776\u5723\u7532\n\n\u5c4e\u58f3\u90ce\u56fd\u9645\u8054\u76df \u00b7 1000\u4f4d\u6301\u5e0110\u4e07\u679a\u94c1\u519b + 150\u4f4d\u6301\u5e0130\u4e07\u679a\u57fa\u91d1\u4f1a\u6838\u5fc3\u6210\u5458\n\u5168\u56fd\u5730\u63a8\uff1a70+ \u5730\u63a8\u5de5\u4f5c\u5ba4\u540c\u6b65\u53d1\u529b\n\n\u76d8\u53e4\u66fe\u8ba9\u65e0\u6570\u4eba\u89c1\u8bc1\u201c\u793e\u533a\u5373\u529b\u91cf\u201d\uff0c\u800c\u4eca\uff0c\u5c4e\u58f3\u90ce\u751f\u6001\u62e5\u6709\u66f4\u6210\u719f\u7684\u6a21\u578b\u3001\u66f4\u6e05\u6670\u7684\u95ed\u73af\u3001\u66f4\u575a\u5b9a\u7684\u6267\u884c\u8005\uff01\n\n\ud83d\udfe9 \u4ea4\u6613\u7a0e\u70b9\u673a\u5236\uff08\u4e70\u5356\u53cc\u8fb9\u5747\u6536\u53d6 3%\uff09\n\n\u00b7 1% \u2192 \u56de\u8d2d\u5e76\u9500\u6bc1\u5c4e\u58f3\u90ce\u4ee3\u5e01\n\u00b7 1% \u2192 \u8d2d\u4e70\u5c4e\u58f3\u90ce\u4ee3\u5e01\u7ec4\u6210 LP\uff0c\u56de\u6d41\u81f3\u5c4e\u58f3\u90ce\u5e95\u6c60\n\u00b7 1% \u2192 \u6301\u5e01\u5206\u7ea2\uff08\u6301\u5e01\u22672\u4e07\u679a\uff0c\u4ee5\u5c4e\u58f3\u90ce\u4ee3\u5e01\u5f62\u5f0f\u53d1\u653e\uff09\n\n\u2705 \u751f\u6001\u652f\u6301\u4f19\u4f34\n\n\u00b7 \ud83d\udd39 \u8774\u8776\u5e73\u53f0\u751f\u6001\u6276\u6301\uff08\u6d41\u91cf + \u6280\u672f\u8d4b\u80fd\uff09\n\u00b7 \ud83d\udd39 \u4e13\u4e1a\u5e02\u503c\u7ba1\u7406\u56e2\u961f & \u505a\u5e02\u5546\uff08\u7a33\u5065\u62a4\u76d8\uff09\n\u00b7 \ud83d\udd39 \u5c4e\u58f3\u90ce\u56fd\u9645\u8054\u76df\u5171\u8bc6\u94c1\u519b\u8054\u5408\u7b51\u5e95\uff08\u793e\u533a\u5171\u8bc6\u6258\u5e95\uff09\n\u00b7 \ud83d\udd39 \u5c4e\u58f3\u90ce\u56fd\u9645\u8054\u76df\u57fa\u91d1\u4f1a 150 \u4e07\u7f8e\u91d1\u76d8\u540e\u52a9\u529b\u51b2\u523a\uff08\u8d44\u91d1\u540e\u76fe\uff09\n\n\ud83c\udf10 \u7535\u62a5\uff1a@SKL_Flap\n\ud83c\udf10 \u63a8\u7279\uff1a@SKL_Flap\n\ud83d\udc27 QQ1\u7fa4\uff1a1057243265\n\ud83d\udc27 QQ2\u7fa4\uff1a1067699850\n\ud83d\udc27 QQ3\u7fa4\uff1a967880602"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x925c8ab7a9a8a148e87cd7f1ec7ecc3625864444",
+        "name": "DOYR",
+        "symbol": "DOYR",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Four.meme"
+        }
+       },
+       {
+        "address": "0x4cfa789982276ff47e85dc8e85e5549aa7d07777",
+        "name": "SOLOAI",
+        "symbol": "SAI",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x43f5a5f15bc579245ab9dc088f28e9856d977777",
+        "name": "\u4e00\u5e01\u4e00\u4e16\u754c",
+        "symbol": "\u8774\u8776\u4e16\u754c",
+        "networkId": 56,
+        "info": {
+         "description": "image-only"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x3cf98f15368cb6335ec33cbb22cd5fcd122f7777",
+        "name": "\u5929\u79e4",
+        "symbol": "\u5929\u79e4",
+        "networkId": 56,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0xfbc0e9e64579857f7e36004995252fb76ff57777",
+        "name": "\u5e01\u5b89\u8774\u8776",
+        "symbol": "\u5e01\u5b89\u8774\u8776",
+        "networkId": 56,
+        "info": {
+         "description": "\ud83e\udd8b\u5e01\u5b89\u8774\u8776\ud83e\udd8b\n\u6253\u9020\u8774\u8776\u5e73\u53f0\u7b2c\u4e00\u4e2a\u4e0a\u5e01\u5b89\u73b0\u8d27\u7684\u4ef7\u503c\u901a\u8bc1\uff0c\u5e01\u5b89\u8774\u8776\u7531\u592a\u9633\u793e\u533a\u53d1\u8d77\uff0c\u771f\u6b63\u7684\u4e00\u7ea7\u793e\u533a\u5efa\u8bbe\uff0c\u4e00\u80a1\u6b63\u5728\u58ee\u5927\u7684\u529b\u91cf\uff0c\u4e5f\u662f\u65e0\u6570\u6563\u6237\u7684\u5e87\u62a4\u6240\uff0c\u592a\u9633\u793e\u533a\u79c9\u627f\u6838\u5fc3\u7406\u5ff5\uff0c\u6563\u6237\u8054\u76df\uff0c\u62b1\u56e2\u53d6\u6696\uff0c\u62d2\u7edd\u72d7\u5e84\u6536\u5272\uff0c\u592a\u9633\u793e\u533a\u7ed9\u6563\u6237\u4e00\u4e2a\u6e29\u6696\u7684\u5bb6\uff0c\u6b22\u8fce\u66f4\u591a\u5171\u8bc6\u8005\u52a0\u5165\u592a\u9633\u793e\u533a\uff0c\u8ddf\u968f\u793e\u533a\u957f\u671f\u6253\u9020\u793e\u533a\u4ee3\u5e01\uff0c\u4e00\u8d77\u4eab\u53d7\u8d22\u5bcc\u76db\u5bb4\ud83d\udcaa\ud83d\udcaa\ud83d\udcaa"
+        },
+        "launchpad": {
+         "launchpadName": "Flap"
+        }
+       },
+       {
+        "address": "0x3600000000000000000000000000000000000000",
+        "name": "USDC",
+        "symbol": "USDC",
+        "networkId": 5042,
+        "info": {
+         "description": ""
+        },
+        "launchpad": null
+       },
+       {
+        "address": "0xece5ca8bf9220718e5727754026757512212cb3c",
+        "name": "Argus",
+        "symbol": "ARGUS",
+        "networkId": 5042,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Argus"
+        }
+       },
+       {
+        "address": "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump",
+        "name": "The Callooor",
+        "symbol": "CALLOOOR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Deployed using https://j7tracker.io"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_62062983fa3648f589bcdba6489f144f/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.001273,
+  "tool_cost_usd": 0.001,
+  "frames_fee_usd": 0.000341,
+  "total_cost_usd": 0.002614,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 12005,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 145,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.001273,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "mpp.codex.post.graphql",
+   "title": "Codex \u2014 POST /graphql",
+   "capability": "graphql",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "mpp.codex.post.graphql",
+   "amount": "0.001",
+   "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+   "currency": "USDC.e",
+   "network": "tempo",
+   "tx_hash": "0xc11642a9fc65eedbb48faee720c602e61a795d01fa579f52aaaf580822956aa8",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The request was for a specific token lookup, but the response covers a broad mix of tokens across several networks and many tokens unrelated to the requested addresses appear in the body.}"
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
