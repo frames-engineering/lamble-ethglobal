@@ -146,12 +146,21 @@ export class Store {
     return all<{ pool_id: string; address: string; kind: string; pool_created_at: number | null }>(this.db, "SELECT pool_id, address, kind, pool_created_at FROM pools WHERE token_id = ? ORDER BY first_observed_at", tokenId);
   }
 
-  /** Memberships recorded by the cutoff; closures recorded after it are not yet visible. */
+  /** Memberships recorded by the cutoff, with pauses and subsequent handoffs visible at their own record times. */
   memberships(cutoff: number): MembershipRowDb[] {
     return this.memo(`memberships|${cutoff}`, () =>
-      all<MembershipRowDb>(this.db, "SELECT * FROM memberships WHERE recorded_at <= ? ORDER BY effective_from, interval_id", cutoff).map((m) =>
-        m.close_recorded_at !== null && m.close_recorded_at > cutoff ? { ...m, effective_to: null, close_kind: null, close_reason: null, observed_through: null, close_recorded_at: null } : m,
-      ),
+      all<MembershipRowDb & { successor_recorded_at: number | null }>(this.db, `
+        SELECT m.*, CASE WHEN m.close_kind = 'collection_paused' AND m.effective_to IS NOT NULL THEN (
+          SELECT MIN(later.recorded_at) FROM memberships later
+          WHERE later.narrative_id = m.narrative_id AND later.token_id = m.token_id AND later.effective_from = m.effective_to
+        ) END AS successor_recorded_at
+        FROM memberships m WHERE m.recorded_at <= ? ORDER BY m.effective_from, m.interval_id
+      `, cutoff).map(({ successor_recorded_at, ...m }) => {
+        if (m.close_recorded_at !== null && m.close_recorded_at > cutoff) {
+          return { ...m, effective_to: null, close_kind: null, close_reason: null, observed_through: null, close_recorded_at: null };
+        }
+        return successor_recorded_at !== null && successor_recorded_at > cutoff ? { ...m, effective_to: null } : m;
+      }),
     );
   }
 

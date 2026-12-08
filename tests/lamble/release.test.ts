@@ -331,3 +331,47 @@ test("a retirement recorded through curation ends memberships and retires the na
   assert.deepEqual(stateAfterDrop([paused, retired], 300), { state: "retired", reason: "Retired: created without meeting the newNarrative bar", source: "candidates.json retiredNarratives" });
   assert.equal(stateAfterDrop([], 300).source, "featured runs");
 });
+
+test("legacy post-quantum pauses remain visible until a replacement interval is recorded", async () => {
+  const research = mkdtempSync(path.join(os.tmpdir(), "lamble-research-"));
+  const data = mkdtempSync(path.join(os.tmpdir(), "lamble-db-"));
+  process.env.LAMBLE_RESEARCH_DIR = research;
+  process.env.LAMBLE_DB_PATH = path.join(data, "lamble.sqlite");
+  process.env.LAMBLE_AVAILABILITY_FILE = path.join(data, "run-availability.json");
+  try {
+    const runs = ["20261013T055731Z", "20261206T065910Z"];
+    for (const run of runs) cpSync(path.join(root, "research/lamble", run), path.join(research, run), { recursive: true });
+    const { ingest, openPipelineDb } = await import("../../scripts/lamble/ingest.ts");
+    const { Store } = await import("../../scripts/lamble/release/store.ts");
+    assert.deepEqual(ingest({ rebuild: true }).ingested, runs);
+    const db = openPipelineDb();
+    try {
+      const store = new Store(db);
+      const [pause, resume] = store.dailyRuns(Number.MAX_SAFE_INTEGER);
+      const members = (cutoff: number) => store.memberships(cutoff).filter((m) => m.narrative_id === "n-post-quantum");
+      const before = members(resume!.available_at - 1);
+      assert.equal(before.length, 7);
+      assert.ok(before.every((m) => m.close_kind === "collection_paused" && m.effective_to === null && m.observed_through === pause!.runtime_at));
+
+      const after = members(resume!.available_at);
+      const open = after.filter((m) => m.effective_to === null);
+      assert.equal(open.length, 10);
+      assert.equal(new Set(open.map((m) => m.token_id)).size, open.length);
+      const ended = after.filter((m) => m.effective_to !== null);
+      assert.equal(ended.length, 2);
+      for (const earlier of ended) {
+        const later = open.find((m) => m.token_id === earlier.token_id)!;
+        assert.equal(earlier.effective_to, later.effective_from);
+        assert.deepEqual({ ...earlier, effective_to: null }, before.find((m) => m.interval_id === earlier.interval_id));
+      }
+    } finally {
+      db.close();
+    }
+  } finally {
+    rmSync(research, { recursive: true, force: true });
+    rmSync(data, { recursive: true, force: true });
+    delete process.env.LAMBLE_RESEARCH_DIR;
+    delete process.env.LAMBLE_DB_PATH;
+    delete process.env.LAMBLE_AVAILABILITY_FILE;
+  }
+});

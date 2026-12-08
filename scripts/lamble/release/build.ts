@@ -476,8 +476,8 @@ export function buildReleaseContent(ctx: BuildContext) {
         : withFreshness(derived(v, "usd", anchor, { window: { start: anchor - window, end: anchor }, coverage: { scope: `${basketTokens.length} identified coins, all indexed pools (Codex getTokenBars); not all-market coverage.`, population: "tracked_universe" }, note: notCollectedNote }), cutoff, isCollected ? 2 * DAY : 0);
     const memberRows: NarrativeMemberPublic[] = ms.map((m) => {
       const tk = tokenById.get(m.token_id)!;
-      const h = hourlyBy.get(m.token_id);
-      const dd = dailyBy.get(m.token_id);
+      const h = m.effective_to === null ? hourlyBy.get(m.token_id) : undefined;
+      const dd = m.effective_to === null ? dailyBy.get(m.token_id) : undefined;
       const vol24 = h ? sum(h.slice(-24)) : null;
       const vol7 = dd ? sum(dd.slice(-7)) : null;
       return {
@@ -530,7 +530,10 @@ export function buildReleaseContent(ctx: BuildContext) {
     });
     const flaggedShare = v24 && v24 > 0 ? fsum(flagged.map((tk) => sum(hourlyBy.get(tk.token_id)!.slice(-24)) ?? 0)) / v24 : null;
     const overlap = new Map<string, number>();
-    for (const m of ms) for (const other of overlapTokens.get(m.token_id) ?? []) if (other !== nid) overlap.set(other, (overlap.get(other) ?? 0) + 1);
+    for (const m of ms) {
+      if (m.effective_to !== null) continue;
+      for (const other of overlapTokens.get(m.token_id) ?? []) if (other !== nid) overlap.set(other, (overlap.get(other) ?? 0) + 1);
+    }
     const counts = { open: 0, collected: 0, paused: 0, inactive: 0, ended: 0 };
     for (const r of memberRows) {
       if (r.collection === "ended") counts.ended++;
