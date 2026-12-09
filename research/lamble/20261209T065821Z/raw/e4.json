@@ -1,0 +1,708 @@
+{
+ "run_id": "run_68b5463275f240ea851aa54f901b19be",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 11,
+  "budget_credits": 50,
+  "balance_credits": 1009791,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 10,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 3,
+  "delivered": 1,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 180,
+     "stored_chars": 180,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x384a01d5539136dfaff93699305e3a42e4bc6ad4472e694c4e4a88de74533c3c",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x91c4cabed4272cb2a113418542d606e844dce874c60f134743332c0fa61f46f6",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for \"Asian Lives Matter\" returned zero tweets (tweet_count 0, empty tweets list), so no data was produced for the requested query.; class adjudicated seller_error\u2192negative_result: The seller processed the search for 'Asian Lives Matter' and honestly returned tweet_count 0 with an empty tweets list, meaning nothing matched, so the tool worked and the answer is a true zero-result",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-09T07:06:52.591941279Z",
+     "query": "Asian Lives Matter",
+     "type": "top",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 175,
+     "stored_chars": 175,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0xf301a4e3b7a20533254b0d9cdb11888cdaf3f9196361edf40c6a06d88320d4cc",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x2c9e26250fdd1419f8e00270bea538282ee8cc1a235eb3ef9675d6f1c685592b",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for \"Liang Jie Cai\" returned zero tweets (tweet_count 0, empty tweets list), so there is no data produced for the requested query.; class adjudicated seller_error\u2192negative_result: The seller processed the search and honestly returned zero matching tweets (tweet_count 0, empty tweets list) for the query, so the tool worked and the result is a genuine 'nothing matches' answer.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-09T07:07:01.309229436Z",
+     "query": "Liang Jie Cai",
+     "type": "top",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 2,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 13311,
+     "stored_chars": 13311,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered",
+    "refundable": false,
+    "charged_usd": 0.005,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x7a370f95e607a6054d30803f2235c4eb265c8b68b8a1474f58ac9a222411002a",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x2ffb44d4267599f3eb7d81a00ca2de3fcd47abc338e40c64ecc8cd145a0cc93c",
+     "delivered": true,
+     "outcome": "delivered",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-09T07:07:08.078303138Z",
+     "query": "from:elonmusk",
+     "type": "top",
+     "tweet_count": 25,
+     "tweets": [
+      {
+       "id": "2125797463047258119",
+       "text": "Every child in America will receive two SpaceX shares, one from the company and one from me personally",
+       "created_at": "2026-11-26T03:43:05Z",
+       "likes": 651758,
+       "retweets": 64481,
+       "replies": 50596,
+       "quotes": 14076,
+       "bookmarks": 32735,
+       "views": 42859418,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130517494641360924",
+       "text": "True",
+       "created_at": "2026-12-09T04:18:48Z",
+       "likes": 7715,
+       "retweets": 755,
+       "replies": 549,
+       "quotes": 31,
+       "bookmarks": 301,
+       "views": 1334766,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130516374955151709",
+       "text": "RT @the_jefferymead: This is what many democrats won't show you about things Elon says. \n\nThey will just demonize him and try to justify se\u2026",
+       "created_at": "2026-12-09T04:14:21Z",
+       "likes": 0,
+       "retweets": 225,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 396938,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130516082637299916",
+       "text": "Beautiful",
+       "created_at": "2026-12-09T04:13:11Z",
+       "likes": 13062,
+       "retweets": 1203,
+       "replies": 1157,
+       "quotes": 117,
+       "bookmarks": 553,
+       "views": 910903,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130484944023752749",
+       "text": "RT @luckeyfaraday: A year ago, asking an AI to fix a bug meant spending two hours fixing the three new bugs it created.\n\nThis week a guy wa\u2026",
+       "created_at": "2026-12-09T02:09:27Z",
+       "likes": 0,
+       "retweets": 394,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 501590,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130484137098448946",
+       "text": "RT @cb_doge: Here's the full interview of SpaceX CFO Bret Johnsen at the Wells Fargo TMT Summit 2026\n\n0:00 Intro\n1:32 Life as a public comp\u2026",
+       "created_at": "2026-12-09T02:06:15Z",
+       "likes": 0,
+       "retweets": 166,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 413930,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130475067373174893",
+       "text": "RT @cb_doge: Shaun Maguire says Tesla FSD is now superhuman, and he hasn\u2019t intervened in months.\n\n\u201cTesla FSD is now superhuman and this is\u2026",
+       "created_at": "2026-12-09T01:30:13Z",
+       "likes": 0,
+       "retweets": 288,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 479033,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130464631638393002",
+       "text": "Congratulations @guggenheim Abu Dhabi. It was an honor to fly a Nova Sky Story for your opening. https://t.co/Zc8Jtr4CPL",
+       "created_at": "2026-12-09T00:48:44Z",
+       "likes": 3034,
+       "retweets": 360,
+       "replies": 240,
+       "quotes": 44,
+       "bookmarks": 272,
+       "views": 160322,
+       "author": {
+        "id": "4767021",
+        "screen_name": "kimbal",
+        "name": "\ud835\ude7a\ud835\ude92\ud835\ude96\ud835\ude8b\ud835\ude8a\ud835\ude95 \ud835\ude7c\ud835\ude9e\ud835\ude9c\ud835\ude94 \ud83e\udd20",
+        "verified": false,
+        "followers": 564936,
+        "description": "Joy To The World",
+        "avatar": "https://pbs.twimg.com/profile_images/1936532574752448512/IIBrrszS_normal.jpg"
+       }
+      },
+      {
+       "id": "2130470744878719300",
+       "text": "@kimbal @Guggenheim Cool",
+       "created_at": "2026-12-09T01:13:02Z",
+       "likes": 1514,
+       "retweets": 83,
+       "replies": 207,
+       "quotes": 10,
+       "bookmarks": 37,
+       "views": 69171,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130104871517065418",
+       "text": "Use this video to convince your friends to play #PoE2. I took the time to make a clean video that gets the gist of #PathOfExile2 across easily! \ud83d\udc40 https://t.co/0MTqqxIPrJ",
+       "created_at": "2026-12-08T00:59:11Z",
+       "likes": 3276,
+       "retweets": 252,
+       "replies": 57,
+       "quotes": 29,
+       "bookmarks": 1099,
+       "views": 218433,
+       "author": {
+        "id": "133642975",
+        "screen_name": "ScreamheartTV",
+        "name": "Screamheart",
+        "verified": false,
+        "followers": 2624,
+        "description": "YouTuber & Twitch Partner | I make builds and guides for ARPGs and MMORPGs mostly.\nhttps://t.co/wYy6Iado9p\nhttps://t.co/RisltFKt7r",
+        "avatar": "https://pbs.twimg.com/profile_images/2126209264767410176/uVwVpg-q_normal.jpg"
+       }
+      },
+      {
+       "id": "2130459419851059582",
+       "text": "@ScreamheartTV It\u2019s such a great game",
+       "created_at": "2026-12-09T00:28:02Z",
+       "likes": 2305,
+       "retweets": 116,
+       "replies": 276,
+       "quotes": 21,
+       "bookmarks": 75,
+       "views": 109032,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130450595979080047",
+       "text": "Neuralink",
+       "created_at": "2026-12-08T23:52:58Z",
+       "likes": 18716,
+       "retweets": 2103,
+       "replies": 1433,
+       "quotes": 163,
+       "bookmarks": 747,
+       "views": 2067590,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130288187377352720",
+       "text": "Das f\u00fchlt sich gro\u00dfartig an: Heute ist ein historischer Tag f\u00fcr Deutschland! https://t.co/mJ9jvGNnqf",
+       "created_at": "2026-12-08T13:07:37Z",
+       "likes": 53392,
+       "retweets": 6627,
+       "replies": 2549,
+       "quotes": 255,
+       "bookmarks": 928,
+       "views": 644122,
+       "author": {
+        "id": "833398209053605888",
+        "screen_name": "Alice_Weidel",
+        "name": "Alice Weidel",
+        "verified": false,
+        "followers": 1367112,
+        "description": "Fraktionsvorsitzende der @AfDimBundestag | @AfD-Bundessprecherin",
+        "avatar": "https://pbs.twimg.com/profile_images/1865369631885492224/sjrFObu6_normal.jpg"
+       }
+      },
+      {
+       "id": "2130392156548604152",
+       "text": "@Alice_Weidel Congratulations!",
+       "created_at": "2026-12-08T20:00:45Z",
+       "likes": 17726,
+       "retweets": 1267,
+       "replies": 420,
+       "quotes": 64,
+       "bookmarks": 203,
+       "views": 233973,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130095046297059433",
+       "text": "If you\u2019re feeling FSD 15 envy, don\u2019t feel too bad. It\u2019s definitely still jerky at times compared to FSD 14.",
+       "created_at": "2026-12-08T00:20:08Z",
+       "likes": 1372,
+       "retweets": 32,
+       "replies": 95,
+       "quotes": 5,
+       "bookmarks": 28,
+       "views": 305310,
+       "author": {
+        "id": "1263491240336769026",
+        "screen_name": "wholemars",
+        "name": "Whole Mars Catalog",
+        "verified": false,
+        "followers": 2232540,
+        "description": "\ud83e\udd16 \ud83d\ude97 \ud83e\udd16 \ud83d\ude95",
+        "avatar": "https://pbs.twimg.com/profile_images/2100121110960553984/UWLjAKcu_normal.jpg"
+       }
+      },
+      {
+       "id": "2130391638438736246",
+       "text": "@wholemars That\u2019s why I recommend most people wait for a major new FSD software release to get to its third significant point release. \n\nThat\u2019s when it truly shines.",
+       "created_at": "2026-12-08T19:58:42Z",
+       "likes": 7293,
+       "retweets": 292,
+       "replies": 396,
+       "quotes": 36,
+       "bookmarks": 235,
+       "views": 471416,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130391088187982112",
+       "text": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today!\n\nThat\u2019s our goal with Grok and Optimus: making a future that you love.",
+       "created_at": "2026-12-08T19:56:30Z",
+       "likes": 86158,
+       "retweets": 8311,
+       "replies": 12451,
+       "quotes": 2114,
+       "bookmarks": 5678,
+       "views": 5067001,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130387112579182788",
+       "text": "China really is incredible!\n\nWe need to step up our game in America in many areas, solar being particularly critical. \n\nTesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/year capacity, but a major step in the",
+       "created_at": "2026-12-08T19:40:42Z",
+       "likes": 23436,
+       "retweets": 2829,
+       "replies": 2870,
+       "quotes": 529,
+       "bookmarks": 1773,
+       "views": 3314622,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130386278852198891",
+       "text": "Register your child to be able to receive SpaceX shares and many other benefits from people like Michael Dell\u2019s generous gift!\n\nOur goal is to give kids a stake in the future.",
+       "created_at": "2026-12-08T19:37:24Z",
+       "likes": 40916,
+       "retweets": 5382,
+       "replies": 2400,
+       "quotes": 330,
+       "bookmarks": 3062,
+       "views": 3051046,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130385870029201891",
+       "text": "RT @XFreeze: These billionaires are really good people, and they know how hard it is to build a company from ground up and succeed\n\nGiving\u2026",
+       "created_at": "2026-12-08T19:35:46Z",
+       "likes": 0,
+       "retweets": 213,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 510085,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130385747089957292",
+       "text": "RT @BLKMDL3: I know so many people who have bought Teslas recently, and the biggest thing they\u2019ve all said is \u201cwow, I should\u2019ve bought one\u2026",
+       "created_at": "2026-12-08T19:35:17Z",
+       "likes": 0,
+       "retweets": 200,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 508246,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130368854308348218",
+       "text": "RT @satyanadella: Given scaling laws we continue to see the frontier models advance, and new capabilities \u201cemerge\u201d (e.g. cryptography &amp; cyb\u2026",
+       "created_at": "2026-12-08T18:28:09Z",
+       "likes": 0,
+       "retweets": 354,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 617655,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130368718480052406",
+       "text": "RT @sundarpichai: Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing with\u2026",
+       "created_at": "2026-12-08T18:27:37Z",
+       "likes": 0,
+       "retweets": 1194,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 521639,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130367125546295480",
+       "text": "RT @cb_doge: \ud83d\udea8SpaceXSI's data center is paying for a $2 million home repair program in Memphis, up to $25,000 per home. Over 800 residents\u2026",
+       "created_at": "2026-12-08T18:21:17Z",
+       "likes": 0,
+       "retweets": 486,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 576000,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      },
+      {
+       "id": "2130366045424910742",
+       "text": "RT @EvaFox: In 2015, Elon came to the White House to meet with President Obama, and he used that one-on-one meeting to ask for a safety reg\u2026",
+       "created_at": "2026-12-08T18:17:00Z",
+       "likes": 0,
+       "retweets": 175,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 575900,
+       "author": {
+        "id": "44196397",
+        "screen_name": "elonmusk",
+        "name": "Elon Musk",
+        "verified": false,
+        "followers": 239293282,
+        "description": "https://t.co/ZdBx5WABYx",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg"
+       }
+      }
+     ],
+     "cursor": "DAAHCgABHZFE5jD__-oLAAIAAAATMjEzMDM2NjA0NTQyNDkxMDc0MggAAwAAAAIAAA",
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_68b5463275f240ea851aa54f901b19be/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.001711,
+  "tool_cost_usd": 0.005,
+  "frames_fee_usd": 0.001007,
+  "total_cost_usd": 0.007718,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 14777,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 467,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.001711,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.twitter-use-x402atlas-com-search",
+   "title": "Search Twitter/X with structured filters or raw advanced-search syntax. Returns ",
+   "capability": "twitter",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x384a01d5539136dfaff93699305e3a42e4bc6ad4472e694c4e4a88de74533c3c",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x91c4cabed4272cb2a113418542d606e844dce874c60f134743332c0fa61f46f6",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for \"Asian Lives Matter\" returned zero tweets (tweet_count 0, empty tweets list), so no data was produced for the requested query.; class adjudicated seller_error\u2192negative_result: The seller processed the search for 'Asian Lives Matter' and honestly returned tweet_count 0 with an empty tweets list, meaning nothing matched, so the tool worked and the answer is a true zero-result",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0xf301a4e3b7a20533254b0d9cdb11888cdaf3f9196361edf40c6a06d88320d4cc",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x2c9e26250fdd1419f8e00270bea538282ee8cc1a235eb3ef9675d6f1c685592b",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for \"Liang Jie Cai\" returned zero tweets (tweet_count 0, empty tweets list), so there is no data produced for the requested query.; class adjudicated seller_error\u2192negative_result: The seller processed the search and honestly returned zero matching tweets (tweet_count 0, empty tweets list) for the query, so the tool worked and the result is a genuine 'nothing matches' answer.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x7a370f95e607a6054d30803f2235c4eb265c8b68b8a1474f58ac9a222411002a",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x2ffb44d4267599f3eb7d81a00ca2de3fcd47abc338e40c64ecc8cd145a0cc93c",
+   "delivered": true,
+   "outcome": "delivered",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
