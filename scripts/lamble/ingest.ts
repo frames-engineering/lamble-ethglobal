@@ -26,7 +26,7 @@ import { type AvailabilityFile, decideAvailability } from "../../src/lib/lamble/
 import { type Db, all, migrate, one, openDb, tx } from "../../src/lib/lamble/store/sqlite.ts";
 import { PIPELINE_MIGRATIONS } from "../../src/lib/lamble/store/schema.ts";
 
-export const INGEST_VERSION = "lamble-ingest-1.3.2";
+export const INGEST_VERSION = "lamble-ingest-1.3.3";
 export const TRANSFORM_VERSION = "lamble-adapters-1.2.0";
 export const ADDRESS_LABELS_PATH = "docs/data/address-labels.json";
 const RUN_ID = /^\d{8}T\d{6}Z$/;
@@ -580,6 +580,7 @@ function rebuildCurated(db: Db, latestRun: string): void {
   }
   db.exec("DELETE FROM memberships");
   const seen = new Set<string>();
+  const legacyPauses: string[] = [];
   for (const m of memberships) {
     const from = isoOrNull(m.effectiveFrom)!;
     // Interval ids are unique per (narrative, token, start), so a coin that leaves and rejoins gets a new interval.
@@ -595,6 +596,7 @@ function rebuildCurated(db: Db, latestRun: string): void {
         : closedAt !== null
           ? classifyClosure(m.closedReason ?? "", m.closedBy)
           : null;
+    if (m.effectiveTo !== null && closure?.kind === "collection_paused") legacyPauses.push(intervalId);
     db.prepare(
       `INSERT INTO memberships (interval_id, source_id, narrative_id, token_id, effective_from, recorded_at, effective_to, close_recorded_at, close_kind, close_reason, observed_through, basis, rationale, evidence_ids_json, confidence, method_version)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
@@ -617,6 +619,17 @@ function rebuildCurated(db: Db, latestRun: string): void {
       m.methodVersion ?? null,
     );
   }
+  // Older cap pauses kept the classification open, but the normalizer could emit a fresh interval on resumption.
+  // Hand off at that interval's start. Keep the original pause date, reason, and evidence on the earlier row.
+  const reconcilePause = db.prepare(`
+    UPDATE memberships AS earlier SET effective_to = (
+      SELECT MIN(later.effective_from) FROM memberships AS later
+      WHERE later.narrative_id = earlier.narrative_id AND later.token_id = earlier.token_id
+        AND later.effective_from > earlier.effective_from AND later.effective_from >= earlier.observed_through
+    ) WHERE earlier.interval_id = ?
+  `);
+  for (const intervalId of legacyPauses) reconcilePause.run(intervalId);
+
   // Lifecycle from the per-run collected sets: a narrative is collected while runs feature it; when a run drops it,
   // collection is paused (every drop before 2026-10-20 was a cap replacement) unless a retirement that ends memberships
   // is recorded for that run.
