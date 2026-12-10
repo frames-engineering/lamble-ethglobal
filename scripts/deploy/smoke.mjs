@@ -50,6 +50,28 @@ async function checkMarketCard() {
   await response.body?.cancel();
 }
 
+async function checkResearchExamples() {
+  const listing = await (await get("/api/v1/research?limit=1", "application/json")).json();
+  const slug = listing.data?.items?.[0]?.slug;
+  if (typeof slug !== "string" || !/^[a-z0-9][a-z0-9.-]{0,63}$/.test(slug)) {
+    throw new Error("No published research article to check");
+  }
+
+  const path = `/research/${slug}`;
+  const html = await (await get(path, "text/html")).text();
+  const blocks = Array.from(html.matchAll(/<pre\b[^>]*>([\s\S]*?)<\/pre>/g), ([, text]) => text);
+  const prompt = blocks.find((text) => text.startsWith("Get LAMBLE"));
+  const curlLines = blocks.find((text) => text.startsWith("# Free: identity"))?.split("\n") ?? [];
+  const discovery = `https://lamble.fun/api/v1/research/${slug}`;
+  const bundle = `${discovery}/bundle`;
+  if (!prompt?.includes(`GET ${discovery} (free)`) || !prompt.includes(`request ${bundle}.`)) {
+    throw new Error(`${path} agent prompt did not use the public HTTPS origin`);
+  }
+  if (!curlLines.includes(`curl -s ${discovery}`) || !curlLines.includes(`curl -si ${bundle}`)) {
+    throw new Error(`${path} curl examples did not use the public HTTPS origin`);
+  }
+}
+
 async function smoke() {
   const health = await (await get("/api/v1/health", "application/json")).json();
   if (health.ok !== true || health.release?.checksumVerified !== true || health.release?.validation !== true) {
@@ -61,8 +83,8 @@ async function smoke() {
       throw new Error(`${path} did not render its expected heading or contained a server rendering error`);
     }
   }));
-  await checkMarketCard();
-  console.log(`Verified ${Object.keys(pages).length} pages, release health, and the market X card at ${origin.origin}`);
+  await Promise.all([checkMarketCard(), checkResearchExamples()]);
+  console.log(`Verified ${Object.keys(pages).length} pages, release health, the market X card, and research examples at ${origin.origin}`);
 }
 
 for (let attempt = 1; attempt <= 5; attempt++) {
