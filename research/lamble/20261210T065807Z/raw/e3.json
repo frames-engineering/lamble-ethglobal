@@ -1,0 +1,928 @@
+{
+ "run_id": "run_0662a81f065449419486afe1357d2a91",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 11,
+  "budget_credits": 100,
+  "balance_credits": 999674,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 9,
+  "delivered": 1,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 16,
+     "stored_chars": 16,
+     "limit_chars": 1000000,
+     "encoding": "text"
+    },
+    "outcome": "seller_error",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0",
+     "authorized_amount": "0.005",
+     "settlement": "unconfirmed",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "valid_before": "2026-12-10T07:09:33.000Z",
+     "auth_nonce": "0x274a535d59794fe8ec6ca70c71be01633583fd1fbc3aa4fea4d3970e15fadbf2",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "",
+     "delivered": false,
+     "outcome": "seller_error",
+     "reason": "upstream error: short failure text body; class confirmed by adjudicator",
+     "long_tail": true
+    },
+    "body": "error code: 502\n"
+   },
+   {
+    "seq": 1,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 177,
+     "stored_chars": 177,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x13c7604479f70c4eb52a4631ef18254f91332e98e66e3e38c2eef6c0284a5e03",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xbc64ee15f5b121e7b079fb670f152a390789fcc64b7f569304c3d90ed02fe7dd",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for the phrase \"HOLD Act\" returned zero tweets (tweet_count 0, empty tweets list), so no real data was delivered for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the phrase search and honestly returned zero matching tweets with an empty tweets list, so the tool worked and the answer is simply no matches.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-10T07:04:27.585493108Z",
+     "query": "\"HOLD Act\"",
+     "type": "latest",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 2,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 190,
+     "stored_chars": 190,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x60d0cb29822282bf3976f162b7b927af92cd898cc2cbcd44046abec0c9be4f7a",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xe4d6f7315608829afadfc874ab74822246a7060d5eee3b4c2ad10ce8468c2c16",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for the exact phrase \"Universal Epic Income\" returned zero tweets (tweet_count 0, empty tweets list), so no data was delivered for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the exact-phrase search and honestly returned zero matching tweets (tweet_count 0, empty tweets list), so the tool worked and the answer is that nothing matches.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-10T07:05:35.403373516Z",
+     "query": "\"Universal Epic Income\"",
+     "type": "latest",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 3,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 185,
+     "stored_chars": 185,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x9454ad8754c0012d97bc0239a1ab3e728ec84b24fcd61c90966e0378ffd02ead",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x06d23dc1b980560df0dc4d48fcc8f8a347ddc31de2584db6b12606bbf8ad746b",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for 'Engrave post-quantum' returned zero tweets (tweet_count 0, empty tweets list), so no data was delivered for these args.; class adjudicated seller_error\u2192negative_result: The seller processed a valid latest-tweets search for 'Engrave post-quantum' and honestly returned tweet_count 0 with an empty tweets list, meaning nothing matched.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-10T07:05:26.935406524Z",
+     "query": "Engrave post-quantum",
+     "type": "latest",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 4,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 188,
+     "stored_chars": 188,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0xff693921be57ce7655a81effe27ba18a01ee8371bc91db17c93805d5d1ab831b",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x92d1743c16388fde11d56e235badb0b564bb45f8a9df0743882cb92bc508019c",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for the exact phrase \"United Gold Reserve\" returned zero tweets (tweet_count 0, empty tweets list), so no data was delivered for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the exact-phrase search and honestly returned zero matching tweets, so the tool worked and the empty result is a valid answer.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-10T07:05:44.069356145Z",
+     "query": "\"United Gold Reserve\"",
+     "type": "latest",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 5,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 16,
+     "stored_chars": 16,
+     "limit_chars": 1000000,
+     "encoding": "text"
+    },
+    "outcome": "seller_error",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0",
+     "authorized_amount": "0.005",
+     "settlement": "unconfirmed",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "valid_before": "2026-12-10T07:11:03.000Z",
+     "auth_nonce": "0x591ecbfd39cab1ed1f47f5e5ac774d297a85b8807634abacb26681404adba001",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "",
+     "delivered": false,
+     "outcome": "seller_error",
+     "reason": "upstream error: short failure text body; class confirmed by adjudicator",
+     "long_tail": true
+    },
+    "body": "error code: 502\n"
+   },
+   {
+    "seq": 6,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 175,
+     "stored_chars": 175,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0xbb1df919e657d9e258e1db9759c7be829bc84d588099e8ed5ee1cf4bd2cc0b6f",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x36880405f62b80a3a3d6f333e2888f820e70316fceaef67e0f93ba4f03d37a5a",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for the phrase \u56e2\u7ed3\u5c31\u662f\u529b\u91cf returned tweet_count 0 and an empty tweets list, so no real data was produced for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the phrase search and honestly returned zero matching tweets, so the empty tweets list is a genuine no-match answer rather than an error.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-10T07:05:56.283017877Z",
+     "query": "\"\u56e2\u7ed3\u5c31\u662f\u529b\u91cf\"",
+     "type": "latest",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 7,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 14143,
+     "stored_chars": 14143,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered",
+    "refundable": false,
+    "charged_usd": 0.005,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x165e2d0231de2e73f2df38c06616706d0d37c4fc6859da2f284b43554758e17f",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xe7d3f68eeb5b48b8b62a66ff159abb7762dad67c4a260ce6f773545e9241dacd",
+     "delivered": true,
+     "outcome": "delivered",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-10T07:06:59.195276564Z",
+     "query": "from:Blockstream",
+     "type": "top",
+     "tweet_count": 21,
+     "tweets": [
+      {
+       "id": "2130025895272546566",
+       "text": "SHRINCS is the hash-based post-quantum signature scheme that @blksresearch has been developing for Bitcoin, compact stateful signatures for normal use plus a robust stateless fallback, all resting on SHA-256.\n\nKeep testing and optimizing: point your agents here and help shrink it",
+       "created_at": "2026-12-07T19:45:22Z",
+       "likes": 504,
+       "retweets": 87,
+       "replies": 23,
+       "quotes": 12,
+       "bookmarks": 73,
+       "views": 27055,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130805228396294298",
+       "text": "Hash-based signatures are the most conservative post-quantum option. SHRINCS from @blksresearch makes them compact enough for Bitcoin, and it's been live on @Liquid_BTC since March 2026.\n\nOur CEO @adam3us on hardening Bitcoin against quantum and AI threats, at @DAF_Global. \ud83c\uddfa\ud83c\uddf8 https://t.co/TYkFxzrVAd",
+       "created_at": "2026-12-09T23:22:09Z",
+       "likes": 116,
+       "retweets": 12,
+       "replies": 10,
+       "quotes": 3,
+       "bookmarks": 12,
+       "views": 11311,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130856047149752693",
+       "text": "@blksresearch @Liquid_BTC @adam3us @DAF_Global Watch the full panel: https://t.co/FMqbISNQcM",
+       "created_at": "2026-12-10T02:44:05Z",
+       "likes": 2,
+       "retweets": 0,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 1299,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130800523297300961",
+       "text": "RT @BlockstreamApp: https://t.co/PCPPKdP1UF",
+       "created_at": "2026-12-09T23:03:27Z",
+       "likes": 0,
+       "retweets": 2,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 736,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130794478323814409",
+       "text": "RT @blksresearch: \"I want Bitcoin to be secure against every plausible attack, not just every attack that we think is likely.\"\n\nTim Ruffing\u2026",
+       "created_at": "2026-12-09T22:39:26Z",
+       "likes": 0,
+       "retweets": 12,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 738,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130689601882722618",
+       "text": "RT @ercwl: Get in loser, we\u2019re shrinking SHRINCS\n\nmy clanker\u2019s latest post-quantum signature scheme for Bitcoin is 52.2% smaller than the s\u2026",
+       "created_at": "2026-12-09T15:42:42Z",
+       "likes": 0,
+       "retweets": 46,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 816,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130601773446693289",
+       "text": "SHRINCS is how @blksresearch is hardening Bitcoin against quantum and AI threats. On Friday our CEO @adam3us walks through where it stands and what comes next.",
+       "created_at": "2026-12-09T09:53:42Z",
+       "likes": 135,
+       "retweets": 18,
+       "replies": 5,
+       "quotes": 0,
+       "bookmarks": 4,
+       "views": 4841,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130598150859887098",
+       "text": "RT @btcinsider__: This Friday:  Adam Back (@adam3us) joins the bitcoin++ Quantum News Hour to talk SHRINCS, a hash-based signature scheme f\u2026",
+       "created_at": "2026-12-09T09:39:18Z",
+       "likes": 0,
+       "retweets": 9,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 965,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130594240950624717",
+       "text": "RT @isabelfoxenduke: Looking forward to sharing a rare interview with one of the nine Bitcoin Core developers committed to completing PQ pr\u2026",
+       "created_at": "2026-12-09T09:23:46Z",
+       "likes": 0,
+       "retweets": 18,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 993,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130583772299157638",
+       "text": "RT @BlockstreamHelp: Happening tomorrow: @Liquid_BTC multisig services for the @BlockstreamApp will be unavailable on\n\n\ud83d\udcc5 December 10, 09:00\u2026",
+       "created_at": "2026-12-09T08:42:10Z",
+       "likes": 0,
+       "retweets": 4,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 1022,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130467204084932948",
+       "text": "Post-quantum signatures have been live on @Liquid_BTC since March.  \n\nSHRINCS from @blksresearch lets anyone lock LBTC or any Liquid asset behind a post-quantum signature. No rule change needed.  \n\nHow we're hardening Bitcoin against quantum threats: https://t.co/QnaSDfINxn",
+       "created_at": "2026-12-09T00:58:58Z",
+       "likes": 123,
+       "retweets": 16,
+       "replies": 7,
+       "quotes": 3,
+       "bookmarks": 11,
+       "views": 26677,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130438183326511579",
+       "text": "RT @BlockstreamJade: Jade firmware 1.0.42 is out, with clearer signing, a quicker way to restore and security hardening.\n\nNot sure how to u\u2026",
+       "created_at": "2026-12-08T23:03:39Z",
+       "likes": 0,
+       "retweets": 6,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 849,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130433350007435636",
+       "text": "Use Jade with your computer without a cable. Get paid on Lightning on Android while the app is closed. On iPhone, get around a reworked Home and keep a steadier connection to Jade.\n\nDesktop 3.7.0 and 5.8.0 for Android and iPhone are out now.\n\nhttps://t.co/eW1ZwjdTUb",
+       "created_at": "2026-12-08T22:44:26Z",
+       "likes": 45,
+       "retweets": 7,
+       "replies": 0,
+       "quotes": 2,
+       "bookmarks": 5,
+       "views": 5272,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130426882286031342",
+       "text": "Buying bitcoin and holding your own keys used to be two separate jobs. Now they happen in the same app.",
+       "created_at": "2026-12-08T22:18:44Z",
+       "likes": 35,
+       "retweets": 3,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 5,
+       "views": 3203,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130424445399388297",
+       "text": "https://t.co/aMYsUyMa5P",
+       "created_at": "2026-12-08T22:09:03Z",
+       "likes": 24,
+       "retweets": 2,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 2,
+       "views": 3060,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130267247830786166",
+       "text": "SHRINCS is how @blksresearch is making Bitcoin resilient against both quantum and AI threats.  \n\nThanks @LuganoPlanB for having @n1ckler on stage. https://t.co/M6zgFjgwH7",
+       "created_at": "2026-12-08T11:44:24Z",
+       "likes": 95,
+       "retweets": 20,
+       "replies": 5,
+       "quotes": 2,
+       "bookmarks": 22,
+       "views": 10384,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130265048857948227",
+       "text": "RT @LuganoPlanB: How strong are Bitcoin\u2019s signatures today, and what would it take to make Bitcoin quantum-ready? In our Plan B Forum keyno\u2026",
+       "created_at": "2026-12-08T11:35:40Z",
+       "likes": 0,
+       "retweets": 16,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 981,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130263937337929772",
+       "text": "RT @BlockstreamJade: Signing a transaction and restoring a wallet are the moments that matter most. Jade firmware 1.0.42 makes both clearer\u2026",
+       "created_at": "2026-12-08T11:31:15Z",
+       "likes": 0,
+       "retweets": 8,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 917,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130108870496313799",
+       "text": "The fastest way to learn a language is to ask the people who wrote it.",
+       "created_at": "2026-12-08T01:15:04Z",
+       "likes": 27,
+       "retweets": 2,
+       "replies": 0,
+       "quotes": 0,
+       "bookmarks": 0,
+       "views": 2961,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130105750554804435",
+       "text": "Open source, air-gapped, and always being improved. New @BlockstreamJade firmware is out now, ready to install from the @BlockstreamApp.",
+       "created_at": "2026-12-08T01:02:41Z",
+       "likes": 46,
+       "retweets": 6,
+       "replies": 1,
+       "quotes": 0,
+       "bookmarks": 4,
+       "views": 5528,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      },
+      {
+       "id": "2130090209672831056",
+       "text": "https://t.co/ZPVbAvLhq4",
+       "created_at": "2026-12-08T00:00:55Z",
+       "likes": 62,
+       "retweets": 7,
+       "replies": 1,
+       "quotes": 2,
+       "bookmarks": 15,
+       "views": 4507,
+       "author": {
+        "id": "2307692107",
+        "screen_name": "Blockstream",
+        "name": "Blockstream",
+        "verified": false,
+        "followers": 215723,
+        "description": "Building the rails for bitcoin finance. Enterprise, consumer, asset management. \n\nThe future of finance runs on \u20bf. \n\nSupport: @BlockstreamHelp",
+        "avatar": "https://pbs.twimg.com/profile_images/2113512531499126784/luO7r_u5_normal.jpg"
+       }
+      }
+     ],
+     "cursor": "DAAHCgABHZKOdF1__-sLAAIAAAATMjEzMDA5MDIwOTY3MjgzMTA1NggAAwAAAAIAAA",
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   },
+   {
+    "seq": 8,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 175,
+     "stored_chars": 175,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "negative_result",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x812e6dfd9bf2e9c5c3ec9c43c71cc3bf1d93f7e322b02537582c000eb6192be5",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x625301352e14deeb1008ba7b9438ee1f477f85b35ef2e4a1cf54bb215184c75c",
+     "delivered": false,
+     "outcome": "negative_result",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for 'memecoin meta' returned zero results: tweet_count is 0 and the tweets list is empty.; class adjudicated seller_error\u2192negative_result: The seller processed the search for 'memecoin meta' and honestly returned zero matching tweets with an empty tweets list, so the tool worked and the answer is nothing matches.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-10T07:07:04.107673943Z",
+     "query": "memecoin meta",
+     "type": "top",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_0662a81f065449419486afe1357d2a91/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.003659,
+  "tool_cost_usd": 0.005,
+  "frames_fee_usd": 0.001299,
+  "total_cost_usd": 0.009958,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 30097,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 1299,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.003659,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.twitter-use-x402atlas-com-search",
+   "title": "Search Twitter/X with structured filters or raw advanced-search syntax. Returns ",
+   "capability": "twitter",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x13c7604479f70c4eb52a4631ef18254f91332e98e66e3e38c2eef6c0284a5e03",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xbc64ee15f5b121e7b079fb670f152a390789fcc64b7f569304c3d90ed02fe7dd",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for the phrase \"HOLD Act\" returned zero tweets (tweet_count 0, empty tweets list), so no real data was delivered for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the phrase search and honestly returned zero matching tweets with an empty tweets list, so the tool worked and the answer is simply no matches.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0",
+   "authorized_amount": "0.005",
+   "settlement": "unconfirmed",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "valid_before": "2026-12-10T07:09:33.000Z",
+   "auth_nonce": "0x274a535d59794fe8ec6ca70c71be01633583fd1fbc3aa4fea4d3970e15fadbf2",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "",
+   "delivered": false,
+   "outcome": "seller_error",
+   "reason": "upstream error: short failure text body; class confirmed by adjudicator",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x9454ad8754c0012d97bc0239a1ab3e728ec84b24fcd61c90966e0378ffd02ead",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x06d23dc1b980560df0dc4d48fcc8f8a347ddc31de2584db6b12606bbf8ad746b",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for 'Engrave post-quantum' returned zero tweets (tweet_count 0, empty tweets list), so no data was delivered for these args.; class adjudicated seller_error\u2192negative_result: The seller processed a valid latest-tweets search for 'Engrave post-quantum' and honestly returned tweet_count 0 with an empty tweets list, meaning nothing matched.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x60d0cb29822282bf3976f162b7b927af92cd898cc2cbcd44046abec0c9be4f7a",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xe4d6f7315608829afadfc874ab74822246a7060d5eee3b4c2ad10ce8468c2c16",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for the exact phrase \"Universal Epic Income\" returned zero tweets (tweet_count 0, empty tweets list), so no data was delivered for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the exact-phrase search and honestly returned zero matching tweets (tweet_count 0, empty tweets list), so the tool worked and the answer is that nothing matches.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0xff693921be57ce7655a81effe27ba18a01ee8371bc91db17c93805d5d1ab831b",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x92d1743c16388fde11d56e235badb0b564bb45f8a9df0743882cb92bc508019c",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for the exact phrase \"United Gold Reserve\" returned zero tweets (tweet_count 0, empty tweets list), so no data was delivered for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the exact-phrase search and honestly returned zero matching tweets, so the tool worked and the empty result is a valid answer.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0xbb1df919e657d9e258e1db9759c7be829bc84d588099e8ed5ee1cf4bd2cc0b6f",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x36880405f62b80a3a3d6f333e2888f820e70316fceaef67e0f93ba4f03d37a5a",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for the phrase \u56e2\u7ed3\u5c31\u662f\u529b\u91cf returned tweet_count 0 and an empty tweets list, so no real data was produced for these args.; class adjudicated seller_error\u2192negative_result: The seller processed the phrase search and honestly returned zero matching tweets, so the empty tweets list is a genuine no-match answer rather than an error.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0",
+   "authorized_amount": "0.005",
+   "settlement": "unconfirmed",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "valid_before": "2026-12-10T07:11:03.000Z",
+   "auth_nonce": "0x591ecbfd39cab1ed1f47f5e5ac774d297a85b8807634abacb26681404adba001",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "",
+   "delivered": false,
+   "outcome": "seller_error",
+   "reason": "upstream error: short failure text body; class confirmed by adjudicator",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x165e2d0231de2e73f2df38c06616706d0d37c4fc6859da2f284b43554758e17f",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xe7d3f68eeb5b48b8b62a66ff159abb7762dad67c4a260ce6f773545e9241dacd",
+   "delivered": true,
+   "outcome": "delivered",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x812e6dfd9bf2e9c5c3ec9c43c71cc3bf1d93f7e322b02537582c000eb6192be5",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x625301352e14deeb1008ba7b9438ee1f477f85b35ef2e4a1cf54bb215184c75c",
+   "delivered": false,
+   "outcome": "negative_result",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The search for 'memecoin meta' returned zero results: tweet_count is 0 and the tweets list is empty.; class adjudicated seller_error\u2192negative_result: The seller processed the search for 'memecoin meta' and honestly returned zero matching tweets with an empty tweets list, so the tool worked and the answer is nothing matches.",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
