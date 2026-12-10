@@ -55,7 +55,7 @@ Node 22.13 or later (built-in `node:sqlite`, `--experimental-strip-types`).
 
 | Variable | Purpose | Default |
 |---|---|---|
-| `NEXT_PUBLIC_SITE_URL` | Canonical origin for metadata, feeds and payment resource URLs | `http://localhost:3000` |
+| `NEXT_PUBLIC_SITE_URL` | Canonical origin for API examples, feeds and payment resource URLs | `https://lamble.fun` in production builds, `http://localhost:3000` in development |
 | `NEXT_PUBLIC_FRAMES_URL` | Link target for "Powered by Frames" | `https://frames.ag` |
 | `NEXT_PUBLIC_FRAMES_MCP_URL` | Frames MCP URL shown in agent setup | unset: readers are told to use their Frames account |
 | `NEXT_PUBLIC_LAMBLE_FRAMES_LISTING` | `listed` only after the API is found in Frames search | unset: pages say "not yet listed" |

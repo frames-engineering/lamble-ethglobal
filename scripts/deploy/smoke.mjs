@@ -50,6 +50,38 @@ async function checkMarketCard() {
   await response.body?.cancel();
 }
 
+async function checkResearchExamples() {
+  const listing = await (await get("/api/v1/research?limit=1", "application/json")).json();
+  const articles = listing.data?.items;
+  if (!Array.isArray(articles)) throw new Error("Research listing did not return articles");
+  if (articles.length === 0) return "no published article to check";
+
+  const slug = articles[0]?.slug;
+  if (typeof slug !== "string" || !/^[a-z0-9][a-z0-9.-]{0,63}$/.test(slug)) {
+    throw new Error("Research listing returned an invalid article slug");
+  }
+
+  const path = `/research/${slug}`;
+  const [html, api] = await Promise.all([
+    get(path, "text/html").then((response) => response.text()),
+    get("/api/v1", "application/json").then((response) => response.json()),
+  ]);
+  const siteUrl = api.links?.site;
+  if (typeof siteUrl !== "string" || !siteUrl) throw new Error("API index did not advertise a site URL");
+  const blocks = Array.from(html.matchAll(/<pre\b[^>]*>([\s\S]*?)<\/pre>/g), ([, text]) => text);
+  const prompt = blocks.find((text) => text.startsWith("Get LAMBLE"));
+  const curlLines = blocks.find((text) => text.startsWith("# Free: identity"))?.split("\n") ?? [];
+  const discovery = `${siteUrl}/api/v1/research/${slug}`;
+  const bundle = `${discovery}/bundle`;
+  if (!prompt?.includes(`GET ${discovery} (free)`) || !prompt.includes(`request ${bundle}.`)) {
+    throw new Error(`${path} agent prompt did not use the configured origin`);
+  }
+  if (!curlLines.includes(`curl -s ${discovery}`) || !curlLines.includes(`curl -si ${bundle}`)) {
+    throw new Error(`${path} curl examples did not use the configured origin`);
+  }
+  return "research examples verified";
+}
+
 async function smoke() {
   const health = await (await get("/api/v1/health", "application/json")).json();
   if (health.ok !== true || health.release?.checksumVerified !== true || health.release?.validation !== true) {
@@ -61,8 +93,8 @@ async function smoke() {
       throw new Error(`${path} did not render its expected heading or contained a server rendering error`);
     }
   }));
-  await checkMarketCard();
-  console.log(`Verified ${Object.keys(pages).length} pages, release health, and the market X card at ${origin.origin}`);
+  const [researchResult] = await Promise.all([checkResearchExamples(), checkMarketCard()]);
+  console.log(`Verified ${Object.keys(pages).length} pages, release health, and the market X card at ${origin.origin} (${researchResult})`);
 }
 
 for (let attempt = 1; attempt <= 5; attempt++) {

@@ -9,7 +9,8 @@ export const X_URL = "https://x.com/framesag";
 export const FRAMES_URL = process.env.NEXT_PUBLIC_FRAMES_URL ?? "https://frames.ag";
 
 /** Canonical site origin for metadata, sitemaps, feeds and API examples. */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+const defaultSiteUrl = process.env.NODE_ENV === "production" ? "https://lamble.fun" : "http://localhost:3000";
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? defaultSiteUrl).replace(/\/$/, "");
 
 /**
  * Frames MCP connection URL for agent setup instructions. Unset by default: the URL is issued by Frames and is
