@@ -106,7 +106,7 @@ None read: X search was down. The stock-paired summary now names Super Cat. All 
 - **3,212 for the panels** (job limit 3,800).
 - f7 and e5 were written after the panels were planned, so the run's reserved `max_usd` totals 5,056 credits, above the 5,000 the planner reserves against; billed credits stayed under every ceiling.
 
-frames_get_usage: see the PR and final message for the balance after the run. At the start: 967,602 available (0 monthly allowance, 967,602 purchased).
+frames_get_usage after the run: 963,662 credits available (0 monthly allowance, 963,662 purchased). At the start: 967,602 (0 monthly, 967,602 purchased). The balance fell by 3,940, 9 less than the ledger sum.
 
 ## Release
 
