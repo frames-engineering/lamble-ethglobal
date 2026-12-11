@@ -4,9 +4,9 @@
   "financialAnchor": "2026-12-11T00:00:00Z",
   "chartAnchor": "2026-12-11T05:00:00Z",
   "billing": {
-    "charged_credits": 3916,
+    "charged_credits": 3949,
     "percent_remaining": 0,
-    "balance_credits_after": 963694,
+    "balance_credits_after": 963662,
     "per_run": {
       "f1": 108,
       "f2": 108,
@@ -14,6 +14,7 @@
       "f4": 97,
       "f5": 108,
       "f6": 76,
+      "f7": 33,
       "c1": 37,
       "c2": 19,
       "d1": 25,
@@ -22,6 +23,7 @@
       "e2": 0,
       "e3": 0,
       "e4": 11,
+      "e5": 0,
       "p1": 50,
       "p10": 56,
       "p11": 50,
@@ -92,6 +94,7 @@
       "f4": "run_fdb96248e44242a78f5a9bfdf7060e44",
       "f5": "run_b9b8e4b1387046d18c169a81e80c1493",
       "f6": "run_8f7afe218efe49debce42d9e6e126844",
+      "f7": "run_1c9aff736fe3442e8c58cc6294199a5f",
       "c1": "run_5fdcf6fad20347bd912267f33af8e16e",
       "c2": "run_aeca8d61bda44022b3f4518a7ceadecb",
       "d1": "run_d191cacbcdad433badecbe3eb19260ed",
@@ -100,6 +103,7 @@
       "e2": "run_55b55d5578084d2a856c3f1f2472f07a",
       "e3": "run_71a63c518d4d4087ada47b90ffc4ce77",
       "e4": "run_b4df378b7f714eed96e2906937b92ed2",
+      "e5": "run_ab1b57ad3e7f4e92b31509ecc5eb9f7d",
       "p1": "run_d5f2719ef0de49919364c8ae11fa3cf2",
       "p10": "run_a2e06db1e2cf48c1a6216e3e3f5e546a",
       "p11": "run_3532f3fd1fcb429a8a4e59774a9a2f47",
@@ -623,6 +627,30 @@
       "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Recent daily values are mostly zero, with only small amounts (total7d 0.01, total30d 0.01) and the bulk of revenue dated over a year ago, so the data is sparse and may not match the requested supply-side revenue series.}"
     },
     {
+      "run_id": "run_1c9aff736fe3442e8c58cc6294199a5f",
+      "seq": 0,
+      "tool_id": "bazaar.defillama-use-x402atlas-com-fee-summary",
+      "delivered": true,
+      "outcome": "delivered_with_caveats",
+      "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The totalDataChartBreakdown is empty even though excludeTotalDataChartBreakdown was set to true, and the protocol's website URL is blank and marked deadUrl."
+    },
+    {
+      "run_id": "run_1c9aff736fe3442e8c58cc6294199a5f",
+      "seq": 1,
+      "tool_id": "bazaar.defillama-use-x402atlas-com-fee-summary",
+      "delivered": true,
+      "outcome": "delivered_with_caveats",
+      "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The totalDataChart reflects fees and revenue as the seller defines them (Fees, Revenue, ProtocolRevenue methodology) rather than a plain dailyRevenue series, and chart values drop sharply in recent weeks (e.g. 7d change of -87%)."
+    },
+    {
+      "run_id": "run_1c9aff736fe3442e8c58cc6294199a5f",
+      "seq": 2,
+      "tool_id": "bazaar.defillama-use-x402atlas-com-fee-summary",
+      "delivered": true,
+      "outcome": "delivered_with_caveats",
+      "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The request asked for dailySupplySideRevenue, but the returned data is the protocol total fee chart and summary rather than a breakdown of supply-side revenue specifically."
+    },
+    {
       "run_id": "run_5fdcf6fad20347bd912267f33af8e16e",
       "seq": 0,
       "tool_id": "mpp.codex.post.graphql",
@@ -901,6 +929,14 @@
       "delivered": true,
       "outcome": "delivered_empty",
       "reason": "delivered_empty: Atlas search returned zero tweets"
+    },
+    {
+      "run_id": "run_ab1b57ad3e7f4e92b31509ecc5eb9f7d",
+      "seq": 0,
+      "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+      "delivered": false,
+      "outcome": "seller_error",
+      "reason": "upstream error: short failure text body; class confirmed by adjudicator"
     },
     {
       "run_id": "run_d5f2719ef0de49919364c8ae11fa3cf2",
@@ -5815,8 +5851,8 @@
       "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The address argument appears as an unfilled placeholder, so the holders cannot be confirmed to match the intended token."
     }
   ],
-  "callsRequested": 706,
-  "callsDelivered": 586,
+  "callsRequested": 710,
+  "callsDelivered": 589,
   "financialChecks": [
     {
       "provider": "pump.fun",
@@ -6441,6 +6477,39 @@
       "latestCompleteDate": "2026-12-10T00:00:00Z",
       "containsCurrentPartialDay": true,
       "priorCompleteDaysCompared": 84,
+      "revisedDays": 0,
+      "delivery": true,
+      "outcome": "delivered_with_caveats"
+    },
+    {
+      "provider": "stonkfun",
+      "kind": "dailyFees",
+      "sourceDays": 138,
+      "latestCompleteDate": "2026-12-09T00:00:00Z",
+      "containsCurrentPartialDay": false,
+      "priorCompleteDaysCompared": 137,
+      "revisedDays": 0,
+      "delivery": true,
+      "outcome": "delivered_with_caveats"
+    },
+    {
+      "provider": "stonkfun",
+      "kind": "dailyRevenue",
+      "sourceDays": 138,
+      "latestCompleteDate": "2026-12-09T00:00:00Z",
+      "containsCurrentPartialDay": false,
+      "priorCompleteDaysCompared": 137,
+      "revisedDays": 0,
+      "delivery": true,
+      "outcome": "delivered_with_caveats"
+    },
+    {
+      "provider": "stonkfun",
+      "kind": "dailySupplySideRevenue",
+      "sourceDays": 138,
+      "latestCompleteDate": "2026-12-09T00:00:00Z",
+      "containsCurrentPartialDay": false,
+      "priorCompleteDaysCompared": 137,
       "revisedDays": 0,
       "delivery": true,
       "outcome": "delivered_with_caveats"
