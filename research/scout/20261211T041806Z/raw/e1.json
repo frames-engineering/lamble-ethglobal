@@ -1,0 +1,104 @@
+{
+ "run_id": "run_c6cd5abf02354388aa2701f9ff29213f",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 11,
+  "budget_credits": 11,
+  "balance_credits": 967817,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 1,
+  "delivered": 1,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.twitter-use-x402atlas-com-search",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 170,
+     "stored_chars": 170,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.005,
+    "receipt": {
+     "tool": "bazaar.twitter-use-x402atlas-com-search",
+     "amount": "0.005",
+     "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+     "auth_nonce": "0x2c774eb713498c27694f65338e1d097ce117e9eb47bd536aea7f8edc1958fccd",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x92704a3fd96525a426fb88097e10d73df6ceb0d9afa5d7a7a6dc417ee71f0042",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: Atlas search returned zero tweets",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-11T04:20:37.039728102Z",
+     "query": "$MOONCAT",
+     "type": "top",
+     "tweet_count": 0,
+     "tweets": [],
+     "_atlas": {
+      "docs": "https://twitter.use.x402atlas.com/llms.txt"
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_c6cd5abf02354388aa2701f9ff29213f/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0,
+  "tool_cost_usd": 0.005,
+  "frames_fee_usd": 0.00075,
+  "total_cost_usd": 0.00575,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 0,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 0,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.twitter-use-x402atlas-com-search",
+   "title": "Search Twitter/X with structured filters or raw advanced-search syntax. Returns ",
+   "capability": "twitter",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.twitter-use-x402atlas-com-search",
+   "amount": "0.005",
+   "pay_to": "0x51D577C8CBB8b3fB1BA0CE31c7923cC27a07F78B",
+   "auth_nonce": "0x2c774eb713498c27694f65338e1d097ce117e9eb47bd536aea7f8edc1958fccd",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x92704a3fd96525a426fb88097e10d73df6ceb0d9afa5d7a7a6dc417ee71f0042",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: Atlas search returned zero tweets",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
