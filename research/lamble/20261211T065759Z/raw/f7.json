@@ -1,0 +1,2270 @@
+{
+ "run_id": "run_1c9aff736fe3442e8c58cc6294199a5f",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 33,
+  "budget_credits": 40,
+  "balance_credits": 963662,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 3,
+  "delivered": 3,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.defillama-use-x402atlas-com-fee-summary",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 8090,
+     "stored_chars": 8090,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.005,
+    "receipt": {
+     "tool": "bazaar.defillama-use-x402atlas-com-fee-summary",
+     "amount": "0.005",
+     "pay_to": "0xCB8025D951e5E45Be7D288B658EEee6f05713006",
+     "auth_nonce": "0xe3a187f9273cb86002b55a78e9386809b60f2e30cc541c4f1bf1521afc691f37",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x6bdfe7fa5c1f663c9c5f887864df16bf0f44984de4bfced2420b565872afd7ea",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The totalDataChartBreakdown is empty even though excludeTotalDataChartBreakdown was set to true, and the protocol's website URL is blank and marked deadUrl.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-11T07:50:30.741242692Z",
+     "data": {
+      "id": "8450",
+      "name": "StonkFun",
+      "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "url": "",
+      "description": "A Solana launchpad to launch coins paired with anything.",
+      "chain": "Solana",
+      "logo": "https://icons.llamao.fi/icons/protocols/stonkfun",
+      "audits": "0",
+      "gecko_id": "stonk-3",
+      "cmcId": "42022",
+      "category": "Launchpad",
+      "chains": [
+       "Solana"
+      ],
+      "module": "stonkfun",
+      "twitter": "LaunchOnSF",
+      "deadUrl": true,
+      "dimensions": {
+       "dexs": "stonkfun",
+       "fees": {
+        "adapter": "stonkfun",
+        "genuineSpikes": [
+         [
+          "2026-09-06",
+          "Large Raydium Burn & Earn harvest day paid to the operator wallet"
+         ]
+        ]
+       }
+      },
+      "methodology": {
+       "Fees": "Trading fees StonkFun collects, measured when it claims them: the 1% platform fee on its Raydium LaunchLab bonding curves (every platform config whose fees it claims), the creator fee on the Raydium CPMM pools those launches graduate into, and the quote side of fees harvested from the permanently locked liquidity behind pre-LaunchLab launches. Raydium's own fee shares are excluded. Each token is valued with Dune trade prices at the hour it was received, ignoring trades priced more than 10x away from that day's median.",
+       "UserFees": "Same as fees.",
+       "Revenue": "Fees less the creator share of standard launches and the flywheel share of reward launches, as paid out on-chain.",
+       "SupplySideRevenue": "Creator and flywheel shares of fees, measured when they are paid out.",
+       "HoldersRevenue": "Quote assets spent buying STONK on Jupiter, identified on-chain as swaps that returned STONK to the operator wallet, at the net amount each swap spent.",
+       "ProtocolRevenue": "Fees StonkFun keeps after paying the creator share of standard launches and the flywheel share of reward launches, minus the quote assets spent buying STONK on Jupiter. Buybacks spend income claimed on earlier days, so this is negative when a buyback is larger than the day's retained fees."
+      },
+      "misrepresentedTokens": false,
+      "doublecounted": true,
+      "tvlCodePath": null,
+      "defillamaId": "8450",
+      "displayName": "StonkFun",
+      "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/stonkfun.ts",
+      "forkedFrom": null,
+      "audit_links": null,
+      "github": null,
+      "governanceID": null,
+      "treasury": null,
+      "parentProtocol": null,
+      "previousNames": null,
+      "hallmarks": null,
+      "defaultChartView": null,
+      "breakdownMethodology": {
+       "Fees": {
+        "Launch Curve Platform Fee": "1% of every LaunchLab bonding curve trade, claimed from the platform fee vaults in each pool's quote token.",
+        "Graduated Pool Creator Fee": "Creator fee on swaps in the CPMM pools graduated launches migrate into, claimed by StonkFun as pool creator; quote side only.",
+        "Locked LP Trading Fees": "Quote-token fees harvested from the permanently locked launch positions."
+       },
+       "UserFees": {
+        "Launch Curve Platform Fee": "1% of every LaunchLab bonding curve trade, claimed from the platform fee vaults in each pool's quote token.",
+        "Graduated Pool Creator Fee": "Creator fee on swaps in the CPMM pools graduated launches migrate into, claimed by StonkFun as pool creator; quote side only.",
+        "Locked LP Trading Fees": "Quote-token fees harvested from the permanently locked launch positions."
+       },
+       "Revenue": {
+        "Launch Curve Platform Fee": "Platform fees claimed by StonkFun.",
+        "Graduated Pool Creator Fee": "Creator fees claimed from graduated pools.",
+        "Locked LP Trading Fees": "Quote-token fees retained by the protocol.",
+        "Creator Fee Share": "Deducted: the creator share paid out to launch creators.",
+        "Flywheel Share": "Deducted: the flywheel share paid out to the flywheel wallet."
+       },
+       "SupplySideRevenue": {
+        "Creator Fee Share": "Creator share of standard-launch fees, paid to each launch's creator wallet.",
+        "Flywheel Share": "Flywheel share of reward-launch fees, paid to the flywheel wallet."
+       },
+       "ProtocolRevenue": {
+        "Fees to Protocol": "Fees kept after creator and flywheel payouts, minus quote assets spent buying STONK. Negative when a buyback spends income claimed on earlier days."
+       },
+       "HoldersRevenue": {
+        "STONK Buyback And Burn": "Revenue spent buying the platform token back and burning it."
+       }
+      },
+      "unknownBreakdownMethodology": null,
+      "slug": "stonkfun",
+      "protocolType": "protocol",
+      "total24h": 32827,
+      "total48hto24h": 32827,
+      "total7d": 300985,
+      "total30d": 1485204,
+      "total1y": 44392675,
+      "annualized1y": 117415408.51449277,
+      "totalAllTime": 44392675,
+      "totalDataChart": [
+       [
+        1784937600,
+        960
+       ],
+       [
+        1785024000,
+        88
+       ],
+       [
+        1785110400,
+        31
+       ],
+       [
+        1785196800,
+        56
+       ],
+       [
+        1785283200,
+        21
+       ],
+       [
+        1785369600,
+        18
+       ],
+       [
+        1785456000,
+        27
+       ],
+       [
+        1785542400,
+        14
+       ],
+       [
+        1785628800,
+        3158
+       ],
+       [
+        1785715200,
+        1681
+       ],
+       [
+        1785801600,
+        30076
+       ],
+       [
+        1785888000,
+        43266
+       ],
+       [
+        1785974400,
+        84055
+       ],
+       [
+        1786060800,
+        72839
+       ],
+       [
+        1786147200,
+        31075
+       ],
+       [
+        1786233600,
+        33669
+       ],
+       [
+        1786320000,
+        83802
+       ],
+       [
+        1786406400,
+        86185
+       ],
+       [
+        1786492800,
+        51115
+       ],
+       [
+        1786579200,
+        58998
+       ],
+       [
+        1786665600,
+        83498
+       ],
+       [
+        1786752000,
+        51764
+       ],
+       [
+        1786838400,
+        34957
+       ],
+       [
+        1786924800,
+        26658
+       ],
+       [
+        1787011200,
+        32747
+       ],
+       [
+        1787097600,
+        33831
+       ],
+       [
+        1787184000,
+        35015
+       ],
+       [
+        1787270400,
+        19261
+       ],
+       [
+        1787356800,
+        43264
+       ],
+       [
+        1787443200,
+        31208
+       ],
+       [
+        1787529600,
+        22739
+       ],
+       [
+        1787616000,
+        26440
+       ],
+       [
+        1787702400,
+        88114
+       ],
+       [
+        1787788800,
+        55616
+       ],
+       [
+        1787875200,
+        23314
+       ],
+       [
+        1787961600,
+        45728
+       ],
+       [
+        1788048000,
+        33421
+       ],
+       [
+        1788134400,
+        58700
+       ],
+       [
+        1788220800,
+        136275
+       ],
+       [
+        1788307200,
+        45987
+       ],
+       [
+        1788393600,
+        66711
+       ],
+       [
+        1788480000,
+        80721
+       ],
+       [
+        1788566400,
+        197847
+       ],
+       [
+        1788652800,
+        1628371
+       ],
+       [
+        1788739200,
+        1252951
+       ],
+       [
+        1788825600,
+        1458066
+       ],
+       [
+        1788912000,
+        1470670
+       ],
+       [
+        1788998400,
+        936218
+       ],
+       [
+        1789084800,
+        2646952
+       ],
+       [
+        1789171200,
+        1192207
+       ],
+       [
+        1789257600,
+        1035141
+       ],
+       [
+        1789344000,
+        952892
+       ],
+       [
+        1789430400,
+        708312
+       ],
+       [
+        1789516800,
+        656474
+       ],
+       [
+        1789603200,
+        1167004
+       ],
+       [
+        1789689600,
+        1340744
+       ],
+       [
+        1789776000,
+        1420804
+       ],
+       [
+        1789862400,
+        1426984
+       ],
+       [
+        1789948800,
+        2356923
+       ],
+       [
+        1790035200,
+        1843351
+       ],
+       [
+        1790121600,
+        1693429
+       ],
+       [
+        1790208000,
+        1340145
+       ],
+       [
+        1790294400,
+        1104526
+       ],
+       [
+        1790380800,
+        607967
+       ],
+       [
+        1790467200,
+        581580
+       ],
+       [
+        1790553600,
+        682428
+       ],
+       [
+        1790640000,
+        1282582
+       ],
+       [
+        1790726400,
+        1136164
+       ],
+       [
+        1790812800,
+        1000958
+       ],
+       [
+        1790899200,
+        785901
+       ],
+       [
+        1790985600,
+        431796
+       ],
+       [
+        1791072000,
+        641577
+       ],
+       [
+        1791158400,
+        489376
+       ],
+       [
+        1791244800,
+        527485
+       ],
+       [
+        1791331200,
+        300219
+       ],
+       [
+        1791417600,
+        357326
+       ],
+       [
+        1791504000,
+        208452
+       ],
+       [
+        1791590400,
+        163165
+       ],
+       [
+        1791676800,
+        168269
+       ],
+       [
+        1791763200,
+        242594
+       ],
+       [
+        1791849600,
+        133148
+       ],
+       [
+        1791936000,
+        92418
+       ],
+       [
+        1792022400,
+        176802
+       ],
+       [
+        1792108800,
+        197519
+       ],
+       [
+        1792195200,
+        114161
+       ],
+       [
+        1792281600,
+        96384
+       ],
+       [
+        1792368000,
+        188071
+       ],
+       [
+        1792454400,
+        177934
+       ],
+       [
+        1792540800,
+        145632
+       ],
+       [
+        1792627200,
+        174685
+       ],
+       [
+        1792713600,
+        182135
+       ],
+       [
+        1792800000,
+        65207
+       ],
+       [
+        1792886400,
+        272756
+       ],
+       [
+        1792972800,
+        200577
+       ],
+       [
+        1793059200,
+        268129
+       ],
+       [
+        1793145600,
+        225322
+       ],
+       [
+        1793232000,
+        219766
+       ],
+       [
+        1793318400,
+        94269
+       ],
+       [
+        1793404800,
+        46650
+       ],
+       [
+        1793491200,
+        49354
+       ],
+       [
+        1793577600,
+        90707
+       ],
+       [
+        1793664000,
+        183570
+       ],
+       [
+        1793750400,
+        86429
+       ],
+       [
+        1793836800,
+        64166
+       ],
+       [
+        1793923200,
+        76886
+       ],
+       [
+        1794009600,
+        49020
+       ],
+       [
+        1794096000,
+        43753
+       ],
+       [
+        1794182400,
+        46407
+       ],
+       [
+        1794268800,
+        50661
+       ],
+       [
+        1794355200,
+        57304
+       ],
+       [
+        1794441600,
+        36894
+       ],
+       [
+        1794528000,
+        36145
+       ],
+       [
+        1794614400,
+        19306
+       ],
+       [
+        1794700800,
+        20565
+       ],
+       [
+        1794787200,
+        43157
+       ],
+       [
+        1794873600,
+        60700
+       ],
+       [
+        1794960000,
+        52001
+       ],
+       [
+        1795046400,
+        32398
+       ],
+       [
+        1795132800,
+        23626
+       ],
+       [
+        1795219200,
+        26930
+       ],
+       [
+        1795305600,
+        26218
+       ],
+       [
+        1795392000,
+        26768
+       ],
+       [
+        1795478400,
+        13412
+       ],
+       [
+        1795564800,
+        29665
+       ],
+       [
+        1795651200,
+        17050
+       ],
+       [
+        1795737600,
+        18715
+       ],
+       [
+        1795824000,
+        12398
+       ],
+       [
+        1795910400,
+        17368
+       ],
+       [
+        1795996800,
+        29276
+       ],
+       [
+        1796083200,
+        151157
+       ],
+       [
+        1796169600,
+        168564
+       ],
+       [
+        1796256000,
+        264602
+       ],
+       [
+        1796342400,
+        85828
+       ],
+       [
+        1796428800,
+        47255
+       ],
+       [
+        1796515200,
+        37668
+       ],
+       [
+        1796601600,
+        42006
+       ],
+       [
+        1796688000,
+        55401
+       ],
+       [
+        1796774400,
+        32827
+       ]
+      ],
+      "totalDataChartBreakdown": [],
+      "hasLabelBreakdown": true,
+      "change_1d": 0,
+      "chainBreakdown": {
+       "Solana": {
+        "total24h": 32827,
+        "total48hto24h": 32827,
+        "total7d": 300985,
+        "total14dto7d": 662080,
+        "total30d": 1485204,
+        "total60dto30d": 4055112,
+        "total1y": 44392675,
+        "total7DaysAgo": 264602,
+        "total30DaysAgo": 50661,
+        "totalAllTime": 44392675,
+        "average1y": 321686.0507246377,
+        "monthlyAverage1y": 9792123.384057973,
+        "change_1d": 0,
+        "change_7d": -87.59,
+        "change_1m": -35.2,
+        "change_7dover7d": -54.54,
+        "change_30dover30d": -63.37
+       }
+      }
+     },
+     "_atlas": {
+      "docs": "https://defillama.use.x402atlas.com/llms.txt",
+      "related": [
+       {
+        "bridge": "coingecko",
+        "url": "https://coingecko.use.x402atlas.com/price?ref=defillama",
+        "docs": "https://coingecko.use.x402atlas.com/llms.txt?ref=defillama",
+        "summary": "Crypto prices & market data"
+       },
+       {
+        "bridge": "marketdata",
+        "url": "https://marketdata.use.x402atlas.com/ticker?ref=defillama",
+        "docs": "https://marketdata.use.x402atlas.com/llms.txt?ref=defillama",
+        "summary": "Stocks, ETFs & indices data"
+       },
+       {
+        "bridge": "perpsignals",
+        "url": "https://perpsignals.use.x402atlas.com/funding-rates?ref=defillama",
+        "docs": "https://perpsignals.use.x402atlas.com/llms.txt?ref=defillama",
+        "summary": "Perp funding & fear/greed"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "tool_id": "bazaar.defillama-use-x402atlas-com-fee-summary",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 8084,
+     "stored_chars": 8084,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.005,
+    "receipt": {
+     "tool": "bazaar.defillama-use-x402atlas-com-fee-summary",
+     "amount": "0.005",
+     "pay_to": "0xCB8025D951e5E45Be7D288B658EEee6f05713006",
+     "auth_nonce": "0xd918b4604802d1c9d2f5034d9b66c4e645c07c17c9caa5d4455d2e3b5a47599c",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x03fb1f5d3159542d5da8ac852df3047c71d91ae361b284ac09a7b971c4a7895b",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The totalDataChart reflects fees and revenue as the seller defines them (Fees, Revenue, ProtocolRevenue methodology) rather than a plain dailyRevenue series, and chart values drop sharply in recent weeks (e.g. 7d change of -87%).",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-11T07:50:37.253560771Z",
+     "data": {
+      "id": "8450",
+      "name": "StonkFun",
+      "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "url": "",
+      "description": "A Solana launchpad to launch coins paired with anything.",
+      "chain": "Solana",
+      "logo": "https://icons.llamao.fi/icons/protocols/stonkfun",
+      "audits": "0",
+      "gecko_id": "stonk-3",
+      "cmcId": "42022",
+      "category": "Launchpad",
+      "chains": [
+       "Solana"
+      ],
+      "module": "stonkfun",
+      "twitter": "LaunchOnSF",
+      "deadUrl": true,
+      "dimensions": {
+       "dexs": "stonkfun",
+       "fees": {
+        "adapter": "stonkfun",
+        "genuineSpikes": [
+         [
+          "2026-09-06",
+          "Large Raydium Burn & Earn harvest day paid to the operator wallet"
+         ]
+        ]
+       }
+      },
+      "methodology": {
+       "Fees": "Trading fees StonkFun collects, measured when it claims them: the 1% platform fee on its Raydium LaunchLab bonding curves (every platform config whose fees it claims), the creator fee on the Raydium CPMM pools those launches graduate into, and the quote side of fees harvested from the permanently locked liquidity behind pre-LaunchLab launches. Raydium's own fee shares are excluded. Each token is valued with Dune trade prices at the hour it was received, ignoring trades priced more than 10x away from that day's median.",
+       "UserFees": "Same as fees.",
+       "Revenue": "Fees less the creator share of standard launches and the flywheel share of reward launches, as paid out on-chain.",
+       "SupplySideRevenue": "Creator and flywheel shares of fees, measured when they are paid out.",
+       "HoldersRevenue": "Quote assets spent buying STONK on Jupiter, identified on-chain as swaps that returned STONK to the operator wallet, at the net amount each swap spent.",
+       "ProtocolRevenue": "Fees StonkFun keeps after paying the creator share of standard launches and the flywheel share of reward launches, minus the quote assets spent buying STONK on Jupiter. Buybacks spend income claimed on earlier days, so this is negative when a buyback is larger than the day's retained fees."
+      },
+      "misrepresentedTokens": false,
+      "doublecounted": true,
+      "tvlCodePath": null,
+      "defillamaId": "8450",
+      "displayName": "StonkFun",
+      "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/stonkfun.ts",
+      "forkedFrom": null,
+      "audit_links": null,
+      "github": null,
+      "governanceID": null,
+      "treasury": null,
+      "parentProtocol": null,
+      "previousNames": null,
+      "hallmarks": null,
+      "defaultChartView": null,
+      "breakdownMethodology": {
+       "Fees": {
+        "Launch Curve Platform Fee": "1% of every LaunchLab bonding curve trade, claimed from the platform fee vaults in each pool's quote token.",
+        "Graduated Pool Creator Fee": "Creator fee on swaps in the CPMM pools graduated launches migrate into, claimed by StonkFun as pool creator; quote side only.",
+        "Locked LP Trading Fees": "Quote-token fees harvested from the permanently locked launch positions."
+       },
+       "UserFees": {
+        "Launch Curve Platform Fee": "1% of every LaunchLab bonding curve trade, claimed from the platform fee vaults in each pool's quote token.",
+        "Graduated Pool Creator Fee": "Creator fee on swaps in the CPMM pools graduated launches migrate into, claimed by StonkFun as pool creator; quote side only.",
+        "Locked LP Trading Fees": "Quote-token fees harvested from the permanently locked launch positions."
+       },
+       "Revenue": {
+        "Launch Curve Platform Fee": "Platform fees claimed by StonkFun.",
+        "Graduated Pool Creator Fee": "Creator fees claimed from graduated pools.",
+        "Locked LP Trading Fees": "Quote-token fees retained by the protocol.",
+        "Creator Fee Share": "Deducted: the creator share paid out to launch creators.",
+        "Flywheel Share": "Deducted: the flywheel share paid out to the flywheel wallet."
+       },
+       "SupplySideRevenue": {
+        "Creator Fee Share": "Creator share of standard-launch fees, paid to each launch's creator wallet.",
+        "Flywheel Share": "Flywheel share of reward-launch fees, paid to the flywheel wallet."
+       },
+       "ProtocolRevenue": {
+        "Fees to Protocol": "Fees kept after creator and flywheel payouts, minus quote assets spent buying STONK. Negative when a buyback spends income claimed on earlier days."
+       },
+       "HoldersRevenue": {
+        "STONK Buyback And Burn": "Revenue spent buying the platform token back and burning it."
+       }
+      },
+      "unknownBreakdownMethodology": null,
+      "slug": "stonkfun",
+      "protocolType": "protocol",
+      "total24h": 29492,
+      "total48hto24h": 29492,
+      "total7d": 273455,
+      "total30d": 1322286,
+      "total1y": 38758675,
+      "annualized1y": 102513886.77536233,
+      "totalAllTime": 38758675,
+      "totalDataChart": [
+       [
+        1784937600,
+        960
+       ],
+       [
+        1785024000,
+        88
+       ],
+       [
+        1785110400,
+        31
+       ],
+       [
+        1785196800,
+        56
+       ],
+       [
+        1785283200,
+        21
+       ],
+       [
+        1785369600,
+        18
+       ],
+       [
+        1785456000,
+        27
+       ],
+       [
+        1785542400,
+        14
+       ],
+       [
+        1785628800,
+        3158
+       ],
+       [
+        1785715200,
+        1681
+       ],
+       [
+        1785801600,
+        30076
+       ],
+       [
+        1785888000,
+        43266
+       ],
+       [
+        1785974400,
+        84055
+       ],
+       [
+        1786060800,
+        72839
+       ],
+       [
+        1786147200,
+        31075
+       ],
+       [
+        1786233600,
+        33669
+       ],
+       [
+        1786320000,
+        83802
+       ],
+       [
+        1786406400,
+        86185
+       ],
+       [
+        1786492800,
+        51115
+       ],
+       [
+        1786579200,
+        58998
+       ],
+       [
+        1786665600,
+        83498
+       ],
+       [
+        1786752000,
+        51764
+       ],
+       [
+        1786838400,
+        34957
+       ],
+       [
+        1786924800,
+        26658
+       ],
+       [
+        1787011200,
+        32747
+       ],
+       [
+        1787097600,
+        33831
+       ],
+       [
+        1787184000,
+        35015
+       ],
+       [
+        1787270400,
+        19261
+       ],
+       [
+        1787356800,
+        43264
+       ],
+       [
+        1787443200,
+        31208
+       ],
+       [
+        1787529600,
+        22739
+       ],
+       [
+        1787616000,
+        26440
+       ],
+       [
+        1787702400,
+        88114
+       ],
+       [
+        1787788800,
+        55616
+       ],
+       [
+        1787875200,
+        21827
+       ],
+       [
+        1787961600,
+        42926
+       ],
+       [
+        1788048000,
+        29244
+       ],
+       [
+        1788134400,
+        56757
+       ],
+       [
+        1788220800,
+        131471
+       ],
+       [
+        1788307200,
+        42812
+       ],
+       [
+        1788393600,
+        64190
+       ],
+       [
+        1788480000,
+        78523
+       ],
+       [
+        1788566400,
+        188568
+       ],
+       [
+        1788652800,
+        1531464
+       ],
+       [
+        1788739200,
+        1210298
+       ],
+       [
+        1788825600,
+        1350424
+       ],
+       [
+        1788912000,
+        1317264
+       ],
+       [
+        1788998400,
+        870726
+       ],
+       [
+        1789084800,
+        2266564
+       ],
+       [
+        1789171200,
+        1051149
+       ],
+       [
+        1789257600,
+        915518
+       ],
+       [
+        1789344000,
+        848268
+       ],
+       [
+        1789430400,
+        647164
+       ],
+       [
+        1789516800,
+        583457
+       ],
+       [
+        1789603200,
+        852164
+       ],
+       [
+        1789689600,
+        1122154
+       ],
+       [
+        1789776000,
+        1253664
+       ],
+       [
+        1789862400,
+        1285055
+       ],
+       [
+        1789948800,
+        2151976
+       ],
+       [
+        1790035200,
+        1501473
+       ],
+       [
+        1790121600,
+        1505244
+       ],
+       [
+        1790208000,
+        1094945
+       ],
+       [
+        1790294400,
+        965503
+       ],
+       [
+        1790380800,
+        541467
+       ],
+       [
+        1790467200,
+        526787
+       ],
+       [
+        1790553600,
+        626872
+       ],
+       [
+        1790640000,
+        1201601
+       ],
+       [
+        1790726400,
+        927108
+       ],
+       [
+        1790812800,
+        893708
+       ],
+       [
+        1790899200,
+        692773
+       ],
+       [
+        1790985600,
+        366525
+       ],
+       [
+        1791072000,
+        589194
+       ],
+       [
+        1791158400,
+        457375
+       ],
+       [
+        1791244800,
+        461067
+       ],
+       [
+        1791331200,
+        254784
+       ],
+       [
+        1791417600,
+        293825
+       ],
+       [
+        1791504000,
+        180108
+       ],
+       [
+        1791590400,
+        140653
+       ],
+       [
+        1791676800,
+        146099
+       ],
+       [
+        1791763200,
+        219831
+       ],
+       [
+        1791849600,
+        121431
+       ],
+       [
+        1791936000,
+        82315
+       ],
+       [
+        1792022400,
+        158728
+       ],
+       [
+        1792108800,
+        185176
+       ],
+       [
+        1792195200,
+        107962
+       ],
+       [
+        1792281600,
+        85020
+       ],
+       [
+        1792368000,
+        176049
+       ],
+       [
+        1792454400,
+        164075
+       ],
+       [
+        1792540800,
+        133538
+       ],
+       [
+        1792627200,
+        138203
+       ],
+       [
+        1792713600,
+        160630
+       ],
+       [
+        1792800000,
+        46985
+       ],
+       [
+        1792886400,
+        115409
+       ],
+       [
+        1792972800,
+        95899
+       ],
+       [
+        1793059200,
+        158246
+       ],
+       [
+        1793145600,
+        121103
+       ],
+       [
+        1793232000,
+        166326
+       ],
+       [
+        1793318400,
+        75544
+       ],
+       [
+        1793404800,
+        36060
+       ],
+       [
+        1793491200,
+        41330
+       ],
+       [
+        1793577600,
+        43749
+       ],
+       [
+        1793664000,
+        80309
+       ],
+       [
+        1793750400,
+        50083
+       ],
+       [
+        1793836800,
+        44277
+       ],
+       [
+        1793923200,
+        62108
+       ],
+       [
+        1794009600,
+        28518
+       ],
+       [
+        1794096000,
+        24413
+       ],
+       [
+        1794182400,
+        30296
+       ],
+       [
+        1794268800,
+        35792
+       ],
+       [
+        1794355200,
+        44774
+       ],
+       [
+        1794441600,
+        27517
+       ],
+       [
+        1794528000,
+        27478
+       ],
+       [
+        1794614400,
+        15207
+       ],
+       [
+        1794700800,
+        17205
+       ],
+       [
+        1794787200,
+        38976
+       ],
+       [
+        1794873600,
+        48649
+       ],
+       [
+        1794960000,
+        44842
+       ],
+       [
+        1795046400,
+        29665
+       ],
+       [
+        1795132800,
+        22235
+       ],
+       [
+        1795219200,
+        25456
+       ],
+       [
+        1795305600,
+        22022
+       ],
+       [
+        1795392000,
+        24808
+       ],
+       [
+        1795478400,
+        12827
+       ],
+       [
+        1795564800,
+        28320
+       ],
+       [
+        1795651200,
+        15972
+       ],
+       [
+        1795737600,
+        17551
+       ],
+       [
+        1795824000,
+        11502
+       ],
+       [
+        1795910400,
+        16484
+       ],
+       [
+        1795996800,
+        28381
+       ],
+       [
+        1796083200,
+        142154
+       ],
+       [
+        1796169600,
+        154760
+       ],
+       [
+        1796256000,
+        232046
+       ],
+       [
+        1796342400,
+        80071
+       ],
+       [
+        1796428800,
+        43775
+       ],
+       [
+        1796515200,
+        35266
+       ],
+       [
+        1796601600,
+        39598
+       ],
+       [
+        1796688000,
+        45253
+       ],
+       [
+        1796774400,
+        29492
+       ]
+      ],
+      "totalDataChartBreakdown": [],
+      "hasLabelBreakdown": true,
+      "change_1d": 0,
+      "chainBreakdown": {
+       "Solana": {
+        "total24h": 29492,
+        "total48hto24h": 29492,
+        "total7d": 273455,
+        "total14dto7d": 602878,
+        "total30d": 1322286,
+        "total60dto30d": 2989405,
+        "total1y": 38758675,
+        "total7DaysAgo": 232046,
+        "total30DaysAgo": 35792,
+        "totalAllTime": 38758675,
+        "average1y": 280859.96376811597,
+        "monthlyAverage1y": 8549377.297101451,
+        "change_1d": 0,
+        "change_7d": -87.29,
+        "change_1m": -17.6,
+        "change_7dover7d": -54.64,
+        "change_30dover30d": -55.77
+       }
+      }
+     },
+     "_atlas": {
+      "docs": "https://defillama.use.x402atlas.com/llms.txt",
+      "related": [
+       {
+        "bridge": "coingecko",
+        "url": "https://coingecko.use.x402atlas.com/price?ref=defillama",
+        "docs": "https://coingecko.use.x402atlas.com/llms.txt?ref=defillama",
+        "summary": "Crypto prices & market data"
+       },
+       {
+        "bridge": "marketdata",
+        "url": "https://marketdata.use.x402atlas.com/ticker?ref=defillama",
+        "docs": "https://marketdata.use.x402atlas.com/llms.txt?ref=defillama",
+        "summary": "Stocks, ETFs & indices data"
+       },
+       {
+        "bridge": "perpsignals",
+        "url": "https://perpsignals.use.x402atlas.com/funding-rates?ref=defillama",
+        "docs": "https://perpsignals.use.x402atlas.com/llms.txt?ref=defillama",
+        "summary": "Perp funding & fear/greed"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seq": 2,
+    "tool_id": "bazaar.defillama-use-x402atlas-com-fee-summary",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 7812,
+     "stored_chars": 7812,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.005,
+    "receipt": {
+     "tool": "bazaar.defillama-use-x402atlas-com-fee-summary",
+     "amount": "0.005",
+     "pay_to": "0xCB8025D951e5E45Be7D288B658EEee6f05713006",
+     "auth_nonce": "0x28af173b6fd8db3faf40d1e7e03f5a00ffe5be71160f440ebc92d45d55d8012c",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x0716a995bb4d34ca8c2dd4997273bce987f5caad28a59cb4c71c4a49ee6d630c",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The request asked for dailySupplySideRevenue, but the returned data is the protocol total fee chart and summary rather than a breakdown of supply-side revenue specifically.",
+     "long_tail": true
+    },
+    "body": {
+     "queried_at": "2026-12-11T07:50:42.922754787Z",
+     "data": {
+      "id": "8450",
+      "name": "StonkFun",
+      "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "url": "",
+      "description": "A Solana launchpad to launch coins paired with anything.",
+      "chain": "Solana",
+      "logo": "https://icons.llamao.fi/icons/protocols/stonkfun",
+      "audits": "0",
+      "gecko_id": "stonk-3",
+      "cmcId": "42022",
+      "category": "Launchpad",
+      "chains": [
+       "Solana"
+      ],
+      "module": "stonkfun",
+      "twitter": "LaunchOnSF",
+      "deadUrl": true,
+      "dimensions": {
+       "dexs": "stonkfun",
+       "fees": {
+        "adapter": "stonkfun",
+        "genuineSpikes": [
+         [
+          "2026-09-06",
+          "Large Raydium Burn & Earn harvest day paid to the operator wallet"
+         ]
+        ]
+       }
+      },
+      "methodology": {
+       "Fees": "Trading fees StonkFun collects, measured when it claims them: the 1% platform fee on its Raydium LaunchLab bonding curves (every platform config whose fees it claims), the creator fee on the Raydium CPMM pools those launches graduate into, and the quote side of fees harvested from the permanently locked liquidity behind pre-LaunchLab launches. Raydium's own fee shares are excluded. Each token is valued with Dune trade prices at the hour it was received, ignoring trades priced more than 10x away from that day's median.",
+       "UserFees": "Same as fees.",
+       "Revenue": "Fees less the creator share of standard launches and the flywheel share of reward launches, as paid out on-chain.",
+       "SupplySideRevenue": "Creator and flywheel shares of fees, measured when they are paid out.",
+       "HoldersRevenue": "Quote assets spent buying STONK on Jupiter, identified on-chain as swaps that returned STONK to the operator wallet, at the net amount each swap spent.",
+       "ProtocolRevenue": "Fees StonkFun keeps after paying the creator share of standard launches and the flywheel share of reward launches, minus the quote assets spent buying STONK on Jupiter. Buybacks spend income claimed on earlier days, so this is negative when a buyback is larger than the day's retained fees."
+      },
+      "misrepresentedTokens": false,
+      "doublecounted": true,
+      "tvlCodePath": null,
+      "defillamaId": "8450",
+      "displayName": "StonkFun",
+      "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/stonkfun.ts",
+      "forkedFrom": null,
+      "audit_links": null,
+      "github": null,
+      "governanceID": null,
+      "treasury": null,
+      "parentProtocol": null,
+      "previousNames": null,
+      "hallmarks": null,
+      "defaultChartView": null,
+      "breakdownMethodology": {
+       "Fees": {
+        "Launch Curve Platform Fee": "1% of every LaunchLab bonding curve trade, claimed from the platform fee vaults in each pool's quote token.",
+        "Graduated Pool Creator Fee": "Creator fee on swaps in the CPMM pools graduated launches migrate into, claimed by StonkFun as pool creator; quote side only.",
+        "Locked LP Trading Fees": "Quote-token fees harvested from the permanently locked launch positions."
+       },
+       "UserFees": {
+        "Launch Curve Platform Fee": "1% of every LaunchLab bonding curve trade, claimed from the platform fee vaults in each pool's quote token.",
+        "Graduated Pool Creator Fee": "Creator fee on swaps in the CPMM pools graduated launches migrate into, claimed by StonkFun as pool creator; quote side only.",
+        "Locked LP Trading Fees": "Quote-token fees harvested from the permanently locked launch positions."
+       },
+       "Revenue": {
+        "Launch Curve Platform Fee": "Platform fees claimed by StonkFun.",
+        "Graduated Pool Creator Fee": "Creator fees claimed from graduated pools.",
+        "Locked LP Trading Fees": "Quote-token fees retained by the protocol.",
+        "Creator Fee Share": "Deducted: the creator share paid out to launch creators.",
+        "Flywheel Share": "Deducted: the flywheel share paid out to the flywheel wallet."
+       },
+       "SupplySideRevenue": {
+        "Creator Fee Share": "Creator share of standard-launch fees, paid to each launch's creator wallet.",
+        "Flywheel Share": "Flywheel share of reward-launch fees, paid to the flywheel wallet."
+       },
+       "ProtocolRevenue": {
+        "Fees to Protocol": "Fees kept after creator and flywheel payouts, minus quote assets spent buying STONK. Negative when a buyback spends income claimed on earlier days."
+       },
+       "HoldersRevenue": {
+        "STONK Buyback And Burn": "Revenue spent buying the platform token back and burning it."
+       }
+      },
+      "unknownBreakdownMethodology": null,
+      "slug": "stonkfun",
+      "protocolType": "protocol",
+      "total24h": 3335,
+      "total48hto24h": 3335,
+      "total7d": 27531,
+      "total30d": 142857,
+      "total1y": 2893104,
+      "annualized1y": 10886422.268041236,
+      "totalAllTime": 2893104,
+      "totalDataChart": [
+       [
+        1784937600,
+        0
+       ],
+       [
+        1785024000,
+        0
+       ],
+       [
+        1785110400,
+        0
+       ],
+       [
+        1785196800,
+        0
+       ],
+       [
+        1785283200,
+        0
+       ],
+       [
+        1785369600,
+        0
+       ],
+       [
+        1785456000,
+        0
+       ],
+       [
+        1785542400,
+        0
+       ],
+       [
+        1785628800,
+        0
+       ],
+       [
+        1785715200,
+        0
+       ],
+       [
+        1785801600,
+        0
+       ],
+       [
+        1785888000,
+        0
+       ],
+       [
+        1785974400,
+        0
+       ],
+       [
+        1786060800,
+        0
+       ],
+       [
+        1786147200,
+        0
+       ],
+       [
+        1786233600,
+        0
+       ],
+       [
+        1786320000,
+        0
+       ],
+       [
+        1786406400,
+        0
+       ],
+       [
+        1786492800,
+        0
+       ],
+       [
+        1786579200,
+        0
+       ],
+       [
+        1786665600,
+        0
+       ],
+       [
+        1786752000,
+        0
+       ],
+       [
+        1786838400,
+        0
+       ],
+       [
+        1786924800,
+        0
+       ],
+       [
+        1787011200,
+        0
+       ],
+       [
+        1787097600,
+        0
+       ],
+       [
+        1787184000,
+        0
+       ],
+       [
+        1787270400,
+        0
+       ],
+       [
+        1787356800,
+        0
+       ],
+       [
+        1787443200,
+        0
+       ],
+       [
+        1787529600,
+        0
+       ],
+       [
+        1787616000,
+        0
+       ],
+       [
+        1787702400,
+        0
+       ],
+       [
+        1787788800,
+        0
+       ],
+       [
+        1787875200,
+        0
+       ],
+       [
+        1787961600,
+        0
+       ],
+       [
+        1788048000,
+        0
+       ],
+       [
+        1788134400,
+        0
+       ],
+       [
+        1788220800,
+        0
+       ],
+       [
+        1788307200,
+        0
+       ],
+       [
+        1788393600,
+        0
+       ],
+       [
+        1788480000,
+        258
+       ],
+       [
+        1788566400,
+        958
+       ],
+       [
+        1788652800,
+        36194
+       ],
+       [
+        1788739200,
+        9293
+       ],
+       [
+        1788825600,
+        24984
+       ],
+       [
+        1788912000,
+        25208
+       ],
+       [
+        1788998400,
+        6400
+       ],
+       [
+        1789084800,
+        31083
+       ],
+       [
+        1789171200,
+        13477
+       ],
+       [
+        1789257600,
+        32673
+       ],
+       [
+        1789344000,
+        37939
+       ],
+       [
+        1789430400,
+        21247
+       ],
+       [
+        1789516800,
+        26867
+       ],
+       [
+        1789603200,
+        266009
+       ],
+       [
+        1789689600,
+        177667
+       ],
+       [
+        1789776000,
+        99700
+       ],
+       [
+        1789862400,
+        99046
+       ],
+       [
+        1789948800,
+        98011
+       ],
+       [
+        1790035200,
+        179531
+       ],
+       [
+        1790121600,
+        127300
+       ],
+       [
+        1790208000,
+        135010
+       ],
+       [
+        1790294400,
+        88809
+       ],
+       [
+        1790380800,
+        35314
+       ],
+       [
+        1790467200,
+        32657
+       ],
+       [
+        1790553600,
+        32944
+       ],
+       [
+        1790640000,
+        39673
+       ],
+       [
+        1790726400,
+        145415
+       ],
+       [
+        1790812800,
+        66914
+       ],
+       [
+        1790899200,
+        63342
+       ],
+       [
+        1790985600,
+        34370
+       ],
+       [
+        1791072000,
+        35009
+       ],
+       [
+        1791158400,
+        22986
+       ],
+       [
+        1791244800,
+        47825
+       ],
+       [
+        1791331200,
+        35461
+       ],
+       [
+        1791417600,
+        46805
+       ],
+       [
+        1791504000,
+        20610
+       ],
+       [
+        1791590400,
+        17816
+       ],
+       [
+        1791676800,
+        15932
+       ],
+       [
+        1791763200,
+        16881
+       ],
+       [
+        1791849600,
+        7566
+       ],
+       [
+        1791936000,
+        6955
+       ],
+       [
+        1792022400,
+        8077
+       ],
+       [
+        1792108800,
+        6838
+       ],
+       [
+        1792195200,
+        4360
+       ],
+       [
+        1792281600,
+        4973
+       ],
+       [
+        1792368000,
+        8666
+       ],
+       [
+        1792454400,
+        10294
+       ],
+       [
+        1792540800,
+        7722
+       ],
+       [
+        1792627200,
+        7870
+       ],
+       [
+        1792713600,
+        11526
+       ],
+       [
+        1792800000,
+        3389
+       ],
+       [
+        1792886400,
+        73309
+       ],
+       [
+        1792972800,
+        56001
+       ],
+       [
+        1793059200,
+        65247
+       ],
+       [
+        1793145600,
+        57718
+       ],
+       [
+        1793232000,
+        35764
+       ],
+       [
+        1793318400,
+        10176
+       ],
+       [
+        1793404800,
+        5135
+       ],
+       [
+        1793491200,
+        4311
+       ],
+       [
+        1793577600,
+        24768
+       ],
+       [
+        1793664000,
+        23592
+       ],
+       [
+        1793750400,
+        10992
+       ],
+       [
+        1793836800,
+        8025
+       ],
+       [
+        1793923200,
+        6706
+       ],
+       [
+        1794009600,
+        8280
+       ],
+       [
+        1794096000,
+        8545
+       ],
+       [
+        1794182400,
+        8109
+       ],
+       [
+        1794268800,
+        7715
+       ],
+       [
+        1794355200,
+        6082
+       ],
+       [
+        1794441600,
+        4554
+       ],
+       [
+        1794528000,
+        4095
+       ],
+       [
+        1794614400,
+        1652
+       ],
+       [
+        1794700800,
+        1590
+       ],
+       [
+        1794787200,
+        4181
+       ],
+       [
+        1794873600,
+        12050
+       ],
+       [
+        1794960000,
+        7158
+       ],
+       [
+        1795046400,
+        2733
+       ],
+       [
+        1795132800,
+        1391
+       ],
+       [
+        1795219200,
+        1475
+       ],
+       [
+        1795305600,
+        4195
+       ],
+       [
+        1795392000,
+        1960
+       ],
+       [
+        1795478400,
+        585
+       ],
+       [
+        1795564800,
+        1345
+       ],
+       [
+        1795651200,
+        1078
+       ],
+       [
+        1795737600,
+        1164
+       ],
+       [
+        1795824000,
+        896
+       ],
+       [
+        1795910400,
+        884
+       ],
+       [
+        1795996800,
+        895
+       ],
+       [
+        1796083200,
+        9003
+       ],
+       [
+        1796169600,
+        13804
+       ],
+       [
+        1796256000,
+        32556
+       ],
+       [
+        1796342400,
+        5758
+       ],
+       [
+        1796428800,
+        3480
+       ],
+       [
+        1796515200,
+        2403
+       ],
+       [
+        1796601600,
+        2407
+       ],
+       [
+        1796688000,
+        10148
+       ],
+       [
+        1796774400,
+        3335
+       ]
+      ],
+      "totalDataChartBreakdown": [],
+      "hasLabelBreakdown": true,
+      "change_1d": 0,
+      "chainBreakdown": {
+       "Solana": {
+        "total24h": 3335,
+        "total48hto24h": 3335,
+        "total7d": 27531,
+        "total14dto7d": 59202,
+        "total30d": 142857,
+        "total60dto30d": 519510,
+        "total1y": 2893104,
+        "total7DaysAgo": 32556,
+        "total30DaysAgo": 7715,
+        "totalAllTime": 2893104,
+        "average1y": 20964.521739130436,
+        "monthlyAverage1y": 638160.0417391305,
+        "change_1d": 0,
+        "change_7d": -89.76,
+        "change_1m": -56.77,
+        "change_7dover7d": -53.5,
+        "change_30dover30d": -72.5
+       }
+      }
+     },
+     "_atlas": {
+      "docs": "https://defillama.use.x402atlas.com/llms.txt",
+      "related": [
+       {
+        "bridge": "coingecko",
+        "url": "https://coingecko.use.x402atlas.com/price?ref=defillama",
+        "docs": "https://coingecko.use.x402atlas.com/llms.txt?ref=defillama",
+        "summary": "Crypto prices & market data"
+       },
+       {
+        "bridge": "marketdata",
+        "url": "https://marketdata.use.x402atlas.com/ticker?ref=defillama",
+        "docs": "https://marketdata.use.x402atlas.com/llms.txt?ref=defillama",
+        "summary": "Stocks, ETFs & indices data"
+       },
+       {
+        "bridge": "perpsignals",
+        "url": "https://perpsignals.use.x402atlas.com/funding-rates?ref=defillama",
+        "docs": "https://perpsignals.use.x402atlas.com/llms.txt?ref=defillama",
+        "summary": "Perp funding & fear/greed"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_1c9aff736fe3442e8c58cc6294199a5f/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.001822,
+  "tool_cost_usd": 0.015,
+  "frames_fee_usd": 0.002523,
+  "total_cost_usd": 0.019346,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 15827,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 479,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.001822,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.defillama-use-x402atlas-com-fee-summary",
+   "title": "Fees & revenue summary by DefiLlama \u2014 fee and revenue history for one protocol b",
+   "capability": "fee-summary",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.defillama-use-x402atlas-com-fee-summary",
+   "amount": "0.005",
+   "pay_to": "0xCB8025D951e5E45Be7D288B658EEee6f05713006",
+   "auth_nonce": "0xe3a187f9273cb86002b55a78e9386809b60f2e30cc541c4f1bf1521afc691f37",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x6bdfe7fa5c1f663c9c5f887864df16bf0f44984de4bfced2420b565872afd7ea",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The totalDataChartBreakdown is empty even though excludeTotalDataChartBreakdown was set to true, and the protocol's website URL is blank and marked deadUrl.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.defillama-use-x402atlas-com-fee-summary",
+   "amount": "0.005",
+   "pay_to": "0xCB8025D951e5E45Be7D288B658EEee6f05713006",
+   "auth_nonce": "0xd918b4604802d1c9d2f5034d9b66c4e645c07c17c9caa5d4455d2e3b5a47599c",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x03fb1f5d3159542d5da8ac852df3047c71d91ae361b284ac09a7b971c4a7895b",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The totalDataChart reflects fees and revenue as the seller defines them (Fees, Revenue, ProtocolRevenue methodology) rather than a plain dailyRevenue series, and chart values drop sharply in recent weeks (e.g. 7d change of -87%).",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.defillama-use-x402atlas-com-fee-summary",
+   "amount": "0.005",
+   "pay_to": "0xCB8025D951e5E45Be7D288B658EEee6f05713006",
+   "auth_nonce": "0x28af173b6fd8db3faf40d1e7e03f5a00ffe5be71160f440ebc92d45d55d8012c",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x0716a995bb4d34ca8c2dd4997273bce987f5caad28a59cb4c71c4a49ee6d630c",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The request asked for dailySupplySideRevenue, but the returned data is the protocol total fee chart and summary rather than a breakdown of supply-side revenue specifically.",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
