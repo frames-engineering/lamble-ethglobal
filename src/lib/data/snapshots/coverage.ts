@@ -1,8 +1,8 @@
 // Generated offline by import-frames-snapshot.mjs.
 export const FEE_COVERAGE = {
-  "value": 1789204,
+  "value": 1757705.18,
   "kind": "covered subtotal",
-  "financialAnchor": "2026-12-11T00:00:00Z",
+  "financialAnchor": "2026-12-12T00:00:00Z",
   "includedSlugs": [
     "pump.fun",
     "pons",
@@ -28,10 +28,6 @@ export const FEE_COVERAGE = {
   },
   "history30d": [
     {
-      "time": 1794355200,
-      "value": 2110944.59
-    },
-    {
       "time": 1794441600,
       "value": 2102239.73
     },
@@ -41,11 +37,11 @@ export const FEE_COVERAGE = {
     },
     {
       "time": 1794614400,
-      "value": 1568332.06
+      "value": 1568333.06
     },
     {
       "time": 1794700800,
-      "value": 1637927.01
+      "value": 1637928.01
     },
     {
       "time": 1794787200,
@@ -61,11 +57,11 @@ export const FEE_COVERAGE = {
     },
     {
       "time": 1795046400,
-      "value": 1959868.1
+      "value": 1959869.1
     },
     {
       "time": 1795132800,
-      "value": 1659875.03
+      "value": 1659876.03
     },
     {
       "time": 1795219200,
@@ -77,15 +73,15 @@ export const FEE_COVERAGE = {
     },
     {
       "time": 1795392000,
-      "value": 2199122
+      "value": 2199128
     },
     {
       "time": 1795478400,
-      "value": 1803785.97
+      "value": 1803830.97
     },
     {
       "time": 1795564800,
-      "value": 1974967.25
+      "value": 1974970.25
     },
     {
       "time": 1795651200,
@@ -93,11 +89,11 @@ export const FEE_COVERAGE = {
     },
     {
       "time": 1795737600,
-      "value": 2105258
+      "value": 2106053
     },
     {
       "time": 1795824000,
-      "value": 1808047
+      "value": 1808049
     },
     {
       "time": 1795910400,
@@ -105,7 +101,7 @@ export const FEE_COVERAGE = {
     },
     {
       "time": 1795996800,
-      "value": 2119362.03
+      "value": 2119364.03
     },
     {
       "time": 1796083200,
@@ -113,7 +109,7 @@ export const FEE_COVERAGE = {
     },
     {
       "time": 1796169600,
-      "value": 1938780.69
+      "value": 1938781.69
     },
     {
       "time": 1796256000,
@@ -121,11 +117,11 @@ export const FEE_COVERAGE = {
     },
     {
       "time": 1796342400,
-      "value": 1571962
+      "value": 1571964
     },
     {
       "time": 1796428800,
-      "value": 1311116.14
+      "value": 1311120.14
     },
     {
       "time": 1796515200,
@@ -133,7 +129,7 @@ export const FEE_COVERAGE = {
     },
     {
       "time": 1796601600,
-      "value": 1585619.67
+      "value": 1585620.67
     },
     {
       "time": 1796688000,
@@ -146,6 +142,10 @@ export const FEE_COVERAGE = {
     {
       "time": 1796860800,
       "value": 1789204
+    },
+    {
+      "time": 1796947200,
+      "value": 1757705.18
     }
   ],
   "change30d": null,
