@@ -1,0 +1,178 @@
+{
+ "run_id": "run_99b2b609ac4047e4b25f3cd7dd579a89",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 13,
+  "budget_credits": 13,
+  "balance_credits": 954828,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 2,
+  "delivered": 2,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.pump-x4o2-com-v1-coin-mint-holders",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 188,
+     "stored_chars": 188,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.pump-x4o2-com-v1-coin-mint-holders",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x38cf5d55afeb0dc2d935aaa9f74c0ffed8febe68192dd739ae6ab13738d1d8b6",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x46772d581b500bd918db63f8c923c81d70bc8da409b1127d40c5b8bbf7feb93d",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: all result arrays empty (honest negative)",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "positions": [],
+      "totalCount": 0,
+      "hasMore": false
+     },
+     "meta": {
+      "observedAt": 1797059995160,
+      "ageMs": 39,
+      "source": "fresh",
+      "parts": {
+       "positions": {
+        "observedAt": 1797059995160,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 259,
+     "stored_chars": 259,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x73776a9764fcfa2214d799e9b0ef15c7a36ec31a90065ccb46dfab39f25a41a7",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x821c0fac77dfafcf022c1b32e5bf51daa8aa5a65e5161e6c4e55c30f22cbb6ab",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: FOMO returned zero token holders",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "tokenAddress": "3ar87fijrVnompCwXnm3H7Ks2nrHKsdsK1o96Hgbpump",
+      "networkId": 1399811149,
+      "topHolders": [],
+      "totalHolders": 0
+     },
+     "meta": {
+      "observedAt": 1797060000940,
+      "ageMs": 150,
+      "source": "fresh",
+      "parts": {
+       "holders": {
+        "observedAt": 1797060000940,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_99b2b609ac4047e4b25f3cd7dd579a89/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0,
+  "tool_cost_usd": 0.002,
+  "frames_fee_usd": 0.0003,
+  "total_cost_usd": 0.0023,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 0,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 0,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.pump-x4o2-com-v1-coin-mint-holders",
+   "title": "The largest positions in a coin as pump.fun tracks them: each holder's wallet, p",
+   "capability": "coin",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "title": "The FOMO users holding the most of a token: each holder's FOMO handle and id, to",
+   "capability": "token",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.pump-x4o2-com-v1-coin-mint-holders",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x38cf5d55afeb0dc2d935aaa9f74c0ffed8febe68192dd739ae6ab13738d1d8b6",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x46772d581b500bd918db63f8c923c81d70bc8da409b1127d40c5b8bbf7feb93d",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: all result arrays empty (honest negative)",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x73776a9764fcfa2214d799e9b0ef15c7a36ec31a90065ccb46dfab39f25a41a7",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x821c0fac77dfafcf022c1b32e5bf51daa8aa5a65e5161e6c4e55c30f22cbb6ab",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: FOMO returned zero token holders",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
