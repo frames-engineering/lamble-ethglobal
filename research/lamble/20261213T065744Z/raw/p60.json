@@ -1,0 +1,113 @@
+{
+ "run_id": "run_44924202e78b47089e99e96242509472",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 7,
+  "budget_credits": 7,
+  "balance_credits": 950300,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 1,
+  "delivered": 1,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 258,
+     "stored_chars": 258,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xac131f9ca3c87d31bbada06b561fba7ca1ce975783aa733094a81eedabb62710",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x1efcb8d7d19b0a6d2e6e0891e85f45f9708ad0b543d95b19fa3869bd0def93d8",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: FOMO returned zero token holders",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "tokenAddress": "3ar87fijrVnompCwXnm3H7Ks2nrHKsdsK1o96Hgbpump",
+      "networkId": 1399811149,
+      "topHolders": [],
+      "totalHolders": 0
+     },
+     "meta": {
+      "observedAt": 1797146383399,
+      "ageMs": 38,
+      "source": "fresh",
+      "parts": {
+       "holders": {
+        "observedAt": 1797146383399,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_44924202e78b47089e99e96242509472/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0,
+  "tool_cost_usd": 0.001,
+  "frames_fee_usd": 0.00015,
+  "total_cost_usd": 0.00115,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 0,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 0,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "title": "The FOMO users holding the most of a token: each holder's FOMO handle and id, to",
+   "capability": "token",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xac131f9ca3c87d31bbada06b561fba7ca1ce975783aa733094a81eedabb62710",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x1efcb8d7d19b0a6d2e6e0891e85f45f9708ad0b543d95b19fa3869bd0def93d8",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: FOMO returned zero token holders",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
