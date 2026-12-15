@@ -1,0 +1,5792 @@
+{
+ "run_id": "run_cc60dfd050254b0d90b94d956bd94baa",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 37,
+  "budget_credits": 62,
+  "balance_credits": 941156,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 10,
+  "delivered": 6,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 1104,
+     "stored_chars": 1104,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "seller_error",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x6a793fa4d4625c348ed65514d076652a1f3bb7434f93a12170390a0c042c8b27",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x201ffc98f8b91d217a1e3831f813d9ce7ceb0147c3d2f9879f901bedb0d0c6e0",
+     "delivered": false,
+     "outcome": "seller_error",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The market panel is null and the statistics are all zero or empty, with only a 'TOKEN_UNSUPPORTED' warning, so the requested price, market cap, volume and liquidity data was not returned.; class confirmed by adjudicator",
+     "provenance": "probation",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "market": null,
+      "statistics": {
+       "buyCount5m": 0,
+       "buyCount1": 0,
+       "buyCount4": 0,
+       "buyCount24": 0,
+       "buyVolume5m": "0",
+       "buyVolume1": "0",
+       "buyVolume4": "0",
+       "buyVolume24": "0",
+       "sellCount5m": 0,
+       "sellCount1": 0,
+       "sellCount4": 0,
+       "sellCount24": 0,
+       "sellVolume5m": "0",
+       "sellVolume1": "0",
+       "sellVolume4": "0",
+       "sellVolume24": "0",
+       "uniqueBuys5m": 0,
+       "uniqueBuys1": 0,
+       "uniqueBuys4": 0,
+       "uniqueBuys24": 0,
+       "uniqueSells5m": 0,
+       "uniqueSells1": 0,
+       "uniqueSells4": 0,
+       "uniqueSells24": 0,
+       "holders": 1688,
+       "top10HoldersPercent": 7.033635754503824,
+       "devHeldPercentage": 0,
+       "bundlerHeldPercentage": 0.11322513961165316,
+       "sniperHeldPercentage": 0,
+       "isLowFees": false
+      },
+      "warnings": {
+       "disableBuying": true,
+       "disableSelling": false,
+       "warnings": [
+        {
+         "type": "TOKEN_UNSUPPORTED",
+         "severity": "MODERATE",
+         "priority": 0,
+         "name": "Update your app",
+         "description": "Please update your app. This token is not supported on this version of the app."
+        }
+       ]
+      }
+     },
+     "meta": {
+      "observedAt": 1797318888008,
+      "ageMs": 978,
+      "source": "fresh",
+      "parts": {
+       "market": {
+        "observedAt": 1797318888008,
+        "source": "fresh"
+       },
+       "statistics": {
+        "observedAt": 1797318888009,
+        "source": "fresh"
+       },
+       "warnings": {
+        "observedAt": 1797318888009,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 1329,
+     "stored_chars": 1329,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x5e17f8b524f406da378b7a3d27226c2d81194587bebc5f84cd5f186be2098ebc",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xb04d4a3edb11998862f62330b9bd021bfef894e755f9442276b995dbf2aea99f",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Only one holder is returned (totalHolders: 1), and the tokenAddress field is an unfilled placeholder rather than the requested address.",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "tokenAddress": "0x7906a4516d7da442344739e10625d2c28bad7777",
+      "networkId": 56,
+      "topHolders": [
+       {
+        "user": {
+         "id": "cfc22f5d-7479-55d3-8160-881cd9f1edd6",
+         "address": "Eyh5ws2SqCxEY67HeXn2khCfDVa8gJTSHBjmKu36oTWC",
+         "evmAddress": "0x970b68755aa9d5afd541b5fb932c735f22544662",
+         "createdAt": "2026-09-04T13:10:38.035Z",
+         "displayName": "Snatch",
+         "userHandle": "Downy0I0",
+         "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/ee9e2f8b94cc0f52dded3f031eeb75c6_small.jpg?k=3490tcRr-wny6ILvqole9qQXg",
+         "description": null,
+         "following": 7,
+         "followers": 2,
+         "activated": false,
+         "verified": false,
+         "isReferred": false,
+         "isRestricted": false,
+         "swapCount": 133,
+         "numTrades": 79,
+         "totalVolume": 19244.300892,
+         "thumbhash": "JBgGFwSAvGd/inaQZcZ3Z4h2iAGoN4AL",
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": null,
+         "clan": null
+        },
+        "tradeId": "af0bcc1e-98fb-4321-92d9-53029332a852",
+        "sumSwapOpen": 2184620.46,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 2184620.46,
+        "price": 2.4801192339659013e-06,
+        "value": 5.41812,
+        "pnl": -93.5425,
+        "unrealizedPnl": -93.5425,
+        "realizedPnl": 0,
+        "costBasis": 98.9606,
+        "averageEntryPrice": 4.52988e-05,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": 80,
+        "isDev": false
+       }
+      ],
+      "totalHolders": 1
+     },
+     "meta": {
+      "observedAt": 1797318887977,
+      "ageMs": 144,
+      "source": "fresh",
+      "parts": {
+       "holders": {
+        "observedAt": 1797318887977,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 2,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 76,
+     "stored_chars": 76,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "seller_error",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+     "amount": "0",
+     "authorized_amount": "0.001",
+     "settlement": "unconfirmed",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "valid_before": "2026-12-15T07:19:53.000Z",
+     "auth_nonce": "0xaa7101ff1b8b7b10377116eda0f01840a176cd5815d28e8b1f669cb1d5ca8e94",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "",
+     "delivered": false,
+     "outcome": "seller_error",
+     "reason": "upstream error: error field present; class confirmed by adjudicator",
+     "long_tail": true
+    },
+    "body": {
+     "error": "busy",
+     "message": "Temporarily busy; retry shortly or pass stale=1"
+    }
+   },
+   {
+    "seq": 3,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 183,
+     "stored_chars": 183,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xd8073757dd80f58b05b2fed5cc0134becd5fb58132f0cff5c84a96d6c7a6bc3a",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x1819d5525e66ad302052b34bd15125ae379441e813baefd538ea7f62f2f4785b",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: all result arrays empty (honest negative)",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "items": [],
+      "hasNextPage": false
+     },
+     "meta": {
+      "observedAt": 1797232329916,
+      "ageMs": 86574780,
+      "source": "stale",
+      "parts": {
+       "tokenActivity": {
+        "observedAt": 1797232329916,
+        "source": "stale"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 4,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 1118,
+     "stored_chars": 1118,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "seller_error",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xc661a63ac2f661c1fbe5d35c261a4121f0756d8649af8c19ad4da050a1631d2f",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xde8cff639a8eedbffed60f2773c9d8b1713e6ef5f7371fba44e59621a58d98b1",
+     "delivered": false,
+     "outcome": "seller_error",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The market field is null and the statistics are mostly zeros with only two sell events, so the requested price, market cap, and volume panel is effectively empty; the warning also says the token is unsupported on this app version.; class confirmed by adjudicator",
+     "provenance": "probation",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "market": null,
+      "statistics": {
+       "buyCount5m": 0,
+       "buyCount1": 0,
+       "buyCount4": 0,
+       "buyCount24": 0,
+       "buyVolume5m": "0",
+       "buyVolume1": "0",
+       "buyVolume4": "0",
+       "buyVolume24": "0",
+       "sellCount5m": 0,
+       "sellCount1": 0,
+       "sellCount4": 0,
+       "sellCount24": 2,
+       "sellVolume5m": "0",
+       "sellVolume1": "0",
+       "sellVolume4": "0",
+       "sellVolume24": "59.1516692878458",
+       "uniqueBuys5m": 0,
+       "uniqueBuys1": 0,
+       "uniqueBuys4": 0,
+       "uniqueBuys24": 0,
+       "uniqueSells5m": 0,
+       "uniqueSells1": 0,
+       "uniqueSells4": 0,
+       "uniqueSells24": 2,
+       "holders": 528,
+       "top10HoldersPercent": 21.057218925423236,
+       "devHeldPercentage": 0,
+       "bundlerHeldPercentage": 10.706360680334608,
+       "sniperHeldPercentage": 0,
+       "isLowFees": false
+      },
+      "warnings": {
+       "disableBuying": true,
+       "disableSelling": false,
+       "warnings": [
+        {
+         "type": "TOKEN_UNSUPPORTED",
+         "severity": "MODERATE",
+         "priority": 0,
+         "name": "Update your app",
+         "description": "Please update your app. This token is not supported on this version of the app."
+        }
+       ]
+      }
+     },
+     "meta": {
+      "observedAt": 1797318910031,
+      "ageMs": 253,
+      "source": "fresh",
+      "parts": {
+       "market": {
+        "observedAt": 1797318910031,
+        "source": "fresh"
+       },
+       "statistics": {
+        "observedAt": 1797318910101,
+        "source": "fresh"
+       },
+       "warnings": {
+        "observedAt": 1797318910245,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 5,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 10360,
+     "stored_chars": 10360,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xd397cda53c87e79194afa66423f0faf06b1d74c9cde81cf0b88b6d78bf6160b4",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x5d642ff416d88ef1a57f8e9cfd8864943c43c59db04098fbb3764e9c4302e626",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The token address field is an unfilled placeholder (0x80ae70cfcb6725ea7f5ace439eb3e56518131299) rather than the requested address, so the match to the input token is not directly confirmed in the body.",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "tokenAddress": "0x80ae70cfcb6725ea7f5ace439eb3e56518131299",
+      "networkId": 4663,
+      "topHolders": [
+       {
+        "user": {
+         "id": "91a44dd1-6d93-55d0-88c9-77695572c9b7",
+         "address": "9ktJDJQk7rkYoGZ88v8Sm9ve8qYyPXeXJVN4uVvgPRYA",
+         "evmAddress": "0x44f70fa29c5efec55d0f97fcab18ae925e7e6104",
+         "createdAt": "2026-07-16T17:43:20.777Z",
+         "displayName": "RareDualJay",
+         "userHandle": "RareDualJay",
+         "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/5aa7659cb7ad6499e8a54329c22c2b61_small.jpg?k=3490tcRr-wny6ILvqole9qQXg",
+         "description": "who?",
+         "following": 22,
+         "followers": 101529,
+         "activated": false,
+         "verified": false,
+         "isReferred": false,
+         "isRestricted": false,
+         "swapCount": 1544,
+         "numTrades": 1392,
+         "totalVolume": 1174282.536475,
+         "thumbhash": "ZegED46HZ5t4h4iKhmiYF6d6f3z4OHcA",
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": null,
+         "clan": null,
+         "badge": {
+          "type": "top_100_badge",
+          "title": "Top 100",
+          "text": "Awarded to traders who have reached all-time top 100 on the leaderboard",
+          "image": null,
+          "metadata": {
+           "rank": 81,
+           "totalPnL": 329197.20651172905
+          }
+         }
+        },
+        "tradeId": "34efde8d-0f69-4cc8-b3db-bcf95a6d3954",
+        "sumSwapOpen": 15913876.27,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 15913876.27,
+        "price": 2.23977014795455e-06,
+        "value": 35.6434,
+        "pnl": -3694.98,
+        "unrealizedPnl": -3694.98,
+        "realizedPnl": 0,
+        "costBasis": 3730.62,
+        "averageEntryPrice": 0.000234426,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": 4262987,
+        "isDev": false
+       },
+       {
+        "user": {
+         "id": "3de8b183-53ae-593e-aff8-26ff957ded1f",
+         "address": "CEYQ7QBRC3ZYekDwrd28VDM64eRFLKmTR7rRgamNEssp",
+         "evmAddress": "0x04e5412f1f4881bf60d3bc7993fce20931dbba57",
+         "createdAt": "2026-07-03T04:01:14.125Z",
+         "displayName": "StaleGrimBear",
+         "userHandle": "StaleGrimBear",
+         "profilePictureLink": null,
+         "description": null,
+         "following": 6,
+         "followers": 9,
+         "activated": false,
+         "verified": false,
+         "isReferred": true,
+         "isRestricted": false,
+         "swapCount": 16,
+         "numTrades": 32,
+         "totalVolume": 26876.681612,
+         "thumbhash": null,
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": null,
+         "clan": null
+        },
+        "tradeId": "69f5ed60-6915-4a74-9328-625ad93f8b72",
+        "sumSwapOpen": 15225064.12,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 15225064.12,
+        "price": 2.23977014795455e-06,
+        "value": 34.1006,
+        "pnl": -960.927,
+        "unrealizedPnl": -960.927,
+        "realizedPnl": 0,
+        "costBasis": 995.028,
+        "averageEntryPrice": 6.53546e-05,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": null,
+        "isDev": false
+       },
+       {
+        "user": {
+         "id": "4fb3c316-5b86-5a32-9b23-dad83c158a56",
+         "address": "FCwJ7772urJPtdKx4K973uE5v6ipSjAP4pjWtDLQezEd",
+         "evmAddress": "0xbfc9859f45fcf8ddde81796ff258997e96c4f5ce",
+         "createdAt": "2026-07-13T07:27:28.371Z",
+         "displayName": "fail",
+         "userHandle": "failfail",
+         "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/ea4fdb51e1d0df8875779be093e96dff_small.jpg?k=3490tcRr-wny6ILvqole9qQXg",
+         "description": "fail",
+         "following": 46,
+         "followers": 521,
+         "activated": false,
+         "verified": false,
+         "isReferred": false,
+         "isRestricted": false,
+         "swapCount": 1949,
+         "numTrades": 777,
+         "totalVolume": 1100000.724014,
+         "thumbhash": "AQgCBYDP3NxtiIiGiId4dwAAAAAA",
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": null,
+         "clan": null
+        },
+        "tradeId": "42bc8846-a868-4241-9a83-ffcfe641fff7",
+        "sumSwapOpen": 10271721.75,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 10271721.75,
+        "price": 2.23977014795455e-06,
+        "value": 23.0063,
+        "pnl": -2085.28,
+        "unrealizedPnl": -2085.28,
+        "realizedPnl": 0,
+        "costBasis": 2108.28,
+        "averageEntryPrice": 0.000205251,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": 4717545,
+        "isDev": false
+       },
+       {
+        "user": {
+         "id": "fd998b22-cec9-5db9-bc2b-bafb983fc84d",
+         "address": "DeLuuH1KwyR46Fsc9an8s1SUAJiGtyHYjHLVN3tceZTQ",
+         "evmAddress": "0xb530bcbb21d5beb18fb048470bb95a8f66ea66b9",
+         "createdAt": "2026-02-04T05:31:53.854Z",
+         "displayName": "Pup Cup",
+         "userHandle": "pupcup",
+         "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/113c74d692d0016a405da4bee5c0ed52_small.jpg?k=3490tcRr-wny6ILvqole9qQXg",
+         "description": "homie tryna pvp to riches",
+         "following": 47,
+         "followers": 1080,
+         "activated": false,
+         "verified": false,
+         "isReferred": false,
+         "isRestricted": false,
+         "swapCount": 1117,
+         "numTrades": 734,
+         "totalVolume": 229144.33463,
+         "thumbhash": "n+cFH4aTjTajPaKDiPsH2mo7hoBXCWkG",
+         "coverPhotoLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/a3700804030970de34d39f00e32f53da.jpg?k=3490tcRr-wny6ILvqole9qQXg",
+         "coverPhotoThumbhash": "5jMJIoKol2dgdYiIqGCJDqM=",
+         "twitter": null,
+         "clan": null
+        },
+        "tradeId": "83ef56c6-3465-497d-b810-3a57b2c3ebfa",
+        "sumSwapOpen": 5049096.68,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 5049096.68,
+        "price": 2.23977014795455e-06,
+        "value": 11.3088,
+        "pnl": -987.846,
+        "unrealizedPnl": -987.846,
+        "realizedPnl": 0,
+        "costBasis": 999.154,
+        "averageEntryPrice": 0.000197888,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": 1282424,
+        "isDev": false
+       },
+       {
+        "user": {
+         "id": "675b3d9a-927b-54ba-b219-290f2f239d5d",
+         "address": "6vHoA1fMYEZAUWS2XEuzxWeeR64K1DJrGQ2EK3qQArpW",
+         "evmAddress": "0x32b2c90a0d214b0eb5f6ef79d67400ece2b458a7",
+         "createdAt": "2026-08-30T11:22:12.701Z",
+         "displayName": "tradernoobs",
+         "userHandle": "tradernoobs",
+         "profilePictureLink": null,
+         "description": null,
+         "following": 7,
+         "followers": 96,
+         "activated": false,
+         "verified": false,
+         "isReferred": false,
+         "isRestricted": false,
+         "swapCount": 121,
+         "numTrades": 189,
+         "totalVolume": 570014.298651,
+         "thumbhash": null,
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": null,
+         "clan": null
+        },
+        "tradeId": "18886567-5c14-4c15-8abb-c5addaab537c",
+        "sumSwapOpen": 3600446.26,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 3600446.26,
+        "price": 2.23977014795455e-06,
+        "value": 8.06417,
+        "pnl": -1637.16,
+        "unrealizedPnl": -1637.16,
+        "realizedPnl": 0,
+        "costBasis": 1645.23,
+        "averageEntryPrice": 0.000456951,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": 305777,
+        "isDev": false
+       },
+       {
+        "user": {
+         "id": "f415444f-ef20-54ff-8a90-71f3f6a0f0d5",
+         "address": "5v4ijH4GpSXvjdXDHQJ2rQTgvLhBAS3WbHBgoipN4YBF",
+         "evmAddress": "0x28c2178448ae34252ab7af12c586807cc876f308",
+         "createdAt": "2026-09-02T22:41:00.938Z",
+         "displayName": "rmost",
+         "userHandle": "rmost",
+         "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/310c41a46e211c94ba10354acd6957c8_small.jpg?k=3490tcRr-wny6ILvqole9qQXg",
+         "description": null,
+         "following": 20,
+         "followers": 119,
+         "activated": false,
+         "verified": false,
+         "isReferred": false,
+         "isRestricted": false,
+         "swapCount": 929,
+         "numTrades": 353,
+         "totalVolume": 368331.431857,
+         "thumbhash": "otcJRwSyiYmNl1dXeYSPuJuGenr1u0AP",
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": null,
+         "clan": null
+        },
+        "tradeId": "431e70f9-8ea1-414c-9030-29b61cc63048",
+        "sumSwapOpen": 2950863.78,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 2950863.78,
+        "price": 2.23977014795455e-06,
+        "value": 6.60926,
+        "pnl": -981.748,
+        "unrealizedPnl": -981.748,
+        "realizedPnl": 0,
+        "costBasis": 988.357,
+        "averageEntryPrice": 0.000334938,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": 4742079,
+        "isDev": false
+       },
+       {
+        "user": {
+         "id": "04b68a66-2902-55f1-b38f-1d8b5de6c292",
+         "address": "BdLrqAjG75hCuVVcz6ZhKb71WMPf977RseYc5QTSzQ4u",
+         "evmAddress": "0xa8db3ced6fb2e37b4a32fb01cd6a51bfd544a5d7",
+         "createdAt": "2026-08-29T16:30:40.099Z",
+         "displayName": "BBBB",
+         "userHandle": "bilibili",
+         "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/cf4fc016848af00c096531ad5731f117_small.jpg?k=3490tcRr-wny6ILvqole9qQXg",
+         "description": "",
+         "following": 0,
+         "followers": 9,
+         "activated": false,
+         "verified": false,
+         "isReferred": false,
+         "isRestricted": false,
+         "swapCount": 19,
+         "numTrades": 55,
+         "totalVolume": 6816.368928,
+         "thumbhash": "LDcKFwaXh2OPiKd2eKd4eHaFSBBJB3gG",
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": null,
+         "clan": null
+        },
+        "tradeId": "8ea492bc-bb4e-42c5-8563-0caf591d4b36",
+        "sumSwapOpen": 2855386.98,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 2855386.98,
+        "price": 2.23977014795455e-06,
+        "value": 6.39541,
+        "pnl": -637.946,
+        "unrealizedPnl": -637.946,
+        "realizedPnl": 0,
+        "costBasis": 644.342,
+        "averageEntryPrice": 0.000225658,
+        "comment": {
+         "id": "t2-5b7eeda1ddbed6bb6d32156b6c00087bd4844bbb2bacc0854bb3d20dd0cf415b-94726849",
+         "userId": "04b68a66-2902-55f1-b38f-1d8b5de6c292",
+         "tradeId": "8ea492bc-bb4e-42c5-8563-0caf591d4b36",
+         "comment": "TANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANK",
+         "priceUsdAtCreation": 0.00021989271032,
+         "marketCapAtCreation": 219892.71031999998,
+         "fdvAtCreation": 219892.71031999998,
+         "createdAt": "2026-10-04T01:33:44.896Z",
+         "parentId": null,
+         "numLikes": 1,
+         "numReposts": 0,
+         "repostOfCommentId": null,
+         "tokenAddress": "0x80ae70cfcb6725ea7f5ace439eb3e56518131299",
+         "networkId": 4663,
+         "reactions": {
+          "counts": {
+           "likeCount": 1
+          },
+          "reactions": {
+           "like": false,
+           "repost": false
+          }
+         },
+         "viewCount": null,
+         "topLikers": [
+          {
+           "id": "8a2a5e04-1047-58e3-8817-57e1c525c801",
+           "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/b8ec0e24cb582315f59906c04845d722_small.jpg?k=3490tcRr-wny6ILvqole9qQXg"
+          }
+         ],
+         "olderThesis": 0,
+         "newerThesis": 0,
+         "shortCommentSegments": [
+          {
+           "text": "TANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANKTANK",
+           "link": null,
+           "provider": null
+          }
+         ],
+         "translation": null
+        },
+        "numReplies": 0,
+        "showComment": true,
+        "averageHoldTimeSeconds": 1568656,
+        "isDev": false
+       },
+       {
+        "user": {
+         "id": "f831bc2d-948d-5f9a-b3a4-e73b22db086d",
+         "address": "6yTWDtrpJ5Rsy4wrYVUd6L2swH7bUDpPwGYhZhn3AKdZ",
+         "evmAddress": "0x49a72861aee5e5e24933282cc664831cb7910dbc",
+         "createdAt": "2026-04-16T20:18:47.143Z",
+         "displayName": "Aointy",
+         "userHandle": "MuskElonAI",
+         "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/ca24dec3b942898a4e8e24c24fd4c441_small.jpg?k=3490tcRr-wny6ILvqole9qQXg",
+         "description": null,
+         "following": 10,
+         "followers": 60,
+         "activated": false,
+         "verified": false,
+         "isReferred": true,
+         "isRestricted": false,
+         "swapCount": 1232,
+         "numTrades": 578,
+         "totalVolume": 738055.7425079236,
+         "thumbhash": "mFkONwp4poefd3iCeHeGeIh3V2YHhooA",
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": "https://x.com/MuskElonAI",
+         "clan": null
+        },
+        "tradeId": "5e3abaeb-1116-4b32-886f-98dc192a6306",
+        "sumSwapOpen": 1731447.76,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 1731447.76,
+        "price": 2.23977014795455e-06,
+        "value": 3.87805,
+        "pnl": -478.232,
+        "unrealizedPnl": -478.232,
+        "realizedPnl": 0,
+        "costBasis": 482.11,
+        "averageEntryPrice": 0.000278443,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": 405602,
+        "isDev": false
+       }
+      ],
+      "totalHolders": 173
+     },
+     "meta": {
+      "observedAt": 1797318904677,
+      "ageMs": 329,
+      "source": "fresh",
+      "parts": {
+       "holders": {
+        "observedAt": 1797318904677,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 6,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 15192,
+     "stored_chars": 15192,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xcaca7b0e8a8dacf942198db13bfcecded3cd84e30de47a52168bfd1571eff3ae",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x895e73c15b63170e6cf319cef5699197d767f775a4fb1f23db58e9d2ad6f3064",
+     "delivered": true,
+     "outcome": "delivered",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+     "long_tail": true
+    },
+    "body": {
+     "data": [
+      {
+       "v": 751747.0947848808,
+       "o": 7.235531929744173e-06,
+       "h": 0.0005008149986326356,
+       "l": 7.235531929744173e-06,
+       "c": 0.00034268631077413834,
+       "t": 1790769600000
+      },
+      {
+       "v": 392353.64861168584,
+       "o": 0.00034268631077413834,
+       "h": 0.0010485606841424367,
+       "l": 0.00022821613654746078,
+       "c": 0.0004984709650358651,
+       "t": 1790812800000
+      },
+      {
+       "v": 222947.90554954513,
+       "o": 0.0004984709650358651,
+       "h": 0.0008108951285146296,
+       "l": 0.00025048506181412305,
+       "c": 0.0002700400968324525,
+       "t": 1790856000000
+      },
+      {
+       "v": 74419.48182898248,
+       "o": 0.0002700400968324525,
+       "h": 0.00033019071854026267,
+       "l": 0.00015641169068681684,
+       "c": 0.00021447148288879242,
+       "t": 1790899200000
+      },
+      {
+       "v": 35404.41144099973,
+       "o": 0.00021447148288879242,
+       "h": 0.00026260508260972316,
+       "l": 0.00015776825838539736,
+       "c": 0.00021982061259988902,
+       "t": 1790942400000
+      },
+      {
+       "v": 20411.30600734217,
+       "o": 0.00021982061259988902,
+       "h": 0.0002619545959810053,
+       "l": 0.00017540776121494474,
+       "c": 0.00018032223895878338,
+       "t": 1790985600000
+      },
+      {
+       "v": 37133.65378355329,
+       "o": 0.00018032223895878338,
+       "h": 0.00028834422013524077,
+       "l": 0.00017703563588191833,
+       "c": 0.00021151637836387213,
+       "t": 1791028800000
+      },
+      {
+       "v": 24880.248568575083,
+       "o": 0.00021151637836387213,
+       "h": 0.0002934524104824842,
+       "l": 0.00020235264763831056,
+       "c": 0.00023392725659884516,
+       "t": 1791072000000
+      },
+      {
+       "v": 19289.925167801342,
+       "o": 0.00023392725659884516,
+       "h": 0.00023392725659884516,
+       "l": 0.00014693094042946288,
+       "c": 0.00014759416717765326,
+       "t": 1791115200000
+      },
+      {
+       "v": 15950.073150371862,
+       "o": 0.00014759416717765326,
+       "h": 0.00016746985932183722,
+       "l": 5.857562752882442e-05,
+       "c": 7.144644681146668e-05,
+       "t": 1791158400000
+      },
+      {
+       "v": 8535.15064266178,
+       "o": 7.144644681146668e-05,
+       "h": 7.813876122640314e-05,
+       "l": 3.6969621295930906e-05,
+       "c": 4.787942273393481e-05,
+       "t": 1791201600000
+      },
+      {
+       "v": 7359.074888098857,
+       "o": 4.787942273393481e-05,
+       "h": 5.200040832031473e-05,
+       "l": 3.319933834687704e-05,
+       "c": 4.551126192799063e-05,
+       "t": 1791244800000
+      },
+      {
+       "v": 5169.625509788962,
+       "o": 4.551126192799063e-05,
+       "h": 5.594821351070649e-05,
+       "l": 2.7547238079626884e-05,
+       "c": 2.804495010222815e-05,
+       "t": 1791288000000
+      },
+      {
+       "v": 2015.9540452874085,
+       "o": 2.804495010222815e-05,
+       "h": 3.399850791837999e-05,
+       "l": 2.5320128295605522e-05,
+       "c": 3.106791483575725e-05,
+       "t": 1791331200000
+      },
+      {
+       "v": 4510.792253691943,
+       "o": 3.106791483575725e-05,
+       "h": 3.106791483575725e-05,
+       "l": 1.8943229390565873e-05,
+       "c": 2.4421901880316226e-05,
+       "t": 1791374400000
+      },
+      {
+       "v": 1721.9609096678432,
+       "o": 2.4421901880316226e-05,
+       "h": 3.0206040922611106e-05,
+       "l": 1.949903641957188e-05,
+       "c": 3.0206040922611106e-05,
+       "t": 1791417600000
+      },
+      {
+       "v": 959.8419880307852,
+       "o": 3.0206040922611106e-05,
+       "h": 3.0206040922611106e-05,
+       "l": 1.7883746749960056e-05,
+       "c": 1.7883746749960056e-05,
+       "t": 1791460800000
+      },
+      {
+       "v": 174.7950989346157,
+       "o": 1.7883746749960056e-05,
+       "h": 1.9518957367898528e-05,
+       "l": 1.7824786034052335e-05,
+       "c": 1.9518957367898528e-05,
+       "t": 1791504000000
+      },
+      {
+       "v": 6260.077409176716,
+       "o": 1.9518957367898528e-05,
+       "h": 4.191096667704576e-05,
+       "l": 1.7551440184873617e-05,
+       "c": 3.408000078807045e-05,
+       "t": 1791547200000
+      },
+      {
+       "v": 5008.151377411167,
+       "o": 3.408000078807045e-05,
+       "h": 4.4568316001033226e-05,
+       "l": 2.8672987621534192e-05,
+       "c": 4.3525515875434826e-05,
+       "t": 1791590400000
+      },
+      {
+       "v": 4447.908087767019,
+       "o": 4.3525515875434826e-05,
+       "h": 5.9312596936924625e-05,
+       "l": 3.626541127679966e-05,
+       "c": 4.307098174855416e-05,
+       "t": 1791633600000
+      },
+      {
+       "v": 2575.2061827002813,
+       "o": 4.307098174855416e-05,
+       "h": 5.04854902855727e-05,
+       "l": 3.265821559665726e-05,
+       "c": 3.265821559665726e-05,
+       "t": 1791676800000
+      },
+      {
+       "v": 1013.2308516009928,
+       "o": 3.265821559665726e-05,
+       "h": 3.3212650259174245e-05,
+       "l": 3.00016555764699e-05,
+       "c": 3.0444163871429476e-05,
+       "t": 1791720000000
+      },
+      {
+       "v": 77.69785427999788,
+       "o": 3.0444163871429476e-05,
+       "h": 3.0444163871429476e-05,
+       "l": 2.4308743800307585e-05,
+       "c": 2.4308743800307585e-05,
+       "t": 1791763200000
+      },
+      {
+       "v": 839.0838954145512,
+       "o": 2.4308743800307585e-05,
+       "h": 2.5977894610884906e-05,
+       "l": 2.0294898793169833e-05,
+       "c": 2.2058207355336096e-05,
+       "t": 1791806400000
+      },
+      {
+       "v": 18.200645150794077,
+       "o": 2.2058207355336096e-05,
+       "h": 2.2058207355336096e-05,
+       "l": 1.867610688678608e-05,
+       "c": 2.195109402815222e-05,
+       "t": 1791849600000
+      },
+      {
+       "v": 253.5824884235795,
+       "o": 2.195109402815222e-05,
+       "h": 2.4149389463175863e-05,
+       "l": 2.195109402815222e-05,
+       "c": 2.3578370769707566e-05,
+       "t": 1791892800000
+      },
+      {
+       "v": 454.78464899599976,
+       "o": 2.3578370769707566e-05,
+       "h": 2.8385934965810963e-05,
+       "l": 2.332959725746153e-05,
+       "c": 2.6694546231115964e-05,
+       "t": 1791936000000
+      },
+      {
+       "v": 1358.480320322593,
+       "o": 2.6694546231115964e-05,
+       "h": 2.9869283284341058e-05,
+       "l": 1.883686151482234e-05,
+       "c": 2.0450146767234412e-05,
+       "t": 1791979200000
+      },
+      {
+       "v": 63.19588120358575,
+       "o": 2.0450146767234412e-05,
+       "h": 2.0450146767234412e-05,
+       "l": 1.4043033006854595e-05,
+       "c": 1.573882788972262e-05,
+       "t": 1792022400000
+      },
+      {
+       "v": 6.445164828406631,
+       "o": 1.573882788972262e-05,
+       "h": 1.8114563448004775e-05,
+       "l": 1.4135949460384926e-05,
+       "c": 1.8114563448004775e-05,
+       "t": 1792065600000
+      },
+      {
+       "v": 8.596015574763022,
+       "o": 1.8114563448004775e-05,
+       "h": 2.04080451823494e-05,
+       "l": 1.8114563448004775e-05,
+       "c": 2.04080451823494e-05,
+       "t": 1792108800000
+      },
+      {
+       "v": 741.0848191632334,
+       "o": 2.04080451823494e-05,
+       "h": 2.7252178739286643e-05,
+       "l": 1.9650017045452682e-05,
+       "c": 1.9941955786347993e-05,
+       "t": 1792152000000
+      },
+      {
+       "v": 0.10387818866351753,
+       "o": 1.9941955786347993e-05,
+       "h": 1.9941955786347993e-05,
+       "l": 1.756056482069638e-05,
+       "c": 1.756056482069638e-05,
+       "t": 1792238400000
+      },
+      {
+       "v": 185.37111955364762,
+       "o": 1.756056482069638e-05,
+       "h": 1.756056482069638e-05,
+       "l": 1.3994669020548328e-05,
+       "c": 1.4507501623609507e-05,
+       "t": 1792281600000
+      },
+      {
+       "v": 70.1376815327185,
+       "o": 1.4507501623609507e-05,
+       "h": 1.4507501623609507e-05,
+       "l": 1.2065729845680459e-05,
+       "c": 1.3147822120364872e-05,
+       "t": 1792324800000
+      },
+      {
+       "v": 0.12016395760840018,
+       "o": 1.3147822120364872e-05,
+       "h": 1.331442618922484e-05,
+       "l": 1.3147822120364872e-05,
+       "c": 1.331442618922484e-05,
+       "t": 1792368000000
+      },
+      {
+       "v": 206.13424632043643,
+       "o": 1.331442618922484e-05,
+       "h": 1.6325284882168532e-05,
+       "l": 1.1265563355795571e-05,
+       "c": 1.1265563355795571e-05,
+       "t": 1792411200000
+      },
+      {
+       "v": 9.034963804791323,
+       "o": 1.1265563355795571e-05,
+       "h": 1.3880589003350746e-05,
+       "l": 1.1265563355795571e-05,
+       "c": 1.3880589003350746e-05,
+       "t": 1792454400000
+      },
+      {
+       "v": 89.24451774384019,
+       "o": 1.3880589003350746e-05,
+       "h": 2.3764993193975168e-05,
+       "l": 1.3880589003350746e-05,
+       "c": 2.3764993193975168e-05,
+       "t": 1792497600000
+      },
+      {
+       "v": 500.1515538520647,
+       "o": 2.3764993193975168e-05,
+       "h": 2.865248027980026e-05,
+       "l": 2.0170635693552483e-05,
+       "c": 2.686765902645488e-05,
+       "t": 1792540800000
+      },
+      {
+       "v": 221.11686362337355,
+       "o": 2.686765902645488e-05,
+       "h": 2.686765902645488e-05,
+       "l": 2.3220588287262266e-05,
+       "c": 2.3220588287262266e-05,
+       "t": 1792584000000
+      },
+      {
+       "v": 179.34691134270906,
+       "o": 2.3220588287262266e-05,
+       "h": 2.3220588287262266e-05,
+       "l": 1.7359446928639047e-05,
+       "c": 1.747211594365918e-05,
+       "t": 1792627200000
+      },
+      {
+       "v": 64.30765803506975,
+       "o": 1.747211594365918e-05,
+       "h": 1.747211594365918e-05,
+       "l": 1.6974317987959068e-05,
+       "c": 1.6974317987959068e-05,
+       "t": 1792670400000
+      },
+      {
+       "v": 107.23982200955345,
+       "o": 1.6974317987959068e-05,
+       "h": 1.9754022135289123e-05,
+       "l": 1.6974317987959068e-05,
+       "c": 1.9754022135289123e-05,
+       "t": 1792713600000
+      },
+      {
+       "v": 10.597493236383315,
+       "o": 1.9754022135289123e-05,
+       "h": 1.9984112374421526e-05,
+       "l": 1.9754022135289123e-05,
+       "c": 1.9882613631894673e-05,
+       "t": 1792756800000
+      },
+      {
+       "v": 179.17747377353353,
+       "o": 1.9882613631894673e-05,
+       "h": 1.9882613631894673e-05,
+       "l": 1.4957819763943106e-05,
+       "c": 1.4957819763943106e-05,
+       "t": 1792800000000
+      },
+      {
+       "v": 0.12135462208909682,
+       "o": 1.4957819763943106e-05,
+       "h": 1.4957819763943106e-05,
+       "l": 1.4138834780809588e-05,
+       "c": 1.4138834780809588e-05,
+       "t": 1792843200000
+      },
+      {
+       "v": 921.954419495759,
+       "o": 1.4138834780809588e-05,
+       "h": 1.4990856940270177e-05,
+       "l": 1.1524331282864426e-05,
+       "c": 1.1657838115225327e-05,
+       "t": 1792972800000
+      },
+      {
+       "v": 176.9883578953354,
+       "o": 1.1657838115225327e-05,
+       "h": 1.1921000680423093e-05,
+       "l": 1.0793441228172344e-05,
+       "c": 1.1065146806778363e-05,
+       "t": 1793016000000
+      },
+      {
+       "v": 196.16843799048624,
+       "o": 1.1065146806778363e-05,
+       "h": 1.1065146806778363e-05,
+       "l": 8.427127828258369e-06,
+       "c": 9.078433099146805e-06,
+       "t": 1793059200000
+      },
+      {
+       "v": 398.9327617661165,
+       "o": 9.078433099146805e-06,
+       "h": 1.1080217104765632e-05,
+       "l": 8.945427876365049e-06,
+       "c": 9.594009840204013e-06,
+       "t": 1793102400000
+      },
+      {
+       "v": 787.6656629322271,
+       "o": 9.594009840204013e-06,
+       "h": 1.4149957507674065e-05,
+       "l": 9.594009840204013e-06,
+       "c": 1.4017814153637828e-05,
+       "t": 1793145600000
+      },
+      {
+       "v": 152.03684107047195,
+       "o": 1.4017814153637828e-05,
+       "h": 1.4017814153637828e-05,
+       "l": 1.1803334471009291e-05,
+       "c": 1.1803334471009291e-05,
+       "t": 1793188800000
+      },
+      {
+       "v": 112.21503427307924,
+       "o": 1.1803334471009291e-05,
+       "h": 1.3252767384955706e-05,
+       "l": 1.1803334471009291e-05,
+       "c": 1.2914861634853082e-05,
+       "t": 1793232000000
+      },
+      {
+       "v": 438.31721875323433,
+       "o": 1.2914861634853082e-05,
+       "h": 1.2914861634853082e-05,
+       "l": 8.796325528027018e-06,
+       "c": 8.796325528027018e-06,
+       "t": 1793275200000
+      },
+      {
+       "v": 32.06652259721283,
+       "o": 8.796325528027018e-06,
+       "h": 8.796325528027018e-06,
+       "l": 6.93585380934225e-06,
+       "c": 7.439846551444663e-06,
+       "t": 1793318400000
+      },
+      {
+       "v": 147.081248983283,
+       "o": 7.439846551444663e-06,
+       "h": 7.5333679534605494e-06,
+       "l": 7.295160679005545e-06,
+       "c": 7.295160679005545e-06,
+       "t": 1793404800000
+      },
+      {
+       "v": 0.8146641621802844,
+       "o": 7.295160679005545e-06,
+       "h": 7.710333047018236e-06,
+       "l": 7.295160679005545e-06,
+       "c": 7.710333047018236e-06,
+       "t": 1793448000000
+      },
+      {
+       "v": 1.9553585605274637,
+       "o": 7.710333047018236e-06,
+       "h": 8.25819800806532e-06,
+       "l": 7.710333047018236e-06,
+       "c": 8.25819800806532e-06,
+       "t": 1793491200000
+      },
+      {
+       "v": 10.528685709358292,
+       "o": 8.25819800806532e-06,
+       "h": 8.25819800806532e-06,
+       "l": 6.578498398571117e-06,
+       "c": 6.578498398571117e-06,
+       "t": 1793620800000
+      },
+      {
+       "v": 109.59235041086907,
+       "o": 6.578498398571117e-06,
+       "h": 1.0274767926111093e-05,
+       "l": 6.578498398571117e-06,
+       "c": 1.0274767926111093e-05,
+       "t": 1793707200000
+      },
+      {
+       "v": 686.1853533205535,
+       "o": 1.0274767926111093e-05,
+       "h": 1.4117213105397255e-05,
+       "l": 1.0274767926111093e-05,
+       "c": 1.294863208657979e-05,
+       "t": 1793793600000
+      },
+      {
+       "v": 201.741900954753,
+       "o": 1.294863208657979e-05,
+       "h": 1.294863208657979e-05,
+       "l": 1.0342346373564693e-05,
+       "c": 1.0342346373564693e-05,
+       "t": 1793836800000
+      },
+      {
+       "v": 0.0773827641317254,
+       "o": 1.0342346373564693e-05,
+       "h": 1.0342346373564693e-05,
+       "l": 9.171880869025437e-06,
+       "c": 9.171880869025437e-06,
+       "t": 1793880000000
+      },
+      {
+       "v": 7.783732133860858,
+       "o": 9.171880869025437e-06,
+       "h": 1.00735958144727e-05,
+       "l": 9.171880869025437e-06,
+       "c": 1.0068139371437786e-05,
+       "t": 1793966400000
+      },
+      {
+       "v": 119.29501283252083,
+       "o": 1.0068139371437786e-05,
+       "h": 1.179236684295357e-05,
+       "l": 1.0068139371437786e-05,
+       "c": 1.179236684295357e-05,
+       "t": 1794009600000
+      },
+      {
+       "v": 30.19068575313848,
+       "o": 1.179236684295357e-05,
+       "h": 1.179236684295357e-05,
+       "l": 1.0610986805682387e-05,
+       "c": 1.0610986805682387e-05,
+       "t": 1794052800000
+      },
+      {
+       "v": 195.39231706248944,
+       "o": 1.0610986805682387e-05,
+       "h": 1.0610986805682387e-05,
+       "l": 8.728801727791836e-06,
+       "c": 8.728801727791836e-06,
+       "t": 1794096000000
+      },
+      {
+       "v": 0.14547782327742992,
+       "o": 8.728801727791836e-06,
+       "h": 8.728801727791836e-06,
+       "l": 6.669759261294285e-06,
+       "c": 6.669759261294285e-06,
+       "t": 1794139200000
+      },
+      {
+       "v": 83.04658139639919,
+       "o": 6.669759261294285e-06,
+       "h": 7.454919340603307e-06,
+       "l": 6.669759261294285e-06,
+       "c": 6.835738287839011e-06,
+       "t": 1794182400000
+      },
+      {
+       "v": 562.3638598008462,
+       "o": 6.835738287839011e-06,
+       "h": 1.0202151313878065e-05,
+       "l": 6.835738287839011e-06,
+       "c": 8.52588496729099e-06,
+       "t": 1794225600000
+      },
+      {
+       "v": 288.25570668728716,
+       "o": 8.52588496729099e-06,
+       "h": 8.725905199361616e-06,
+       "l": 7.984191289410535e-06,
+       "c": 8.665628642216315e-06,
+       "t": 1794268800000
+      },
+      {
+       "v": 171.01747342924762,
+       "o": 8.665628642216315e-06,
+       "h": 8.665628642216315e-06,
+       "l": 7.5102007059091256e-06,
+       "c": 7.5102007059091256e-06,
+       "t": 1794312000000
+      },
+      {
+       "v": 102.04529754940371,
+       "o": 7.5102007059091256e-06,
+       "h": 7.7195155216168e-06,
+       "l": 7.5102007059091256e-06,
+       "c": 7.7195155216168e-06,
+       "t": 1794355200000
+      },
+      {
+       "v": 4.275122414539487,
+       "o": 7.7195155216168e-06,
+       "h": 8.34288103140589e-06,
+       "l": 7.7195155216168e-06,
+       "c": 8.341951102137311e-06,
+       "t": 1794441600000
+      },
+      {
+       "v": 95.63288574370436,
+       "o": 8.341951102137311e-06,
+       "h": 8.341951102137311e-06,
+       "l": 7.027798238250402e-06,
+       "c": 7.027798238250402e-06,
+       "t": 1794484800000
+      },
+      {
+       "v": 48.5067089086355,
+       "o": 7.027798238250402e-06,
+       "h": 7.027798238250402e-06,
+       "l": 5.338471605875045e-06,
+       "c": 5.889834396584119e-06,
+       "t": 1794571200000
+      },
+      {
+       "v": 43.96547706493136,
+       "o": 5.889834396584119e-06,
+       "h": 5.889834396584119e-06,
+       "l": 5.534296601219556e-06,
+       "c": 5.534296601219556e-06,
+       "t": 1794614400000
+      },
+      {
+       "v": 0.1419727439664861,
+       "o": 5.534296601219556e-06,
+       "h": 5.534296601219556e-06,
+       "l": 4.26549971832883e-06,
+       "c": 4.26549971832883e-06,
+       "t": 1794657600000
+      },
+      {
+       "v": 14.678872345006262,
+       "o": 4.26549971832883e-06,
+       "h": 4.683859994045515e-06,
+       "l": 4.049551864661005e-06,
+       "c": 4.683859994045515e-06,
+       "t": 1794700800000
+      },
+      {
+       "v": 69.95618522444563,
+       "o": 4.683859994045515e-06,
+       "h": 4.898760993262215e-06,
+       "l": 4.308162092991229e-06,
+       "c": 4.308162092991229e-06,
+       "t": 1794830400000
+      },
+      {
+       "v": 8.813480958372205,
+       "o": 4.308162092991229e-06,
+       "h": 4.375967733531442e-06,
+       "l": 4.308162092991229e-06,
+       "c": 4.375967733531442e-06,
+       "t": 1794873600000
+      },
+      {
+       "v": 0.6237456805557925,
+       "o": 4.375967733531442e-06,
+       "h": 4.375967733531442e-06,
+       "l": 2.04926637144006e-06,
+       "c": 2.2083992175577317e-06,
+       "t": 1795089600000
+      },
+      {
+       "v": 0.0646022920291907,
+       "o": 2.2083992175577317e-06,
+       "h": 3.488188934228008e-06,
+       "l": 2.2083992175577317e-06,
+       "c": 3.488188934228008e-06,
+       "t": 1795435200000
+      },
+      {
+       "v": 0.08204133278277508,
+       "o": 3.488188934228008e-06,
+       "h": 4.468894031492351e-06,
+       "l": 3.488188934228008e-06,
+       "c": 4.468894031492351e-06,
+       "t": 1795651200000
+      },
+      {
+       "v": 0.43871858784166107,
+       "o": 4.468894031492351e-06,
+       "h": 4.468894031492351e-06,
+       "l": 4.258700873075911e-06,
+       "c": 4.258700873075911e-06,
+       "t": 1795737600000
+      },
+      {
+       "v": 41.14480964775574,
+       "o": 4.258700873075911e-06,
+       "h": 4.258700873075911e-06,
+       "l": 3.926108397235462e-06,
+       "c": 3.926108397235462e-06,
+       "t": 1795780800000
+      },
+      {
+       "v": 11.801922317217606,
+       "o": 3.926108397235462e-06,
+       "h": 3.926108397235462e-06,
+       "l": 3.4773794676197127e-06,
+       "c": 3.4773794676197127e-06,
+       "t": 1796040000000
+      },
+      {
+       "v": 1.3855610357095833,
+       "o": 3.4773794676197127e-06,
+       "h": 3.4773794676197127e-06,
+       "l": 3.1854753057316547e-06,
+       "c": 3.1854753057316547e-06,
+       "t": 1796169600000
+      },
+      {
+       "v": 0.05604236186367221,
+       "o": 3.1854753057316547e-06,
+       "h": 3.1854753057316547e-06,
+       "l": 3.1012528439994925e-06,
+       "c": 3.1012528439994925e-06,
+       "t": 1796256000000
+      },
+      {
+       "v": 0.04301567931048663,
+       "o": 3.1012528439994925e-06,
+       "h": 3.1012528439994925e-06,
+       "l": 2.213157175583544e-06,
+       "c": 2.213157175583544e-06,
+       "t": 1796299200000
+      },
+      {
+       "v": 9.107439089611171,
+       "o": 2.213157175583544e-06,
+       "h": 3.0280384711028793e-06,
+       "l": 2.213157175583544e-06,
+       "c": 3.0280384711028793e-06,
+       "t": 1796342400000
+      },
+      {
+       "v": 2.4843819821699666,
+       "o": 3.0280384711028793e-06,
+       "h": 3.0280384711028793e-06,
+       "l": 2.6950559068710423e-06,
+       "c": 2.6950559068710423e-06,
+       "t": 1796558400000
+      },
+      {
+       "v": 12.317517719534893,
+       "o": 2.6950559068710423e-06,
+       "h": 2.783674258230686e-06,
+       "l": 2.6950559068710423e-06,
+       "c": 2.783674258230686e-06,
+       "t": 1796688000000
+      },
+      {
+       "v": 0.056282791700917593,
+       "o": 2.783674258230686e-06,
+       "h": 3.2151792828231714e-06,
+       "l": 2.783674258230686e-06,
+       "c": 3.2151792828231714e-06,
+       "t": 1796817600000
+      },
+      {
+       "v": 0.8150645778431276,
+       "o": 3.2151792828231714e-06,
+       "h": 3.2151792828231714e-06,
+       "l": 2.5412126335849778e-06,
+       "c": 2.5412126335849778e-06,
+       "t": 1796990400000
+      },
+      {
+       "v": 59.15166928784577,
+       "o": 2.5412126335849778e-06,
+       "h": 2.5412126335849778e-06,
+       "l": 2.2627953319839286e-06,
+       "c": 2.2627953319839286e-06,
+       "t": 1797292800000
+      }
+     ],
+     "meta": {
+      "observedAt": 1797318887983,
+      "ageMs": 391,
+      "source": "fresh",
+      "parts": {
+       "candles": {
+        "observedAt": 1797318887983,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 7,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 609,
+     "stored_chars": 609,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xfe51e917eb09ffeb90f5a4406414401a3f71a11b290e11e4111f17fc2af7b421",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xbfa00ee2ccf0d2c00921da46b5e55ebe5b92f8cc113d01bfa40d3377044b0e38",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Only one activity item was returned against a requested limit of 50, so the trade tape is sparse or the token has little recent activity.",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "items": [
+       {
+        "type": "swap_sell",
+        "id": "2ce603e4-7f50-4780-8d5a-84aafacf0ae1",
+        "tradeId": "6f588e5c-1d4f-4603-8549-140d6bd03fa4",
+        "createdAt": "2026-12-15T02:39:25.000Z",
+        "userId": "4136de74-b704-558f-bf65-bcaccdda3813",
+        "displayName": "agent00000",
+        "userHandle": "agent00000",
+        "profilePictureLink": null,
+        "verified": false,
+        "twitter": null,
+        "usdAmount": 56.82,
+        "marketCap": 1405.43,
+        "fdv": 1405.43,
+        "price": 1.40543e-06,
+        "displayPriceUsd": 1.40543e-06,
+        "isDev": false
+       }
+      ],
+      "hasNextPage": false
+     },
+     "meta": {
+      "observedAt": 1797318887978,
+      "ageMs": 186,
+      "source": "fresh",
+      "parts": {
+       "tokenActivity": {
+        "observedAt": 1797318887978,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 8,
+    "tool_id": "bazaar.pump-x4o2-com-v1-coin-mint",
+    "delivered": false,
+    "refundable": false,
+    "charged_usd": 0,
+    "body": {
+     "error": "cross_run_undelivered",
+     "reason": "bazaar.pump-x4o2-com-v1-coin-mint repeatedly failed to deliver in recent runs (no payment was settled) \u2014 benched from paid calls this run; it re-earns one trial after 24h idle (probe it free instead, or pick a different tool)"
+    }
+   },
+   {
+    "seq": 9,
+    "tool_id": "bazaar.pump-x4o2-com-v1-coin-mint-trades",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 86378,
+     "stored_chars": 86378,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.pump-x4o2-com-v1-coin-mint-trades",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xbc6bbbceae4adfcb61c9d0df5d133656813ffa46d8ac1a96a0f0cb7b66ff1d4f",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xdacfb16e163b0589d4c5b3891065d9dddf2db7ea11829868ab5ed6a57b51ffa5",
+     "delivered": true,
+     "outcome": "delivered",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "trades": [
+       {
+        "ordinalKey": "481698453-64-607-1797314055000",
+        "blockId": "481698453",
+        "txIndex": 64,
+        "eventIndex": 607,
+        "blockTimeMs": 1797314055000,
+        "txId": "3GcMEcA7bfDMia2ybXrVPEUh7Wa4KeoSCmkYVXiiCGzCPTDZanbzmooeEXbHYfA7xDM2cEG4HyCW2hGFchjdntX7",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "3gckS6HuhSNhZ6BANk7NhLAwJw96WSrip1T7Lui4VBhN"
+        },
+        "baseAmount": {
+         "raw": "273021651219",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "91839",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000071420012338698",
+        "priceQuote": "0.000000336670857715",
+        "quotePriceUsd": "212.136009702",
+        "valueUsd": "19.482358995021978",
+        "valueNative": "0.353710221405627777"
+       },
+       {
+        "ordinalKey": "481693371-160-102-1797312951000",
+        "blockId": "481693371",
+        "txIndex": 160,
+        "eventIndex": 102,
+        "blockTimeMs": 1797312951000,
+        "txId": "2UT8gr1K8uEKqHrNhoDnpDk5qexbZ5qMrM69oGXn3Qjz5Wx46S6NiKJU7Xwm7X94hbQppcdqAg47vjHG4EezdHb3",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "41y4ophfsJqvcnA55tqi1XV1kACnazkiVEBN6juX3QxD"
+        },
+        "baseAmount": {
+         "raw": "69773120531",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "23160",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000071289414762498",
+        "priceQuote": "0.000000336082497123",
+        "quotePriceUsd": "212.118796345",
+        "valueUsd": "4.9126713233502",
+        "valueNative": "0.089201738813826236"
+       },
+       {
+        "ordinalKey": "481680273-135-108-1797310099000",
+        "blockId": "481680273",
+        "txIndex": 135,
+        "eventIndex": 108,
+        "blockTimeMs": 1797310099000,
+        "txId": "6qiqv726YBAFTva76jR3QFPnGLSa3UPA1jJnWbtNoPX8D75JDb6dmawFmdSHYvu32dczkcbvGEPDSwntyBSB2v8",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "AnJ1C9dRRaFn963mQaZiuDVnG3jRxkpnUtasiZ1CKohG"
+        },
+        "baseAmount": {
+         "raw": "4278893611181",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "1436977",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000071299477463252",
+        "priceQuote": "0.000000336232407266",
+        "quotePriceUsd": "212.05415040999998",
+        "valueUsd": "304.71693689371057",
+        "valueNative": "5.516237090762320738"
+       },
+       {
+        "ordinalKey": "481678271-97-304-1797309661000",
+        "blockId": "481678271",
+        "txIndex": 97,
+        "eventIndex": 304,
+        "blockTimeMs": 1797309661000,
+        "txId": "4e9Ddq2muHNvZLRYZF4xtRSXaF7umevEmvaVAV6WYFhK4vsUCLMSubjUXLqe7ewNhXpNUz4TETJkANwLDxKixiK3",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4FJCzVCtRMMw5m2WG7t4ZnY7DvJhkTG1WR5vNH1bihPd"
+        },
+        "baseAmount": {
+         "raw": "270555503401",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "88452",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000069357317316518",
+        "priceQuote": "0.000000327203402304",
+        "quotePriceUsd": "211.970037072",
+        "valueUsd": "18.749173719092544",
+        "valueNative": "0.33965894418645913"
+       },
+       {
+        "ordinalKey": "481677126-93-104-1797309410000",
+        "blockId": "481677126",
+        "txIndex": 93,
+        "eventIndex": 104,
+        "blockTimeMs": 1797309410000,
+        "txId": "R7HHUoa2TMtt91Vqm7mJ95VQFEnuBMm52Mb7aSqsb1hWEGGRZPQbxHosEEs2Xy1y2SdBaKjUdP9EDij9eJsAwTa",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "41y4ophfsJqvcnA55tqi1XV1kACnazkiVEBN6juX3QxD"
+        },
+        "baseAmount": {
+         "raw": "69773120531",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "23072",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00006922572165313",
+        "priceQuote": "0.000000326644751631",
+        "quotePriceUsd": "211.929692142",
+        "valueUsd": "4.889641857100224",
+        "valueNative": "0.088492296753239063"
+       },
+       {
+        "ordinalKey": "481676740-40-401-1797309325000",
+        "blockId": "481676740",
+        "txIndex": 40,
+        "eventIndex": 401,
+        "blockTimeMs": 1797309325000,
+        "txId": "2e2voUxZL2o5X8eiqUNQgmaprtiaaYLFb8wx7ZZKE5jL83zsje9BoHdkiyRZPAHkTGk7d3wXb26K2eE4SfwKRTT",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9zbCb4E3iukAQoLAn75eVTzb3RJEHKA4gTJeaYGLWAFJ"
+        },
+        "baseAmount": {
+         "raw": "5145630669173",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "1686270",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000069201194490293",
+        "priceQuote": "0.000000326485071207",
+        "quotePriceUsd": "211.958219818",
+        "valueUsd": "357.41878733249886",
+        "valueNative": "6.474978031385848913"
+       },
+       {
+        "ordinalKey": "481676394-379-302-1797309250000",
+        "blockId": "481676394",
+        "txIndex": 379,
+        "eventIndex": 302,
+        "blockTimeMs": 1797309250000,
+        "txId": "3ZRgXS3FNKt22uD2n2Nx2paM1Wf1XLPPugzibDK1ZATUYVAkWzEEk7xLq7xJprzptKYPdM77dBwmMXTw4cjnARE2",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "AnJ1C9dRRaFn963mQaZiuDVnG3jRxkpnUtasiZ1CKohG"
+        },
+        "baseAmount": {
+         "raw": "1014213077866",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "338942",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000071495966866886",
+        "priceQuote": "0.000000337326433513",
+        "quotePriceUsd": "211.94890101599998",
+        "valueUsd": "71.838384408165072",
+        "valueNative": "1.300739463417203809"
+       },
+       {
+        "ordinalKey": "481676116-147-603-1797309189000",
+        "blockId": "481676116",
+        "txIndex": 147,
+        "eventIndex": 603,
+        "blockTimeMs": 1797309189000,
+        "txId": "2A4ajLxUozK5QZLnfqdEJPnL6wxSh4tSUXxv2ktaTUcvBDKDJ15cfXr8xKFLxKGHXk2Y7udPDpqvGqbbRJKnWcFX",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "ALMWnNafBvUhNSmhEYo36iMyQKSRYz6fTLisDQuS2PtA"
+        },
+        "baseAmount": {
+         "raw": "264728294343",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "89807",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000072037000735034",
+        "priceQuote": "0.000000339527705331",
+        "quotePriceUsd": "212.168254914",
+        "valueUsd": "19.054194469061598",
+        "valueNative": "0.344716629667898351"
+       },
+       {
+        "ordinalKey": "481676087-210-401-1797309183000",
+        "blockId": "481676087",
+        "txIndex": 210,
+        "eventIndex": 401,
+        "blockTimeMs": 1797309183000,
+        "txId": "5W2v9Ms1Kdo4sQQmKcFw6KY69JXfPgCskqozWzWxPWFqXeGWTtGwCoaiRekMZk7bx3UtEFNKni1nbGJAVkKpJdBW",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9zbCb4E3iukAQoLAn75eVTzb3RJEHKA4gTJeaYGLWAFJ"
+        },
+        "baseAmount": {
+         "raw": "5068830211424",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "1724586",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000071912694547353",
+        "priceQuote": "0.000000338941820379",
+        "quotePriceUsd": "212.16825491400002",
+        "valueUsd": "365.902402069115604",
+        "valueNative": "6.617876687811821378"
+       },
+       {
+        "ordinalKey": "481673322-188-802-1797308582000",
+        "blockId": "481673322",
+        "txIndex": 188,
+        "eventIndex": 802,
+        "blockTimeMs": 1797308582000,
+        "txId": "taDhbaGFeQ1pbmhUAb3TFdQ4TknQiHPhdyt7bgSCCqgjJ9QsWznRkFXihoMcfXUhUHiEUFUEc1TyH8e8sUN9gmg",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "CYrdJeRugBoD1tDXpSkfDXAjtvXkqjLJtwiaXh8pSjLz"
+        },
+        "baseAmount": {
+         "raw": "14626067853",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "5123",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000074270702619524",
+        "priceQuote": "0.000000350213416704",
+        "quotePriceUsd": "212.07269361199997",
+        "valueUsd": "1.086448409374276",
+        "valueNative": "0.019719546408463127"
+       },
+       {
+        "ordinalKey": "481673076-100-301-1797308528000",
+        "blockId": "481673076",
+        "txIndex": 100,
+        "eventIndex": 301,
+        "blockTimeMs": 1797308528000,
+        "txId": "kE9rmp3LEbaNcLE1iSzqE4rn1m4qnT7jt4s5RTUhuERNbkx46NcgaKszvhgsZb8gCwRnTDeQWP8CSHCjNeX7gL8",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4bgZKdQEQ5BUVkcijZntihkBSTKpx3tbjCDpbeuT3TG8",
+         "userId": "dd6f5543-a9fd-40e1-a7e3-0244594a728b",
+         "username": "TheFastAccount",
+         "profileImageUrl": "https://socialimages.pump.fun/profile-images/dd6f5543-a9fd-40e1-a7e3-0244594a728b/5ff96472-b48e-48c1-8192-2e17bdcfbcf5"
+        },
+        "baseAmount": {
+         "raw": "1707844562940",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "593881",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000074251029323099",
+        "priceQuote": "0.000000350179928045",
+        "quotePriceUsd": "212.036794163",
+        "valueUsd": "125.924623354316603",
+        "valueNative": "2.284761378106080068"
+       },
+       {
+        "ordinalKey": "481662294-91-102-1797306185000",
+        "blockId": "481662294",
+        "txIndex": 91,
+        "eventIndex": 102,
+        "blockTimeMs": 1797306185000,
+        "txId": "FtDvRZBhLSyffeevWRZhdM8XbiSeofhW6nhUTmBSHRdMPFpmaaU8QM9V7Y9Stemw7Gur2Pou5xg3tcHRux9Bpv1",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "BvUqmmaSgbdqmkqqAUeF283bT2AEvT2ygfZQKL3kYrvj"
+        },
+        "baseAmount": {
+         "raw": "55867170320",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "19538",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075125474040618",
+        "priceQuote": "0.000000354114386691",
+        "quotePriceUsd": "212.15030189099997",
+        "valueUsd": "4.144992598346358",
+        "valueNative": "0.074947881716777108"
+       },
+       {
+        "ordinalKey": "481639724-398-401-1797301286000",
+        "blockId": "481639724",
+        "txIndex": 398,
+        "eventIndex": 401,
+        "blockTimeMs": 1797301286000,
+        "txId": "35mn9yD73tGB1Bup6YUnuDcjWnwkpgpGoRv54kEJ5GmHLvMfiUWA42YyBqsCqsuoQWrEdhqdNfQ2fvFxxsXQk1qz",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "5GZ3dhrCrc4kLJGqcRAhkA4SGfTmKxmK2V4AAujvcFK5"
+        },
+        "baseAmount": {
+         "raw": "943678877331",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "331122",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000074753500829914",
+        "priceQuote": "0.000000354229073629",
+        "quotePriceUsd": "211.03152280499998",
+        "valueUsd": "69.87717989423721",
+        "valueNative": "1.257009891963252563"
+       },
+       {
+        "ordinalKey": "481638597-508-202-1797301041000",
+        "blockId": "481638597",
+        "txIndex": 508,
+        "eventIndex": 202,
+        "blockTimeMs": 1797301041000,
+        "txId": "3w5hA7qzfvWJiyDpRHL72h63k87x4uoKkWrsqdiUe7k3QYiAAgNWnfDyBPRgeNjZxXS4dKPJa6oyN6WXBML2jPik",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "6j3Qww5EHnHc97csmiw2tKGcLTV33B5EZJJsALDo1W2Z"
+        },
+        "baseAmount": {
+         "raw": "131793214640",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "46407",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075218699689953",
+        "priceQuote": "0.000000356432670595",
+        "quotePriceUsd": "211.032000979",
+        "valueUsd": "9.793362069432453",
+        "valueNative": "0.176544887016952884"
+       },
+       {
+        "ordinalKey": "481628512-526-107-1797298854000",
+        "blockId": "481628512",
+        "txIndex": 526,
+        "eventIndex": 107,
+        "blockTimeMs": 1797298854000,
+        "txId": "5L3SyYxXWkGqtG94117GcgV2dxYnzWbju3Y7GyMKhKjZVVaC2YgQ13g4rS5QhBw46WRb6SK4THKg5A4kxn1fpCEF",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "Gp27WeoSX59mYK634Am6kXvmLeyJAv269boZLeB4deFQ"
+        },
+        "baseAmount": {
+         "raw": "386862395271",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "139558",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075291988784444",
+        "priceQuote": "0.000000356742057138",
+        "quotePriceUsd": "211.05442231400002",
+        "valueUsd": "29.454333069297212",
+        "valueNative": "0.531223825259189387"
+       },
+       {
+        "ordinalKey": "481628111-49-208-1797298768000",
+        "blockId": "481628111",
+        "txIndex": 49,
+        "eventIndex": 208,
+        "blockTimeMs": 1797298768000,
+        "txId": "5UqDM2rzpzWyoWPvBU7bL3NS9jJHsm5MUC4tQGFihKZZyR7smaHtN9zYstzbu35q2MSwJDXaFT1teoURsqyvVHhE",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4FJCzVCtRMMw5m2WG7t4ZnY7DvJhkTG1WR5vNH1bihPd"
+        },
+        "baseAmount": {
+         "raw": "258166323730",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "91787",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075100266804944",
+        "priceQuote": "0.000000355833212606",
+        "quotePriceUsd": "211.054685578",
+        "valueUsd": "19.372076425147886",
+        "valueNative": "0.34939266706011157"
+       },
+       {
+        "ordinalKey": "481620148-128-102-1797297038000",
+        "blockId": "481620148",
+        "txIndex": 128,
+        "eventIndex": 102,
+        "blockTimeMs": 1797297038000,
+        "txId": "4MSUy9AMc2cUFF32Smfo9281BzBhH39LxuzyEGisQeunxU9hY45MWF17EYqBAX4oK2z4LnuFLjgVS4PdchjaF3tu",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "BLDgYfoxQfX92gV6ykdTJNqfhKbWMeP15CsaXr9MhwHc"
+        },
+        "baseAmount": {
+         "raw": "25548621904",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "8961",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075205812754772",
+        "priceQuote": "0.000000355227641404",
+        "quotePriceUsd": "211.711601207",
+        "valueUsd": "1.897147658415927",
+        "valueNative": "0.034060101587359551"
+       },
+       {
+        "ordinalKey": "481616008-182-102-1797296137000",
+        "blockId": "481616008",
+        "txIndex": 182,
+        "eventIndex": 102,
+        "blockTimeMs": 1797296137000,
+        "txId": "2HJRhouj7q7FJm9z7HWnbBAFPLe9szZyfozWeN9ZPYmKnr8Q1CFKHSUZTfD81ri33XPc7xq9ANaVqME8dEMtMGHu",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "8DJCuk31Fw2YvTVwKmcEft1dyAYa3GXn8SLswVTb4LQp"
+        },
+        "baseAmount": {
+         "raw": "50411107000",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "17687",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075204835791011",
+        "priceQuote": "0.000000355268462833",
+        "quotePriceUsd": "211.684524968",
+        "valueUsd": "3.744064193109016",
+        "valueNative": "0.067154093250575852"
+       },
+       {
+        "ordinalKey": "481610632-1340-103-1797294977000",
+        "blockId": "481610632",
+        "txIndex": 1340,
+        "eventIndex": 103,
+        "blockTimeMs": 1797294977000,
+        "txId": "3gystmS9fjQkB5eDCn3HmgAMs73r2K7Uo2r4jXmxVfJ8XTGiUo1Qc2VrZroVN2pnpaWb6TFH3SBNZBSTqwjPAMfD",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "Hcx1PRLJSp9RUYmiXxKC7cze2pzWafjQ91gHE9Z5VEoR"
+        },
+        "baseAmount": {
+         "raw": "116437304604",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "40878",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075213755938336",
+        "priceQuote": "0.000000355386176241",
+        "quotePriceUsd": "211.639509262",
+        "valueUsd": "8.651399859612036",
+        "valueNative": "0.155056902224429357"
+       },
+       {
+        "ordinalKey": "481610117-297-107-1797294866000",
+        "blockId": "481610117",
+        "txIndex": 297,
+        "eventIndex": 107,
+        "blockTimeMs": 1797294866000,
+        "txId": "5WGpBRBkQq9mNtLv2jvFT5yrChGHnwaifk1Gxo8cNECgKfGRfPq9ysKRurTgHd9ruZMCXot3MLESwQirfSvFnGad",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "Hcx1PRLJSp9RUYmiXxKC7cze2pzWafjQ91gHE9Z5VEoR"
+        },
+        "baseAmount": {
+         "raw": "116437304604",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "41914",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00007526912066719",
+        "priceQuote": "0.000000355658293035",
+        "quotePriceUsd": "211.633250626",
+        "valueUsd": "8.870396066738164",
+        "valueNative": "0.158640723718826146"
+       },
+       {
+        "ordinalKey": "481608069-224-601-1797294421000",
+        "blockId": "481608069",
+        "txIndex": 224,
+        "eventIndex": 601,
+        "blockTimeMs": 1797294421000,
+        "txId": "5Wxs2U2LCu9etch3nyA2Ge3i3ZrMmGJGCpQ1E4UgHje2SThum8fLbav7mSw2YdBLoTureA9ftmo6qBCuPyk49wEi",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "5GZ3dhrCrc4kLJGqcRAhkA4SGfTmKxmK2V4AAujvcFK5"
+        },
+        "baseAmount": {
+         "raw": "783553986995",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "275690",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00007521047359374",
+        "priceQuote": "0.000000355385630198",
+        "quotePriceUsd": "211.630598434",
+        "valueUsd": "58.34443968226946",
+        "valueNative": "1.048700272890616698"
+       },
+       {
+        "ordinalKey": "481607528-591-104-1797294303000",
+        "blockId": "481607528",
+        "txIndex": 591,
+        "eventIndex": 104,
+        "blockTimeMs": 1797294303000,
+        "txId": "2CksTGpnUe6CYQ1ruZqAxSUg4iVQ4wbjhd6w46D1k5fg1QXoyNcTpW9rPMmajnhdzenWDcM8mApHETtuXUFQpyyr",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "8DJCuk31Fw2YvTVwKmcEft1dyAYa3GXn8SLswVTb4LQp"
+        },
+        "baseAmount": {
+         "raw": "50411107000",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "18233",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075608248161479",
+        "priceQuote": "0.000000357222853954",
+        "quotePriceUsd": "211.655685868",
+        "valueUsd": "3.859118120431244",
+        "valueNative": "0.069374874674746812"
+       },
+       {
+        "ordinalKey": "481602443-101-301-1797293202000",
+        "blockId": "481602443",
+        "txIndex": 101,
+        "eventIndex": 301,
+        "blockTimeMs": 1797293202000,
+        "txId": "5anyNemymG8xkn2buQsvAT4Wknd6BLXPMBxvjmw7odyLgAAjUsNWc2xM4kZTfwfENKGf3xgJm7k5k4C2hX8ny6Nh",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "E63nWZjviCAtZGXM3fCQSyd8tqZD9QUjdbRnKrU23mRN",
+         "userId": "669b45f0-672d-479e-83dd-08af2c56b5e8",
+         "username": "BronzeCoalBat",
+         "profileImageUrl": "https://socialimages.pump.fun/profile-images/pumpatar/2/Red~Body-Indigo~Face-2~Empty+2~Leafs-Yellow~Empty+2~Tie-Red.webp"
+        },
+        "baseAmount": {
+         "raw": "40609942905",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "14319",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075579618824497",
+        "priceQuote": "0.000000357104418394",
+        "quotePriceUsd": "211.645711818",
+        "valueUsd": "3.030554947521942",
+        "valueNative": "0.054233266777414858"
+       },
+       {
+        "ordinalKey": "481596049-217-601-1797291815000",
+        "blockId": "481596049",
+        "txIndex": 217,
+        "eventIndex": 601,
+        "blockTimeMs": 1797291815000,
+        "txId": "4xaAPrgeWo8H7HbA1njbCj4h2A6YDMpHTwYHj37pDehZ1Z5KSRro9FxXvmfN6RfPXk7Ffmtf23ZmFPJvaLQ3Km29",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "862XSs6nYfxtCVtBX2BysPpw93G3qD8xq1ZyshuiE6U6"
+        },
+        "baseAmount": {
+         "raw": "2003513741151",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "711398",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000075611678005161",
+        "priceQuote": "0.000000357199972525",
+        "quotePriceUsd": "211.678846083",
+        "valueUsd": "150.587907745754034",
+        "valueNative": "2.703553101360036517"
+       },
+       {
+        "ordinalKey": "481591296-354-609-1797290788000",
+        "blockId": "481591296",
+        "txIndex": 354,
+        "eventIndex": 609,
+        "blockTimeMs": 1797290788000,
+        "txId": "uktRLNrvEneBAn6ZxAq4uVaC2JBjyvaAUWcMzi3pbGyoy5JGTqmhJR3KqqXS1YS8RGyDC3xAZiZo4sJNNhLFV9p",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "3gckS6HuhSNhZ6BANk7NhLAwJw96WSrip1T7Lui4VBhN"
+        },
+        "baseAmount": {
+         "raw": "188809303239",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "68300",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000076598170923492",
+        "priceQuote": "0.000000361962546849",
+        "quotePriceUsd": "211.61905172299998",
+        "valueUsd": "14.4535812326809",
+        "valueNative": "0.260284192916998019"
+       },
+       {
+        "ordinalKey": "481561040-435-907-1797284215000",
+        "blockId": "481561040",
+        "txIndex": 435,
+        "eventIndex": 907,
+        "blockTimeMs": 1797284215000,
+        "txId": "5ERNCJ9WTd4cntkmoaKkfhUWcrLTPEiFTXPQQLyeWLPjNkxDysUfyPsamSkb4qCsRvc6HA8ZEt75v7iNCEyEhLC8",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "JBjSwysjupT1J5bd1na85nx5q7bwWw3Bf92PLF6dR791"
+        },
+        "baseAmount": {
+         "raw": "36282888669",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "13116",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000076693607877417",
+        "priceQuote": "0.000000361508759759",
+        "quotePriceUsd": "212.14868466399997",
+        "valueUsd": "2.782542148053024",
+        "valueNative": "0.049226751845254736"
+       },
+       {
+        "ordinalKey": "481535235-205-104-1797278603000",
+        "blockId": "481535235",
+        "txIndex": 205,
+        "eventIndex": 104,
+        "blockTimeMs": 1797278603000,
+        "txId": "ws2FpXPTrCiqXdQVrJnRAjCxGRAssYy8umCMAP1er32rRWU6AfdqNg8qTFWaa1Cgj45cFvXnLHpWaVzh2oyiq79",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "2S4WUnVhNsTHBo2LDShsjXxBLQ5FESDbhi8w49HAvPka"
+        },
+        "baseAmount": {
+         "raw": "24219880704",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "8865",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000077613297887752",
+        "priceQuote": "0.00000036146771028",
+        "quotePriceUsd": "214.71709832000002",
+        "valueUsd": "1.9034670766068",
+        "valueNative": "0.033339535477803802"
+       },
+       {
+        "ordinalKey": "481529327-21-403-1797277320000",
+        "blockId": "481529327",
+        "txIndex": 21,
+        "eventIndex": 403,
+        "blockTimeMs": 1797277320000,
+        "txId": "8p8rmspxNoBYJx8k4XBy4hjAzi4Pii1XULVVQa5sYHFT1pQ79yg6wmpyEqgB25zbQPPUFnC7mefFR8BGGPYeKpb",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF"
+        },
+        "baseAmount": {
+         "raw": "402336318954",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "147031",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078004025902984",
+        "priceQuote": "0.000000361409570437",
+        "quotePriceUsd": "215.83276228300002",
+        "valueUsd": "31.734106871231773",
+        "valueNative": "0.556641060712713085"
+       },
+       {
+        "ordinalKey": "481520251-218-403-1797275351000",
+        "blockId": "481520251",
+        "txIndex": 218,
+        "eventIndex": 403,
+        "blockTimeMs": 1797275351000,
+        "txId": "2F8x9zogzi4X4iQ4Nn9kczZ6PPtYBjZve8neQmp3oVJiAnWDNhGT4WsDRme33kQMBVBLhDjkL7csF2w1mvXG4K1M",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi"
+        },
+        "baseAmount": {
+         "raw": "120065866206",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "43802",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00007780248417873",
+        "priceQuote": "0.000000360445835139",
+        "quotePriceUsd": "215.850695427",
+        "valueUsd": "9.454692161093454",
+        "valueNative": "0.165900897720537898"
+       },
+       {
+        "ordinalKey": "481510184-321-106-1797273166000",
+        "blockId": "481510184",
+        "txIndex": 321,
+        "eventIndex": 106,
+        "blockTimeMs": 1797273166000,
+        "txId": "5Jo3Jq8GMJiaKVfKWaMHpmzxeatBKwdNbpUr4wwRohDMgpoCohzFPr5SDBZBWX5cTB7KhTcrL5Znbe8QTfGGsvTL",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C1CUNqS2KmPvrQ9sQwUpjxLSQhnRty1i6DRwHTvFDv9E"
+        },
+        "baseAmount": {
+         "raw": "2569802137473",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "929182",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000077984541925582",
+        "priceQuote": "0.000000360157754098",
+        "quotePriceUsd": "216.52884337",
+        "valueUsd": "201.19470374022334",
+        "valueNative": "3.536311702639058742"
+       },
+       {
+        "ordinalKey": "481508375-446-104-1797272775000",
+        "blockId": "481508375",
+        "txIndex": 446,
+        "eventIndex": 104,
+        "blockTimeMs": 1797272775000,
+        "txId": "34bKtEkTWnAZuFXFN8QGFi7rDPrPGT62pPLzrsYGAHZiV5vExwakRBFmcdRQLztLGjTHMBYYEtv2MzcNQ4VznYi5",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "8LNfoqv2Ra4w9q7oJdBcqjgtsvr59ZEJvKemMuavVpHH"
+        },
+        "baseAmount": {
+         "raw": "355553027178",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "127327",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000076634382880691",
+        "priceQuote": "0.000000354099384352",
+        "quotePriceUsd": "216.420548205",
+        "valueUsd": "27.556179141298035",
+        "valueNative": "0.485058601325436278"
+       },
+       {
+        "ordinalKey": "481501443-453-101-1797271269000",
+        "blockId": "481501443",
+        "txIndex": 453,
+        "eventIndex": 101,
+        "blockTimeMs": 1797271269000,
+        "txId": "2QM144MTx8utMWaWVwEmrz6mE7z9TiurtTD31fKehSfdyzbUBm5Huqwimh6ZV658tAutiYj73JoTzSNcNSpmFTFY",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9HBL7KAUstCYgp2Nw2PYWzRwmEURnMcukL8Zkb3BDUgq"
+        },
+        "baseAmount": {
+         "raw": "172131421656",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "60081",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000076820634241663",
+        "priceQuote": "0.000000353273204761",
+        "quotePriceUsd": "217.45389462400001",
+        "valueUsd": "13.064847442904544",
+        "valueNative": "0.230623961922410308"
+       },
+       {
+        "ordinalKey": "481487498-345-102-1797268239000",
+        "blockId": "481487498",
+        "txIndex": 345,
+        "eventIndex": 102,
+        "blockTimeMs": 1797268239000,
+        "txId": "wMRSF7qKdv9w7X41W53eRyD3duqJDqmxctXpaZrLbg5zCKof8ZsakZcMUARBfXz3Lu185kWzjSk6uMLUPf71dpm",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "6kpW9T3zQ7vmZeuXFTmgiG6m4nhX78tAHLs12kieVRd1"
+        },
+        "baseAmount": {
+         "raw": "31909610799",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "11144",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000077383816898205",
+        "priceQuote": "0.000000353673356745",
+        "quotePriceUsd": "218.800244413",
+        "valueUsd": "2.438309923738472",
+        "valueNative": "0.0428505855420065"
+       },
+       {
+        "ordinalKey": "481484530-264-202-1797267593000",
+        "blockId": "481484530",
+        "txIndex": 264,
+        "eventIndex": 202,
+        "blockTimeMs": 1797267593000,
+        "txId": "3iyKLkwoEqLFD7Xfzv5vEP3jd17mctFYBZos8yaaLHsjLBJPb3U1kda5jzYatpJxhqmXViBdaf89ky7Mq9BmW4ca",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "5e3q65cTWwXmu5dsEwmQas7qBDjo5RKrU2RAbGc4koP3"
+        },
+        "baseAmount": {
+         "raw": "259145530714",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "90601",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000077473368587371",
+        "priceQuote": "0.000000353747358969",
+        "quotePriceUsd": "219.00762400899998",
+        "valueUsd": "19.842309742839409",
+        "valueNative": "0.347398544008027174"
+       },
+       {
+        "ordinalKey": "481483063-125-103-1797267275000",
+        "blockId": "481483063",
+        "txIndex": 125,
+        "eventIndex": 103,
+        "blockTimeMs": 1797267275000,
+        "txId": "JtyJGT7fPwCqwuq564E9CZMHNanYUWJfsmL5nEeyvuXjjkpXLdvrmeZM7pxAPVPDsXQTXh8orAxiLCdQs7gmek8",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "F6w8D1DzvVTJdRMgkYgnvn7G4vkE4bTKTeREq1MHehW2"
+        },
+        "baseAmount": {
+         "raw": "35676488967",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "12483",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000077913491150615",
+        "priceQuote": "0.00000035434923687",
+        "quotePriceUsd": "219.877688573",
+        "valueUsd": "2.744733186456759",
+        "valueNative": "0.0482930093508711"
+       },
+       {
+        "ordinalKey": "481481580-379-102-1797266954000",
+        "blockId": "481481580",
+        "txIndex": 379,
+        "eventIndex": 102,
+        "blockTimeMs": 1797266954000,
+        "txId": "B7gf8LUhwTpovs3Z6MRhMvQqeNux6XorN6RWgodLd6rpwjJAfGknxNd15Wq3XGVWG45acstD9geBGVkJZdSr2fE",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "7nC5BBSfYQHGuKhgZv5KomSKwVfY9e8XBxP4XP1FHkPR"
+        },
+        "baseAmount": {
+         "raw": "815605546953",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "286227",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078083456448574",
+        "priceQuote": "0.000000354432214509",
+        "quotePriceUsd": "220.30575453400002",
+        "valueUsd": "63.057455203003218",
+        "valueNative": "1.112553422111729907"
+       },
+       {
+        "ordinalKey": "481480338-238-702-1797266685000",
+        "blockId": "481480338",
+        "txIndex": 238,
+        "eventIndex": 702,
+        "blockTimeMs": 1797266685000,
+        "txId": "4JudzVsCQVvVdjzaZc6UMNSPiXWzHKDTqaJAkWj8niNBWcXHvUbtp8RMfwnUrSmbX5yLx6tGAwVKjG8GsBsfFd3s",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C14LywqB5fGBsvG7mvqrR2mTcpAuJ8uw5DaLiYk8zWJg"
+        },
+        "baseAmount": {
+         "raw": "71853481230",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "25599",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00007856117267516",
+        "priceQuote": "0.000000356337238008",
+        "quotePriceUsd": "220.46860191800002",
+        "valueUsd": "5.643775740498882",
+        "valueNative": "0.098814766434891227"
+       },
+       {
+        "ordinalKey": "481479706-156-106-1797266547000",
+        "blockId": "481479706",
+        "txIndex": 156,
+        "eventIndex": 106,
+        "blockTimeMs": 1797266547000,
+        "txId": "2ck6fZ1nH6M5fSPuVRp5EU6ieBZzVAbXJJqZHM9NXuDvdHEjtcFanpH7Jrk1kanXJPJnVo1PjhEy8nrddZepqfU5",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "6kpW9T3zQ7vmZeuXFTmgiG6m4nhX78tAHLs12kieVRd1"
+        },
+        "baseAmount": {
+         "raw": "31909610799",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "11507",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078547146349502",
+        "priceQuote": "0.000000356168448576",
+        "quotePriceUsd": "220.53370157700002",
+        "valueUsd": "2.537681304046539",
+        "valueNative": "0.044372815248234638"
+       },
+       {
+        "ordinalKey": "481478111-385-104-1797266200000",
+        "blockId": "481478111",
+        "txIndex": 385,
+        "eventIndex": 104,
+        "blockTimeMs": 1797266200000,
+        "txId": "3aNQV9xwwvrPvXz1CBuYTdcLV15Z6j4SFRBq5Kr4cM9cuZNELfAZ97NYG9J57QEwAfXqWHq3dHWpLzkF6MrrmRRb",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4FJCzVCtRMMw5m2WG7t4ZnY7DvJhkTG1WR5vNH1bihPd"
+        },
+        "baseAmount": {
+         "raw": "197547666706",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "71179",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078969815939518",
+        "priceQuote": "0.000000356090359647",
+        "quotePriceUsd": "221.76903642599999",
+        "valueUsd": "15.785298243766254",
+        "valueNative": "0.275761611942020276"
+       },
+       {
+        "ordinalKey": "481473033-109-104-1797265091000",
+        "blockId": "481473033",
+        "txIndex": 109,
+        "eventIndex": 104,
+        "blockTimeMs": 1797265091000,
+        "txId": "4889eW8X2poSdiFvYTsFFZoQYuhVX8EHD3YMny46nun86xhFkkeTQh8yf5Wnr5iReEASjRqXSspqqgi6MB2H8x1D",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4FJCzVCtRMMw5m2WG7t4ZnY7DvJhkTG1WR5vNH1bihPd"
+        },
+        "baseAmount": {
+         "raw": "36175866257",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "13025",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000079271293643266",
+        "priceQuote": "0.000000355610953331",
+        "quotePriceUsd": "222.91578170100001",
+        "valueUsd": "2.903478056655525",
+        "valueNative": "0.050247137079682593"
+       },
+       {
+        "ordinalKey": "481472932-282-104-1797265069000",
+        "blockId": "481472932",
+        "txIndex": 282,
+        "eventIndex": 104,
+        "blockTimeMs": 1797265069000,
+        "txId": "CWZQupcdmDmfknUvJ461qd6nGfb57tJNH7mgCy6vLQuJyPvLJkuiwRdfwPVLQKgxQXhzATtbVWoxjVJZCJj3DXx",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4FJCzVCtRMMw5m2WG7t4ZnY7DvJhkTG1WR5vNH1bihPd"
+        },
+        "baseAmount": {
+         "raw": "330289914805",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "118766",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000079252405269722",
+        "priceQuote": "0.000000355526220104",
+        "quotePriceUsd": "222.91578170100001",
+        "valueUsd": "26.474815729500966",
+        "valueNative": "0.458279656041214575"
+       },
+       {
+        "ordinalKey": "481472447-243-405-1797264963000",
+        "blockId": "481472447",
+        "txIndex": 243,
+        "eventIndex": 405,
+        "blockTimeMs": 1797264963000,
+        "txId": "3PpR7wJrKUfpWkZKCFfjKSnXwYeBcmck8VbyZUmxdW6Zjz8H6qcXD9MVAYwyMfKhpvYnhgz1GfwAadCSoCxFnQDE",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4bgZKdQEQ5BUVkcijZntihkBSTKpx3tbjCDpbeuT3TG8",
+         "userId": "dd6f5543-a9fd-40e1-a7e3-0244594a728b",
+         "username": "TheFastAccount",
+         "profileImageUrl": "https://socialimages.pump.fun/profile-images/dd6f5543-a9fd-40e1-a7e3-0244594a728b/5ff96472-b48e-48c1-8192-2e17bdcfbcf5"
+        },
+        "baseAmount": {
+         "raw": "373808455181",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "132448",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000079129658600676",
+        "priceQuote": "0.000000354754001095",
+        "quotePriceUsd": "223.05501377400003",
+        "valueUsd": "29.543190464338752",
+        "valueNative": "0.511924977722036943"
+       },
+       {
+        "ordinalKey": "481470817-339-40506-1797264609000",
+        "blockId": "481470817",
+        "txIndex": 339,
+        "eventIndex": 40506,
+        "blockTimeMs": 1797264609000,
+        "txId": "5Gjv6W45oNe9LUqqWxiYoqFV15JWAQ3GPTTj9kH9iZZyBp9jU5txABcgJumXC5hpqVmiL1TpZs8K29muGxuHt2hU",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "FHJnj9y8yPeRnYMq3QWcgyyptm1Yz1ct3g4we4i6zux6"
+        },
+        "baseAmount": {
+         "raw": "116755690553",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "41303",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00007895586668734",
+        "priceQuote": "0.000000353883063654",
+        "quotePriceUsd": "223.11287200900003",
+        "valueUsd": "9.215230952587727",
+        "valueNative": "0.16001626814025209"
+       },
+       {
+        "ordinalKey": "481470790-18-702-1797264603000",
+        "blockId": "481470790",
+        "txIndex": 18,
+        "eventIndex": 702,
+        "blockTimeMs": 1797264603000,
+        "txId": "4fhJnSKpAqPmEnHQbsaVp4NmXuaFBxbWxAQAmtiEqyHDZAtje3Ai5Qpcg4snZNxjf1WzfXZuk7BXThudExtpBERi",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C14LywqB5fGBsvG7mvqrR2mTcpAuJ8uw5DaLiYk8zWJg"
+        },
+        "baseAmount": {
+         "raw": "72048053856",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "25472",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078895319219215",
+        "priceQuote": "0.000000353611687702",
+        "quotePriceUsd": "223.112872009",
+        "valueUsd": "5.683131075813248",
+        "valueNative": "0.098683736824649571"
+       },
+       {
+        "ordinalKey": "481470789-305-702-1797264603000",
+        "blockId": "481470789",
+        "txIndex": 305,
+        "eventIndex": 702,
+        "blockTimeMs": 1797264603000,
+        "txId": "2fMTtrcvV742orUDoG1N8pttM8WpfwBJXkKWEcybMaTQmWgXHLwNChrQZNitv5LCnSY1tCTccvQaVpHijHaPHFM9",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C14LywqB5fGBsvG7mvqrR2mTcpAuJ8uw5DaLiYk8zWJg"
+        },
+        "baseAmount": {
+         "raw": "72082162626",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "25472",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078857990936997",
+        "priceQuote": "0.000000353444380984",
+        "quotePriceUsd": "223.112872009",
+        "valueUsd": "5.683131075813248",
+        "valueNative": "0.098683736824649571"
+       },
+       {
+        "ordinalKey": "481470740-78-401-1797264592000",
+        "blockId": "481470740",
+        "txIndex": 78,
+        "eventIndex": 401,
+        "blockTimeMs": 1797264592000,
+        "txId": "2JScS4y7pbZkiPAVghPiPjDLESbpzthuwy27F6jp1tWEBbYAAJU8iGE5jvxFzdKKaeTzHArBD3Y2Vos315eZBd2K",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C14LywqB5fGBsvG7mvqrR2mTcpAuJ8uw5DaLiYk8zWJg"
+        },
+        "baseAmount": {
+         "raw": "288125195726",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "100610",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078820671478557",
+        "priceQuote": "0.000000353277113816",
+        "quotePriceUsd": "223.11287200899997",
+        "valueUsd": "22.44738605282549",
+        "valueNative": "0.389924085900445976"
+       },
+       {
+        "ordinalKey": "481470710-27-702-1797264585000",
+        "blockId": "481470710",
+        "txIndex": 27,
+        "eventIndex": 702,
+        "blockTimeMs": 1797264585000,
+        "txId": "2QDfqsMF77mg5SDLXTGYxpF6YbmiT3Y9QcxpKM5vApa3M1KCT8HK94BkBnZn2F73B5d6tTRMT9qjb354ZMC17zUJ",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C14LywqB5fGBsvG7mvqrR2mTcpAuJ8uw5DaLiYk8zWJg"
+        },
+        "baseAmount": {
+         "raw": "71980183793",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "25472",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078969700772761",
+        "priceQuote": "0.000000353945068528",
+        "quotePriceUsd": "223.112872009",
+        "valueUsd": "5.683131075813248",
+        "valueNative": "0.098719275579526487"
+       },
+       {
+        "ordinalKey": "481470709-223-702-1797264585000",
+        "blockId": "481470709",
+        "txIndex": 223,
+        "eventIndex": 702,
+        "blockTimeMs": 1797264585000,
+        "txId": "54xN328GaGVccoo89WCbxe5NL8keuhaFdz6T9p25djbdJBR6pvSize1vKY26Ryx24LowXNLimefg7zTTM9XPVL96",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C14LywqB5fGBsvG7mvqrR2mTcpAuJ8uw5DaLiYk8zWJg"
+        },
+        "baseAmount": {
+         "raw": "72014244422",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "25472",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078932354842883",
+        "priceQuote": "0.000000353777682713",
+        "quotePriceUsd": "223.112872009",
+        "valueUsd": "5.683131075813248",
+        "valueNative": "0.098719275579526487"
+       },
+       {
+        "ordinalKey": "481470689-158-702-1797264581000",
+        "blockId": "481470689",
+        "txIndex": 158,
+        "eventIndex": 702,
+        "blockTimeMs": 1797264581000,
+        "txId": "vzQJfbXTth4xJmCv37eTacqwCqhiHbwWqifXFe837FWKNxN8HJipUFwjAQKfhM93h4syWdrKvRSjbNmchyRYxR3",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C14LywqB5fGBsvG7mvqrR2mTcpAuJ8uw5DaLiYk8zWJg"
+        },
+        "baseAmount": {
+         "raw": "72048329240",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "25472",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078895017736808",
+        "priceQuote": "0.000000353610336447",
+        "quotePriceUsd": "223.112872009",
+        "valueUsd": "5.683131075813248",
+        "valueNative": "0.098719275579526487"
+       },
+       {
+        "ordinalKey": "481470689-115-702-1797264581000",
+        "blockId": "481470689",
+        "txIndex": 115,
+        "eventIndex": 702,
+        "blockTimeMs": 1797264581000,
+        "txId": "5uz4JKXQ2cDx2zW6w7PiHXV2NF23gC3ofUv7jbdH2KmbekGwXWvq22Mxk1p7VhMDeGyPjTxxhfJXJGXEv7ynHkjp",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C14LywqB5fGBsvG7mvqrR2mTcpAuJ8uw5DaLiYk8zWJg"
+        },
+        "baseAmount": {
+         "raw": "72082438271",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "25472",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078857689454539",
+        "priceQuote": "0.000000353443029729",
+        "quotePriceUsd": "223.112872009",
+        "valueUsd": "5.683131075813248",
+        "valueNative": "0.098719275579526487"
+       },
+       {
+        "ordinalKey": "481470674-317-401-1797264577000",
+        "blockId": "481470674",
+        "txIndex": 317,
+        "eventIndex": 401,
+        "blockTimeMs": 1797264577000,
+        "txId": "2x6szQhmsPNTjSv8zufcZq7y4geZD19fqpTmL57dWQq97GgYAbxYrFwYgqtXPeGBN2QTnobseSudKE7bLCbKFQgX",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "C14LywqB5fGBsvG7mvqrR2mTcpAuJ8uw5DaLiYk8zWJg"
+        },
+        "baseAmount": {
+         "raw": "135069363788",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "47139",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078820369996082",
+        "priceQuote": "0.00000035327576256",
+        "quotePriceUsd": "223.11287200899997",
+        "valueUsd": "10.517317673632251",
+        "valueNative": "0.182691894297397106"
+       },
+       {
+        "ordinalKey": "481467576-311-1108-1797263901000",
+        "blockId": "481467576",
+        "txIndex": 311,
+        "eventIndex": 1108,
+        "blockTimeMs": 1797263901000,
+        "txId": "3X91o8B49gKuqVftQNSeDckoeYK6YDiFztogPxzNRVxdCorAfGHiHkbQxCRM7KkdNQnzWH5hEtSPJBkAHMD12D3x",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4bmwFQ2bm7BAYFsvAeWxxH7oBg3Cc3c77VU23VX5SQfL"
+        },
+        "baseAmount": {
+         "raw": "760222908111",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "268137",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078899957027404",
+        "priceQuote": "0.000000353588650322",
+        "quotePriceUsd": "223.14052488800002",
+        "valueUsd": "59.832230921893656",
+        "valueNative": "1.03767309958192258"
+       },
+       {
+        "ordinalKey": "481463517-538-802-1797263019000",
+        "blockId": "481463517",
+        "txIndex": 538,
+        "eventIndex": 802,
+        "blockTimeMs": 1797263019000,
+        "txId": "S17UteitK56CgZnP4K4FE2amjs7zL3ZsrSqzYkM6pK5XeqmvWod2oDKW3EWfvDSkXJJn4ZG43zZ7Y78GiUFhJ9L",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "CYrdJeRugBoD1tDXpSkfDXAjtvXkqjLJtwiaXh8pSjLz"
+        },
+        "baseAmount": {
+         "raw": "14487891482",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "5098",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078649257068044",
+        "priceQuote": "0.000000351827750166",
+        "quotePriceUsd": "223.54478016800002",
+        "valueUsd": "1.139631289296464",
+        "valueNative": "0.019700581770951465"
+       },
+       {
+        "ordinalKey": "481462455-135-104-1797262789000",
+        "blockId": "481462455",
+        "txIndex": 135,
+        "eventIndex": 104,
+        "blockTimeMs": 1797262789000,
+        "txId": "3ACiCAfEroxUZGFAjfUARzrce2b9Mgka6FDT3bqh8rrXC8r9v3gQpieT27Q6cxKoFVhd7f6DYx47gcRNUvZLLYyD",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "7nNCddHGeLXQsJjG9YjTEffzrjy32i8k6xXLSwCmwQWA"
+        },
+        "baseAmount": {
+         "raw": "459328133730",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "163364",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078646476833819",
+        "priceQuote": "0.00000035179434644",
+        "quotePriceUsd": "223.55810327700001",
+        "valueUsd": "36.521345983743828",
+        "valueNative": "0.633061986197674258"
+       },
+       {
+        "ordinalKey": "481457987-270-103-1797261817000",
+        "blockId": "481457987",
+        "txIndex": 270,
+        "eventIndex": 103,
+        "blockTimeMs": 1797261817000,
+        "txId": "3MGSxkoS5CW5ETSFYNiZBTgXBa8a5jA5pNecXBwZ8KfcRvrwNscdbDyZy4cyW184YCo1NhZ3ME7Qv1oB9xBeWFKZ",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4pXVedhnb4tfDEPwMf19ySDqNyENRGPjUt1NpQMj9j9S"
+        },
+        "baseAmount": {
+         "raw": "143450233157",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "49705",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078439349284573",
+        "priceQuote": "0.000000350735700675",
+        "quotePriceUsd": "223.642329918",
+        "valueUsd": "11.11614200857419",
+        "valueNative": "0.192221027296804253"
+       },
+       {
+        "ordinalKey": "481457977-24-709-1797261815000",
+        "blockId": "481457977",
+        "txIndex": 24,
+        "eventIndex": 709,
+        "blockTimeMs": 1797261815000,
+        "txId": "2JPdQUF3sCzxbevRprty1nHJwYxhFkuFh9dQFuQKsVL77SHfX4GJvcTMGg4VVJAYmAYU7wSiQ9FvzwVrpi2Jr3au",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "GZka9V9Lk5mhXmx5UNqTmUViiYrBP1baxDKnX32Jydgb"
+        },
+        "baseAmount": {
+         "raw": "15154665553",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "5321",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078512869513593",
+        "priceQuote": "0.000000351064440897",
+        "quotePriceUsd": "223.642329918",
+        "valueUsd": "1.190000837493678",
+        "valueNative": "0.020577569384293238"
+       },
+       {
+        "ordinalKey": "481455284-188-302-1797261230000",
+        "blockId": "481455284",
+        "txIndex": 188,
+        "eventIndex": 302,
+        "blockTimeMs": 1797261230000,
+        "txId": "5URzvp5NfKHprYP1fanmBafGh5npPwtMEhU9zgZbgTXHbLHQ6GwQQrmBYLhmg8aTKTTNfxLV1NemTfhgGPP59w6A",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4JQHa3WBXdP8zQ4uVM2p1EuWpMGyJgZEiEi5bxMAGywE"
+        },
+        "baseAmount": {
+         "raw": "527112180271",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "183031",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000078465767888471",
+        "priceQuote": "0.000000351027006328",
+        "quotePriceUsd": "223.531997464",
+        "valueUsd": "40.913285027833384",
+        "valueNative": "0.710125662415276151"
+       },
+       {
+        "ordinalKey": "481453957-365-409-1797260942000",
+        "blockId": "481453957",
+        "txIndex": 365,
+        "eventIndex": 409,
+        "blockTimeMs": 1797260942000,
+        "txId": "4Ec6uWasm5TGxqSNRmXESHSkvuugpRDFo7LVKBD4YjQZB3MzBu8CtK1WB96CGqL1TEcHwbcgzVZTzpAYDwDfQDnp",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9qFGfSZCX3HBrv9J18LrhqMRhizR2zwLqFoMSZM4TSyp"
+        },
+        "baseAmount": {
+         "raw": "36102277125",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "12876",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000079288595674857",
+        "priceQuote": "0.000000352235576671",
+        "quotePriceUsd": "225.10104295600001",
+        "valueUsd": "2.898401029101456",
+        "valueNative": "0.050011233355214494"
+       },
+       {
+        "ordinalKey": "481453950-174-401-1797260940000",
+        "blockId": "481453950",
+        "txIndex": 174,
+        "eventIndex": 401,
+        "blockTimeMs": 1797260940000,
+        "txId": "3UbNuSpHqc665LkoTYofu9upa9L1Ewsusx4hxBF5h9hkm4Lxb8rVtqNDkYEW5DPsk55woc7yFYcnaDuCVV2cp2pQ",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9zbCb4E3iukAQoLAn75eVTzb3RJEHKA4gTJeaYGLWAFJ"
+        },
+        "baseAmount": {
+         "raw": "5120030516590",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "1810697",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000079265868946453",
+        "priceQuote": "0.000000352134614329",
+        "quotePriceUsd": "225.101042956",
+        "valueUsd": "407.589783177300332",
+        "valueNative": "7.032866589203698248"
+       },
+       {
+        "ordinalKey": "481452511-110-301-1797260626000",
+        "blockId": "481452511",
+        "txIndex": 110,
+        "eventIndex": 301,
+        "blockTimeMs": 1797260626000,
+        "txId": "4MExbXfzgxVJiHJnqddaxZhjinuJyRM54FWzgAFG79TNGtgPULpzPBK9WcwBjyHCrHV6bVCY1bM9Ho39CBwRjydk",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "CdMeTNtXkoocwwerVimkwWUcKJUF5PcXGTkEKUXFYP27"
+        },
+        "baseAmount": {
+         "raw": "15570301684",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "5599",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000082194749856838",
+        "priceQuote": "0.000000364231557533",
+        "quotePriceUsd": "225.666195465",
+        "valueUsd": "1.263505028408535",
+        "valueNative": "0.02176205698257897"
+       },
+       {
+        "ordinalKey": "481448400-147-401-1797259728000",
+        "blockId": "481448400",
+        "txIndex": 147,
+        "eventIndex": 401,
+        "blockTimeMs": 1797259728000,
+        "txId": "4niKeg9u74wrfxkfdmwiB1yrw7VM9vS6GvpbuqiSxw86e98HWn4boqmwPPi5SFXE7SNifCLnUNKyv3fKZLhoiPXb",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9zbCb4E3iukAQoLAn75eVTzb3RJEHKA4gTJeaYGLWAFJ"
+        },
+        "baseAmount": {
+         "raw": "3614139188182",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "1315849",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000082787652639544",
+        "priceQuote": "0.000000364264116841",
+        "quotePriceUsd": "227.273697331",
+        "valueUsd": "299.057867359299019",
+        "valueNative": "5.191232915204778691"
+       },
+       {
+        "ordinalKey": "481447700-368-507-1797259575000",
+        "blockId": "481447700",
+        "txIndex": 368,
+        "eventIndex": 507,
+        "blockTimeMs": 1797259575000,
+        "txId": "2PFubTkwvcKYgWYCNz6cafDJBv25NTBYT2xoMtvR4fLd8sbz93udZGEKP29qb2dZGGwSKLVb5zjU6Cd5V3h7MyYf",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4iEPKkHhcuUHFRYnkFiuWb3RvQz1GmeGWN7eGBnzGCh9"
+        },
+        "baseAmount": {
+         "raw": "463097170647",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "172552",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00008566386806946",
+        "priceQuote": "0.000000373184989274",
+        "quotePriceUsd": "229.54800040600003",
+        "valueUsd": "39.608966566056112",
+        "valueNative": "0.6897269244491439"
+       },
+       {
+        "ordinalKey": "481447038-230-40302-1797259432000",
+        "blockId": "481447038",
+        "txIndex": 230,
+        "eventIndex": 40302,
+        "blockTimeMs": 1797259432000,
+        "txId": "5XRnJdBgmEg1259KXwPUtgo99Cf1DGt1dywYJk4AjYhNhGRBNoC5K7wDmxfsu2u1gQgaKxvesRti9hfXQsCm6r4H",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "2hMvUhmybsyYSKNZsii3KsVKbngo8CvnfzZ1bFGStdQQ"
+        },
+        "baseAmount": {
+         "raw": "75231740435",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "27644",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085931278287136",
+        "priceQuote": "0.00000037202138088",
+        "quotePriceUsd": "230.984783949",
+        "valueUsd": "6.385343367486156",
+        "valueNative": "0.111175126098827474"
+       },
+       {
+        "ordinalKey": "481444018-1464-611-1797258781000",
+        "blockId": "481444018",
+        "txIndex": 1464,
+        "eventIndex": 611,
+        "blockTimeMs": 1797258781000,
+        "txId": "3syT3GkxVLZ1ech8r3bhZ6KYuLLYPYRBpdNp5rSefZ5pYQeAExZrx4oPtqKypJ6hNS2gBR6jCoDJG73LQKtrcbg1",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4JQHa3WBXdP8zQ4uVM2p1EuWpMGyJgZEiEi5bxMAGywE"
+        },
+        "baseAmount": {
+         "raw": "527112180271",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "195849",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085850342167627",
+        "priceQuote": "0.000000372209661673",
+        "quotePriceUsd": "230.65049354599998",
+        "valueUsd": "45.172668510490554",
+        "valueNative": "0.784709166802288572"
+       },
+       {
+        "ordinalKey": "481442932-78-1108-1797258546000",
+        "blockId": "481442932",
+        "txIndex": 78,
+        "eventIndex": 1108,
+        "blockTimeMs": 1797258546000,
+        "txId": "4q1i54yLHz69vkjU2emnQLBybVKMxjsGzWefrtjLP5QuXnpc7dosW32imkFvnvyaR8DGGm5ikkQAq1kbaLnCLUF9",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "CvxPF7T3Q1CukkfaGFbRvoSmDn7HYoVi3aHZmLBvDThK"
+        },
+        "baseAmount": {
+         "raw": "572709946840",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "212005",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085665237453258",
+        "priceQuote": "0.00000037089081624",
+        "quotePriceUsd": "230.971578972",
+        "valueUsd": "48.96712959995886",
+        "valueNative": "0.852803491202107812"
+       },
+       {
+        "ordinalKey": "481429384-46-401-1797255635000",
+        "blockId": "481429384",
+        "txIndex": 46,
+        "eventIndex": 401,
+        "blockTimeMs": 1797255635000,
+        "txId": "5wxSQB9P27oTjQ6CrZLm7UskJjnrpMAZnVYXEVwdg4TrYJhNtw4UQcqcwpRkKAK6s7XucAhBhmDTLzMod1s4Cgnx",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "HTjLEGqewjLLAm5LavNsga91NYmgRqkXRhxLr2XhHEy2"
+        },
+        "baseAmount": {
+         "raw": "12970183079",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "4731",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085235300846071",
+        "priceQuote": "0.000000369465809464",
+        "quotePriceUsd": "230.69875117700002",
+        "valueUsd": "1.091435791818387",
+        "valueNative": "0.018991400588452879"
+       },
+       {
+        "ordinalKey": "481420615-124-104-1797253753000",
+        "blockId": "481420615",
+        "txIndex": 124,
+        "eventIndex": 104,
+        "blockTimeMs": 1797253753000,
+        "txId": "5mbTuvhY8CcSHjc1mhKaE2rhM3Qqkyzh4WLCGcyujeKCAWwnqYkC8yVzAj9si9MouorDowTQwgrYnz7z3qffn8kg",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "7nNCddHGeLXQsJjG9YjTEffzrjy32i8k6xXLSwCmwQWA"
+        },
+        "baseAmount": {
+         "raw": "329939586391",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "123298",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085103588531833",
+        "priceQuote": "0.000000369492010394",
+        "quotePriceUsd": "230.32592353200002",
+        "valueUsd": "28.398725719648536",
+        "valueNative": "0.497666073014064618"
+       },
+       {
+        "ordinalKey": "481416757-326-102-1797252923000",
+        "blockId": "481416757",
+        "txIndex": 326,
+        "eventIndex": 102,
+        "blockTimeMs": 1797252923000,
+        "txId": "2jBAqv9hJqfjaGLgGcNR4iCaWYw65XDBPZxXhtnJXjxGd2kVTdAwbcxSE6cocjSB7F4Y6QLjJcqMmVheo22BBKig",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "8DJCuk31Fw2YvTVwKmcEft1dyAYa3GXn8SLswVTb4LQp"
+        },
+        "baseAmount": {
+         "raw": "101372085004",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "36917",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084818637033093",
+        "priceQuote": "0.000000368674699737",
+        "quotePriceUsd": "230.063622737",
+        "valueUsd": "8.493258760581829",
+        "valueNative": "0.148392407213056654"
+       },
+       {
+        "ordinalKey": "481414473-64-208-1797252430000",
+        "blockId": "481414473",
+        "txIndex": 64,
+        "eventIndex": 208,
+        "blockTimeMs": 1797252430000,
+        "txId": "5RU4Uvd6Vm4mshLtteHpc3tbH2dhhzkL1gScNAkA6wRRzkuxPr24oeJZmEYHNTCyKoK1D5fpRFnWVKTD7pabSKPX",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4FJCzVCtRMMw5m2WG7t4ZnY7DvJhkTG1WR5vNH1bihPd"
+        },
+        "baseAmount": {
+         "raw": "327296919062",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "120617",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084871411289544",
+        "priceQuote": "0.000000368926737707",
+        "quotePriceUsd": "230.04949930400002",
+        "valueUsd": "27.747880457550568",
+        "valueNative": "0.484848514023249484"
+       },
+       {
+        "ordinalKey": "481414201-79-208-1797252371000",
+        "blockId": "481414201",
+        "txIndex": 79,
+        "eventIndex": 208,
+        "blockTimeMs": 1797252371000,
+        "txId": "5RfMKrzvq913r3uCKSEhdDeZP25rmsaxAFquNhXu7nPDs1VS1HnDSqbyJVfciNt6YC8Hn8rjMB8mWzM22Bce1UJp",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4FJCzVCtRMMw5m2WG7t4ZnY7DvJhkTG1WR5vNH1bihPd"
+        },
+        "baseAmount": {
+         "raw": "228534038079",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "84064",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084681647948031",
+        "priceQuote": "0.000000368117815791",
+        "quotePriceUsd": "230.03952624800002",
+        "valueUsd": "19.338042734511872",
+        "valueNative": "0.338077670183773986"
+       },
+       {
+        "ordinalKey": "481402336-191-102-1797249812000",
+        "blockId": "481402336",
+        "txIndex": 191,
+        "eventIndex": 102,
+        "blockTimeMs": 1797249812000,
+        "txId": "tciNjVbpQtn5HCrZt7bvUgAC22nxGWd1WKrtbsKpzdMwczPRTaYYS2ct1AwA5C5tKr6jwUyYoKXzmhSLvsqLNh9",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "8roc7TGDBHiYJSMwvEhUwvWksitqh47J4Dou1TJJ4MUh"
+        },
+        "baseAmount": {
+         "raw": "273595661529",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "99393",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084459765261009",
+        "priceQuote": "0.000000367554562231",
+        "quotePriceUsd": "229.78837413499997",
+        "valueUsd": "22.839355870400055",
+        "valueNative": "0.400339279060474233"
+       },
+       {
+        "ordinalKey": "481401328-118-104-1797249594000",
+        "blockId": "481401328",
+        "txIndex": 118,
+        "eventIndex": 104,
+        "blockTimeMs": 1797249594000,
+        "txId": "3MmAV65MQstUoBD2kd6e5w9tJHDVsqcCB4ipT1r6saGZWZ9xHsHg1Hro64MP4eheTAQBA4GCorsaRENdTPzvwjvw",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "8LNfoqv2Ra4w9q7oJdBcqjgtsvr59ZEJvKemMuavVpHH"
+        },
+        "baseAmount": {
+         "raw": "286345148731",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "106657",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084531473296074",
+        "priceQuote": "0.000000368227669485",
+        "quotePriceUsd": "229.56306736599998",
+        "valueUsd": "24.484508076055462",
+        "valueNative": "0.428163121029211541"
+       },
+       {
+        "ordinalKey": "481400007-117-103-1797249310000",
+        "blockId": "481400007",
+        "txIndex": 117,
+        "eventIndex": 103,
+        "blockTimeMs": 1797249310000,
+        "txId": "4s1EkAgJGruVz3Lds1CJqRgiBNM6B3a1HsPRe3zZ3P7yw75cLtsK59dVU1eJ9qGTJesqTX33Mw7GhW9fg4cZk67V",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "F6w8D1DzvVTJdRMgkYgnvn7G4vkE4bTKTeREq1MHehW2"
+        },
+        "baseAmount": {
+         "raw": "94649913631",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "34360",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084414853564765",
+        "priceQuote": "0.000000367521827254",
+        "quotePriceUsd": "229.686639826",
+        "valueUsd": "7.89203294442136",
+        "valueNative": "0.137820714503901287"
+       },
+       {
+        "ordinalKey": "481399402-163-401-1797249180000",
+        "blockId": "481399402",
+        "txIndex": 163,
+        "eventIndex": 401,
+        "blockTimeMs": 1797249180000,
+        "txId": "4yZcrmsth9DVSiKe7iSoTSSiJFGYxcN8kkKPqDea2mvP8os11r2N6Cp5swCw7n4iNw7Hq1o8go8cfYu3tYw7v4gV",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "CdMeTNtXkoocwwerVimkwWUcKJUF5PcXGTkEKUXFYP27"
+        },
+        "baseAmount": {
+         "raw": "15098254821",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "5481",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00008449459292398",
+        "priceQuote": "0.000000367754444599",
+        "quotePriceUsd": "229.75818284399998",
+        "valueUsd": "1.259304600167964",
+        "valueNative": "0.021994665970971338"
+       },
+       {
+        "ordinalKey": "481387224-151-315-1797246540000",
+        "blockId": "481387224",
+        "txIndex": 151,
+        "eventIndex": 315,
+        "blockTimeMs": 1797246540000,
+        "txId": "24sJUKQ3f91uZtx4Po3C2duGDA4j8gywRHi26FZWbN5dLsE9WfPbWQgkLBewHrKyckJiyKGdsHpfFfqeRzMWKiz1",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "7bwhZLyWgY5JmfiVj2GYfoAHnoK188ZRgn5wGYGgNdv1",
+         "userId": "379e59e4-a11b-436a-9747-e2524ffaade3",
+         "username": "inpepe",
+         "profileImageUrl": "https://socialimages.pump.fun/profile-images/pumpatar/2/Blue~Body-3-Blue~Face-3~Empty~Empty~Empty~Scarf-Red.webp"
+        },
+        "baseAmount": {
+         "raw": "103850117441",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "38661",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084435269637932",
+        "priceQuote": "0.000000367792523553",
+        "quotePriceUsd": "229.57309958899998",
+        "valueUsd": "8.875525603210329",
+        "valueNative": "0.154717458872478581"
+       },
+       {
+        "ordinalKey": "481374933-281-702-1797243881000",
+        "blockId": "481374933",
+        "txIndex": 281,
+        "eventIndex": 702,
+        "blockTimeMs": 1797243881000,
+        "txId": "4G3aVFDTBoXP6k3EvfWCCeryStZ3MGR9GFQtv7DQLKdBNep48He6mMX53nMWe6zphY6848tJHX2FnS7iWoJYt1eW",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "JDThhEKMMxzZidAzv6hRzxjsAU3CUR3CagAPjYN25Y8N"
+        },
+        "baseAmount": {
+         "raw": "27200107713",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "9872",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084323604302833",
+        "priceQuote": "0.000000367536749564",
+        "quotePriceUsd": "229.42904186500002",
+        "valueUsd": "2.26492350129128",
+        "valueNative": "0.039492999150676198"
+       },
+       {
+        "ordinalKey": "481361286-188-602-1797240936000",
+        "blockId": "481361286",
+        "txIndex": 188,
+        "eventIndex": 602,
+        "blockTimeMs": 1797240936000,
+        "txId": "JKRBmFyF2VJ94MKggSs1Yfuqapd9WpU4dLeJ2VWLFvgDfka6jmaEpzb9i4aQnfCQ6MnkXuJVeeookouRWupMS47",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9PdMysaaq5aREVuUg96qMZBfjqhM78eyVqTbfS4NTQ1y"
+        },
+        "baseAmount": {
+         "raw": "700000000000",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "254700",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084595640025954",
+        "priceQuote": "0.00000036760424412",
+        "quotePriceUsd": "230.126940532",
+        "valueUsd": "58.6133317535004",
+        "valueNative": "1.024708597089167832"
+       },
+       {
+        "ordinalKey": "481359424-363-202-1797240532000",
+        "blockId": "481359424",
+        "txIndex": 363,
+        "eventIndex": 202,
+        "blockTimeMs": 1797240532000,
+        "txId": "2eAGvsF2bBBVKZWYGDrCspmG2VmNfzWNaPYU6Uq1Ax2p2uvsgPHcHFD5ZS1FELV8tYHBQ3JWiwKQ4PAhugPwopZP",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "D6GSpRZ5eJW8unGNLaBxvWbpuh2eNxCoSLhzparW6Nru"
+        },
+        "baseAmount": {
+         "raw": "254616797470",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "92938",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085013027364229",
+        "priceQuote": "0.00000036933045507",
+        "quotePriceUsd": "230.181470813",
+        "valueUsd": "21.392605534418594",
+        "valueNative": "0.373706515354540755"
+       },
+       {
+        "ordinalKey": "481357394-43-302-1797240094000",
+        "blockId": "481357394",
+        "txIndex": 43,
+        "eventIndex": 302,
+        "blockTimeMs": 1797240094000,
+        "txId": "3CfHRgfpU46d4zLiWWtErPa65UUdtyh9XobxE871qzy2M6ctr1tfhuPBRyHp3Wta8mSyx629wU8Eqgri56L8vBMy",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4JQHa3WBXdP8zQ4uVM2p1EuWpMGyJgZEiEi5bxMAGywE"
+        },
+        "baseAmount": {
+         "raw": "592735605908",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "216977",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085155803369066",
+        "priceQuote": "0.00000036996135781",
+        "quotePriceUsd": "230.17485899900004",
+        "valueUsd": "49.942650381026023",
+        "valueNative": "0.869624994228218704"
+       },
+       {
+        "ordinalKey": "481355220-18-401-1797239625000",
+        "blockId": "481355220",
+        "txIndex": 18,
+        "eventIndex": 401,
+        "blockTimeMs": 1797239625000,
+        "txId": "2FxdTsAfGBDEjwCDjNbNTQZT9phhz4Va9bSzBJ611CCtdknP6YV6n8td7WxWQdJbAoRfapjY1xxq7pcrEjmVScJS",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "B8ECJugvpR4ZyH6kuHojD3w4WDtrrjjSsjeUNwHTA3Sh"
+        },
+        "baseAmount": {
+         "raw": "631306247970",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "232050",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085583059955317",
+        "priceQuote": "0.000000371436356924",
+        "quotePriceUsd": "230.411101013",
+        "valueUsd": "53.46689599006665",
+        "valueNative": "0.932291124499854402"
+       },
+       {
+        "ordinalKey": "481349447-86-607-1797238380000",
+        "blockId": "481349447",
+        "txIndex": 86,
+        "eventIndex": 607,
+        "blockTimeMs": 1797238380000,
+        "txId": "4rM83kwh8UWkkV9EQP3Q9QEGDDKgWdkyoSQM16rzZCTkNw7yFyvfpKDGq3eRTHDwLX3MYqhM3t8r7tA142tvDULU",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4JQHa3WBXdP8zQ4uVM2p1EuWpMGyJgZEiEi5bxMAGywE"
+        },
+        "baseAmount": {
+         "raw": "592735605908",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "220650",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085964420529827",
+        "priceQuote": "0.000000373000484445",
+        "quotePriceUsd": "230.46731603499998",
+        "valueUsd": "50.85261328312275",
+        "valueNative": "0.884700996574856471"
+       },
+       {
+        "ordinalKey": "481347702-47-103-1797238003000",
+        "blockId": "481347702",
+        "txIndex": 47,
+        "eventIndex": 103,
+        "blockTimeMs": 1797238003000,
+        "txId": "2Eaw83oxJaBKuin4U77p3tUAX9ecaPnJnojRNXvwLiZfRudPVdbeTfF1nyBFqkcCCPcsN8zFTyJzwC5Wo4FTMXGh",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4FJCzVCtRMMw5m2WG7t4ZnY7DvJhkTG1WR5vNH1bihPd"
+        },
+        "baseAmount": {
+         "raw": "381844661960",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "143450",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085658644310851",
+        "priceQuote": "0.000000371513189695",
+        "quotePriceUsd": "230.566899606",
+        "valueUsd": "33.0748217484807",
+        "valueNative": "0.577070954348437581"
+       },
+       {
+        "ordinalKey": "481346334-244-104-1797237707000",
+        "blockId": "481346334",
+        "txIndex": 244,
+        "eventIndex": 104,
+        "blockTimeMs": 1797237707000,
+        "txId": "42C4nMvjAUxKTo7AH4ZExs3R4Pa6bmfEgBKfydkz11en7GFLTtzdHRDs444acXKzRzQ1rag4899WJGVEFtWGD2Ag",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "2S4WUnVhNsTHBo2LDShsjXxBLQ5FESDbhi8w49HAvPka"
+        },
+        "baseAmount": {
+         "raw": "21984585271",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "8250",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085437060236022",
+        "priceQuote": "0.00000037055976925",
+        "quotePriceUsd": "230.56215845799997",
+        "valueUsd": "1.9021378072785",
+        "valueNative": "0.033172964898474014"
+       },
+       {
+        "ordinalKey": "481342073-125-405-1797236787000",
+        "blockId": "481342073",
+        "txIndex": 125,
+        "eventIndex": 405,
+        "blockTimeMs": 1797236787000,
+        "txId": "4DnHPG5shZ95trbhmegALyiKUHEyrju5ii2kBEn5sWJ4MPHjVNEKoHeH7wZiXMg417kTnHwuq4dTzxLbSaSZFh4g",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4bgZKdQEQ5BUVkcijZntihkBSTKpx3tbjCDpbeuT3TG8",
+         "userId": "dd6f5543-a9fd-40e1-a7e3-0244594a728b",
+         "username": "TheFastAccount",
+         "profileImageUrl": "https://socialimages.pump.fun/profile-images/dd6f5543-a9fd-40e1-a7e3-0244594a728b/5ff96472-b48e-48c1-8192-2e17bdcfbcf5"
+        },
+        "baseAmount": {
+         "raw": "662404587872",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "244870",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085655528071826",
+        "priceQuote": "0.000000370490964456",
+        "quotePriceUsd": "231.19464788399998",
+        "valueUsd": "56.61263342735508",
+        "valueNative": "0.982602333200643582"
+       },
+       {
+        "ordinalKey": "481337497-42-301-1797235797000",
+        "blockId": "481337497",
+        "txIndex": 42,
+        "eventIndex": 301,
+        "blockTimeMs": 1797235797000,
+        "txId": "5t4CTuF6pTYdmLAi9Y3SLL5ACMydjc9HqffXbD3Uy3ewKSVEnPRtNQuV5kLeP4G2S3Pi2JYtZumiLVbQG8wm7uPE",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "FsoFA5DHpAdT3Bj2qwnog8EXjn8Zd23rdVEzmK6uewi8",
+         "userId": "a825d150-7b65-4fff-9810-35c25226d928",
+         "username": "stevs",
+         "profileImageUrl": "https://socialimages.pump.fun/profile-images/a825d150-7b65-4fff-9810-35c25226d928/d03db9a3-f469-4ee7-a433-2f686fb60652",
+         "resolvedAvatarDecoration": "achievement:trades-10"
+        },
+        "baseAmount": {
+         "raw": "435608556856",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "158906",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085385079180017",
+        "priceQuote": "0.000000368874417207",
+        "quotePriceUsd": "231.474656948",
+        "valueUsd": "36.782711836978888",
+        "valueNative": "0.636763320011622988"
+       },
+       {
+        "ordinalKey": "481337415-9-102-1797235780000",
+        "blockId": "481337415",
+        "txIndex": 9,
+        "eventIndex": 102,
+        "blockTimeMs": 1797235780000,
+        "txId": "5Me1fknHiBB7striSghcyt98NLAHqQ4p2stHutKp6znXrFkQeRWs8vPYSiwaAB6BZd7VAHomQ1AfNbHaGwGeRu6f",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "97FqSb1xiAmsNBtF2p2zPTqW1LRxAVhWo2NDTC28rEJ1"
+        },
+        "baseAmount": {
+         "raw": "15020929416",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "5486",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085634695652848",
+        "priceQuote": "0.000000369952792162",
+        "quotePriceUsd": "231.474656948",
+        "valueUsd": "1.269869968016728",
+        "valueNative": "0.021967715902753299"
+       },
+       {
+        "ordinalKey": "481334479-219-302-1797235139000",
+        "blockId": "481334479",
+        "txIndex": 219,
+        "eventIndex": 302,
+        "blockTimeMs": 1797235139000,
+        "txId": "5EwhTBEw52Li4s8Q7Ybt3x4ZWphW5NUA5zYtFHYnR3zY62pQRfW6fCagkLnRBb1kg362dT2BamsbnFGqTbSCQAs4",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "BvDt9ZqkfM4HrbtSFukoCGZ45oWDDX77eZAkuCGxHcWY"
+        },
+        "baseAmount": {
+         "raw": "14378786557",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "5252",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00008572111832912",
+        "priceQuote": "0.000000369990057759",
+        "quotePriceUsd": "231.684923774",
+        "valueUsd": "1.216809219661048",
+        "valueNative": "0.021070289517940225"
+       },
+       {
+        "ordinalKey": "481329679-89-111-1797234093000",
+        "blockId": "481329679",
+        "txIndex": 89,
+        "eventIndex": 111,
+        "blockTimeMs": 1797234093000,
+        "txId": "2VsSGectsp1C2yV1qxSjKGP6vCQTJMfyscwRfXuXu3jpLVz1uqtuLaYXraLAm8niiy18fJDgqqrN5Dsg9xQJXPA5",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "Ffqvy2R33aaQeK6tBB8pJPhGWkvNorQXv7hu32Jf6tzi"
+        },
+        "baseAmount": {
+         "raw": "21883219076",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "8200",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085785950262404",
+        "priceQuote": "0.000000370036785575",
+        "quotePriceUsd": "231.830870893",
+        "valueUsd": "1.9010131413226",
+        "valueNative": "0.032880505948433888"
+       },
+       {
+        "ordinalKey": "481327427-138-102-1797233598000",
+        "blockId": "481327427",
+        "txIndex": 138,
+        "eventIndex": 102,
+        "blockTimeMs": 1797233598000,
+        "txId": "hexuirzEqLKMAyWubnDxRuAzejp6T1wSo7c8yLhseKiRSwJMK9DXn9CSPQzpAFYxgkm4VJaNLDi7S4ytUB26CrJ",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "3DfLKEhM4NQ3H1yHq5yCkUa1nLabWHP8bUaUv49qJC3A"
+        },
+        "baseAmount": {
+         "raw": "21371656311",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "7807",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00008575591349329",
+        "priceQuote": "0.000000369979825242",
+        "quotePriceUsd": "231.785377587",
+        "valueUsd": "1.809548442821709",
+        "valueNative": "0.031296237336937201"
+       },
+       {
+        "ordinalKey": "481323211-112-804-1797232662000",
+        "blockId": "481323211",
+        "txIndex": 112,
+        "eventIndex": 804,
+        "blockTimeMs": 1797232662000,
+        "txId": "9fbKHVeMPU9KJPXeqTVFxvxMaRGwcNs6yGm2Zx483p93SEuQgJCXiWSqzCgToAAU1UQf6QgfBBeMw7RqJojTu9u",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4N3GGfDvE6uRojZpFUHkft7HAitFhSm6isTwxG8CJNKH"
+        },
+        "baseAmount": {
+         "raw": "42118443204",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "15584",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085769666637423",
+        "priceQuote": "0.000000370032856883",
+        "quotePriceUsd": "231.78932638499998",
+        "valueUsd": "3.61220486238384",
+        "valueNative": "0.062215033799239407"
+       },
+       {
+        "ordinalKey": "481322852-1110-302-1797232585000",
+        "blockId": "481322852",
+        "txIndex": 1110,
+        "eventIndex": 302,
+        "blockTimeMs": 1797232585000,
+        "txId": "55XPH2TWt3u9iumWbo7Nv4vAmo2raF8hKjuLGD48oqGx2raovABEnRusjWFoy5knH4vmjzmpvbFSLe3Eq4BEzwMt",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "AAHjxqkosq4mcTCw2MMAMTphLe26vrFnwsFoEssXH7rZ"
+        },
+        "baseAmount": {
+         "raw": "660445766489",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "241797",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085764302589363",
+        "priceQuote": "0.000000369928134208",
+        "quotePriceUsd": "231.840443206",
+        "valueUsd": "56.058323645881182",
+        "valueNative": "0.965648770073931718"
+       },
+       {
+        "ordinalKey": "481318936-439-307-1797231720000",
+        "blockId": "481318936",
+        "txIndex": 439,
+        "eventIndex": 307,
+        "blockTimeMs": 1797231720000,
+        "txId": "5Mr9tLXcSFuzQLDbs3U5KA4ph3j54L8VHQFwr5S4MBz5cRHf1UvCFTeYKERhpgkiRYa8BJPpZhSqg6pxDJV6bYwJ",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9nQzvoHJM6guUtNNSV9dNP63jQEYtX4v1gzwnuD4HqXA"
+        },
+        "baseAmount": {
+         "raw": "112157816217",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "42181",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000086131771300056",
+        "priceQuote": "0.000000371572398353",
+        "quotePriceUsd": "231.80347001500002",
+        "valueUsd": "9.777702168702715",
+        "valueNative": "0.169105883235951487"
+       },
+       {
+        "ordinalKey": "481310354-260-104-1797229866000",
+        "blockId": "481310354",
+        "txIndex": 260,
+        "eventIndex": 104,
+        "blockTimeMs": 1797229866000,
+        "txId": "3Vp9afG6Tx5qpvTr1QLegi7ZR3ZTbriTv2ytYH8naAQu61mRBEpbgfTc3FCYxyeVcpj4W3TShG6QkCpuz74Fv1P7",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "7nNCddHGeLXQsJjG9YjTEffzrjy32i8k6xXLSwCmwQWA"
+        },
+        "baseAmount": {
+         "raw": "47145602214",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "17723",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000086102515052412",
+        "priceQuote": "0.00000037129190151",
+        "quotePriceUsd": "231.899792864",
+        "valueUsd": "4.109960028928672",
+        "valueNative": "0.070727241936476888"
+       },
+       {
+        "ordinalKey": "481308063-154-409-1797229374000",
+        "blockId": "481308063",
+        "txIndex": 154,
+        "eventIndex": 409,
+        "blockTimeMs": 1797229374000,
+        "txId": "5DG5wYnYa2JmEb2cXHnJesJmL7nugeoG21VT3VUHHeQycAMxiC17xZJ9gBrZqpepJorJSLEzzDAYC1fCK129UhAD",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "EgSdoGPvnJm2spEAetoZ4qCND6k2frKqRpWkcTTMy1Qx"
+        },
+        "baseAmount": {
+         "raw": "11523342275",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "4332",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000086098618806946",
+        "priceQuote": "0.00000037117408688",
+        "quotePriceUsd": "231.962903258",
+        "valueUsd": "1.004863296913656",
+        "valueNative": "0.017284996936675942"
+       },
+       {
+        "ordinalKey": "481307721-241-709-1797229300000",
+        "blockId": "481307721",
+        "txIndex": 241,
+        "eventIndex": 709,
+        "blockTimeMs": 1797229300000,
+        "txId": "4rCyearXa3XpeH2CePEauG18ZcsQMAP8FaLMCVTqgnfCy8zFyKsJgmhkvozQLQgrGHGAirsdjqd3nqxArDnEv39u",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9nQzvoHJM6guUtNNSV9dNP63jQEYtX4v1gzwnuD4HqXA"
+        },
+        "baseAmount": {
+         "raw": "114171704685",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "42359",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000086092255559919",
+        "priceQuote": "0.000000371145298435",
+        "quotePriceUsd": "231.96375091600004",
+        "valueUsd": "9.825752525050844",
+        "valueNative": "0.169117943632544647"
+       },
+       {
+        "ordinalKey": "481307595-3-709-1797229273000",
+        "blockId": "481307595",
+        "txIndex": 3,
+        "eventIndex": 709,
+        "blockTimeMs": 1797229273000,
+        "txId": "2U1J58WajYyBHD2AES7JEjw4EBmuqpoL2NMu5BsDTWVaMqbZyjSmVHUo5qzggLZkon47XU4LRYEbKaV28KyH2x5x",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "9nQzvoHJM6guUtNNSV9dNP63jQEYtX4v1gzwnuD4HqXA"
+        },
+        "baseAmount": {
+         "raw": "112151953331",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "41578",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.00008601889822672",
+        "priceQuote": "0.000000370860257851",
+        "quotePriceUsd": "231.944233456",
+        "valueUsd": "9.643777338633568",
+        "valueNative": "0.166100195291656355"
+       },
+       {
+        "ordinalKey": "481304588-257-111-1797228630000",
+        "blockId": "481304588",
+        "txIndex": 257,
+        "eventIndex": 111,
+        "blockTimeMs": 1797228630000,
+        "txId": "4rwhNstiyAbrx9YEeXbQA4gSM7cWpyHqL4kig2X4wA7jjrWnKpqMZrb7a2QSZkHawT3TBosG38eJ84Cjfc14CB5F",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "FjWvwy2ctzGCbwhGvPsVGcWQLSgB1MciVeLTEyDC7um4"
+        },
+        "baseAmount": {
+         "raw": "2308831798807",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "859625",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085911422142059",
+        "priceQuote": "0.00000037058057728",
+        "quotePriceUsd": "231.82926307799997",
+        "valueUsd": "199.28623027342575",
+        "valueNative": "3.432123142571699819"
+       },
+       {
+        "ordinalKey": "481303988-374-302-1797228503000",
+        "blockId": "481303988",
+        "txIndex": 374,
+        "eventIndex": 302,
+        "blockTimeMs": 1797228503000,
+        "txId": "2tUuzY6uLNGdRZ3b6Guzk6u2C2jLV9CvpYevkbpE6rDD114veezbvoXTjegnMWq24ai881r4Hd6GDB479NPVWXVi",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4JQHa3WBXdP8zQ4uVM2p1EuWpMGyJgZEiEi5bxMAGywE"
+        },
+        "baseAmount": {
+         "raw": "835551131428",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "301913",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084587388147007",
+        "priceQuote": "0.000000364892600111",
+        "quotePriceUsd": "231.814479442",
+        "valueUsd": "69.987804931772546",
+        "valueNative": "1.203563924285732301"
+       },
+       {
+        "ordinalKey": "481302996-82-609-1797228289000",
+        "blockId": "481302996",
+        "txIndex": 82,
+        "eventIndex": 609,
+        "blockTimeMs": 1797228289000,
+        "txId": "23qe6xCu892nuG6Gt7KYymP62v7vSCW3cc2NhsK7dxxv7GKoqY29uwunYcioHds4HwzAj8wR6tqU2uPAfJJY95LM",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "buy",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "4JQHa3WBXdP8zQ4uVM2p1EuWpMGyJgZEiEi5bxMAGywE"
+        },
+        "baseAmount": {
+         "raw": "335548039251",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "122986",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000085100573305107",
+        "priceQuote": "0.000000366931738277",
+        "quotePriceUsd": "231.92480897",
+        "valueUsd": "28.52350455598442",
+        "valueNative": "0.490297142747092334"
+       },
+       {
+        "ordinalKey": "481302768-241-202-1797228239000",
+        "blockId": "481302768",
+        "txIndex": 241,
+        "eventIndex": 202,
+        "blockTimeMs": 1797228239000,
+        "txId": "PZapmEgEc928HhCdEaQLX91uiBNsR88qSKKgX9eTK3MqAYoVMtQGWrdLzkVJy4mkyNGjqkCNV6GBCvrimnfE1TS",
+        "legIndex": 0,
+        "late": false,
+        "isBackfill": false,
+        "side": "sell",
+        "kind": "swap",
+        "venue": "pump_amm",
+        "pool": {
+         "chainId": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+         "address": "7Te1wXcfeQjKLGHXFvxSCnGZTqunoZ9fxBn7KKjrkNEr"
+        },
+        "trader": {
+         "address": "7um7As7pJU6RcDQ5zvagWP8x2GXrq65NrNTNCvV2U8h6",
+         "userId": "37f0dc70-ce65-4229-9861-ea2cf475e2f9",
+         "username": "HyperRecentCrab",
+         "profileImageUrl": "https://socialimages.pump.fun/profile-images/pumpatar/2/Blue~Body-3-Emerald-wand~Face-1~Sunglasses~Graduation-hat~Bracelet-green~Necklace-Yellow.webp"
+        },
+        "baseAmount": {
+         "raw": "200000000000",
+         "decimals": 6
+        },
+        "quoteAmount": {
+         "raw": "72353",
+         "decimals": 6
+        },
+        "quote": {
+         "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "decimals": 6
+        },
+        "priceUsd": "0.000084918504046535",
+        "priceQuote": "0.000000366109146595",
+        "quotePriceUsd": "231.948600127",
+        "valueUsd": "16.782177064988831",
+        "valueNative": "0.288247641151607912"
+       }
+      ],
+      "aggregates": {
+       "buys": 56,
+       "sells": 44,
+       "buyVolumeUsd": "1599.1184791290311",
+       "sellVolumeUsd": "2547.6692425682604",
+       "netBase": {
+        "raw": "-13117001369059",
+        "decimals": 6
+       },
+       "asOf": "481698453-64-607-1797314055000"
+      },
+      "cursor": "AQBWkdntcc6Pr1gLRHiiAQAAGjAwMDQ4MTY5ODQ1MzAwMDA2NDAwMDAwNjA3mJgmc6IBAAAaMDAwNDgxMzAyNzY4MDAwMjQxMDAwMDAyMDJnY9NUj07q1A",
+      "source": "indexed"
+     },
+     "meta": {
+      "observedAt": 1797318888072,
+      "ageMs": 362,
+      "source": "fresh",
+      "parts": {
+       "trades": {
+        "observedAt": 1797318888072,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_cc60dfd050254b0d90b94d956bd94baa/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.004952,
+  "tool_cost_usd": 0.006,
+  "frames_fee_usd": 0.001643,
+  "total_cost_usd": 0.012595,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 44339,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 1036,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.004952,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "title": "The FOMO users holding the most of a token: each holder's FOMO handle and id, to",
+   "capability": "token",
+   "paid": true
+  },
+  {
+   "id": "bazaar.pump-x4o2-com-v1-coin-mint-trades",
+   "title": "The coin's trade tape as pump.fun shows it: the most recent buys and sells with ",
+   "capability": "coin",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+   "title": "The token's trade tape as FOMO shows it: recent buys, sells and transfers by FOM",
+   "capability": "token",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+   "title": "Historical USD candles for one token as FOMO charts it: t (bucket start, unix ms",
+   "capability": "token",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+   "title": "Current FOMO market panel for one token (price, market cap, 24h volume, liquidit",
+   "capability": "token",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.pump-x4o2-com-v1-coin-mint",
+   "amount": "0",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "",
+   "delivered": false,
+   "reason": "cross_run_undelivered"
+  },
+  {
+   "tool": "bazaar.pump-x4o2-com-v1-coin-mint-trades",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xbc6bbbceae4adfcb61c9d0df5d133656813ffa46d8ac1a96a0f0cb7b66ff1d4f",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xdacfb16e163b0589d4c5b3891065d9dddf2db7ea11829868ab5ed6a57b51ffa5",
+   "delivered": true,
+   "outcome": "delivered",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xcaca7b0e8a8dacf942198db13bfcecded3cd84e30de47a52168bfd1571eff3ae",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x895e73c15b63170e6cf319cef5699197d767f775a4fb1f23db58e9d2ad6f3064",
+   "delivered": true,
+   "outcome": "delivered",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x5e17f8b524f406da378b7a3d27226c2d81194587bebc5f84cd5f186be2098ebc",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xb04d4a3edb11998862f62330b9bd021bfef894e755f9442276b995dbf2aea99f",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Only one holder is returned (totalHolders: 1), and the tokenAddress field is an unfilled placeholder rather than the requested address.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xfe51e917eb09ffeb90f5a4406414401a3f71a11b290e11e4111f17fc2af7b421",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xbfa00ee2ccf0d2c00921da46b5e55ebe5b92f8cc113d01bfa40d3377044b0e38",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Only one activity item was returned against a requested limit of 50, so the trade tape is sparse or the token has little recent activity.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x6a793fa4d4625c348ed65514d076652a1f3bb7434f93a12170390a0c042c8b27",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x201ffc98f8b91d217a1e3831f813d9ce7ceb0147c3d2f9879f901bedb0d0c6e0",
+   "delivered": false,
+   "outcome": "seller_error",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The market panel is null and the statistics are all zero or empty, with only a 'TOKEN_UNSUPPORTED' warning, so the requested price, market cap, volume and liquidity data was not returned.; class confirmed by adjudicator",
+   "provenance": "probation",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xd8073757dd80f58b05b2fed5cc0134becd5fb58132f0cff5c84a96d6c7a6bc3a",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x1819d5525e66ad302052b34bd15125ae379441e813baefd538ea7f62f2f4785b",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: all result arrays empty (honest negative)",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+   "amount": "0",
+   "authorized_amount": "0.001",
+   "settlement": "unconfirmed",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "valid_before": "2026-12-15T07:19:53.000Z",
+   "auth_nonce": "0xaa7101ff1b8b7b10377116eda0f01840a176cd5815d28e8b1f669cb1d5ca8e94",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "",
+   "delivered": false,
+   "outcome": "seller_error",
+   "reason": "upstream error: error field present; class confirmed by adjudicator",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xd397cda53c87e79194afa66423f0faf06b1d74c9cde81cf0b88b6d78bf6160b4",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x5d642ff416d88ef1a57f8e9cfd8864943c43c59db04098fbb3764e9c4302e626",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The token address field is an unfilled placeholder (0x80ae70cfcb6725ea7f5ace439eb3e56518131299) rather than the requested address, so the match to the input token is not directly confirmed in the body.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xc661a63ac2f661c1fbe5d35c261a4121f0756d8649af8c19ad4da050a1631d2f",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xde8cff639a8eedbffed60f2773c9d8b1713e6ef5f7371fba44e59621a58d98b1",
+   "delivered": false,
+   "outcome": "seller_error",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The market field is null and the statistics are mostly zeros with only two sell events, so the requested price, market cap, and volume panel is effectively empty; the warning also says the token is unsupported on this app version.; class confirmed by adjudicator",
+   "provenance": "probation",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
