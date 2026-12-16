@@ -1,0 +1,838 @@
+{
+ "run_id": "run_75c1b07c05a34b17976abe3c5b44e495",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 56,
+  "budget_credits": 62,
+  "balance_credits": 937357,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 10,
+  "delivered": 9,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 291,
+     "stored_chars": 291,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xb327f78a032d79c6e7eb9f2dccab6eba9518f98b78a4d0887e8a2c9d0e8e53f8",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x29f9f85644297ff2e235d502cdf8e06dc1efd76e8a8316574e8f7341e2013ee4",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The response contains only a single 12h candle, so the historical range is very thin for a 'historical candles' request.",
+     "long_tail": true
+    },
+    "body": {
+     "data": [
+      {
+       "v": 9.439630987445232,
+       "o": 1.8040688561894723e-10,
+       "h": 0.0013353773231811676,
+       "l": 1.8040688561894723e-10,
+       "c": 5.409026319593126e-06,
+       "t": 1794787200000
+      }
+     ],
+     "meta": {
+      "observedAt": 1797404968771,
+      "ageMs": 139,
+      "source": "fresh",
+      "parts": {
+       "candles": {
+        "observedAt": 1797404968771,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 178,
+     "stored_chars": 178,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x5269e20f8203469a69d569960adb5ba6a1c9afeac60f400b0ff184b53ab02adc",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xae647452bea7616dd25219e2694063b19a3fcaad57504908bb2c23f878aebc07",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: all result arrays empty (honest negative)",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "items": [],
+      "hasNextPage": false
+     },
+     "meta": {
+      "observedAt": 1797404960601,
+      "ageMs": 112,
+      "source": "fresh",
+      "parts": {
+       "tokenActivity": {
+        "observedAt": 1797404960601,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 2,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 2461,
+     "stored_chars": 2461,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x056662598f93680b8c82e8d337fd7c722d5bfd432d0520afed88bf43eb11bf37",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x4ba71c0ff63c8e058910bc39f130238f6eb9fca77df50103b4aaa81a678ba507",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Price, market cap and 24h volume are reported as zero and the warnings flag zero liquidity, so the market figures are effectively empty for this token.",
+     "provenance": "probation",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "market": {
+       "isHiddenFromDiscovery": false,
+       "basePair": {
+        "address": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "logo": "https://metadata.mobula.io/assets/logos/solana_solana_So11111111111111111111111111111111111111112.webp"
+       },
+       "buyCount1": null,
+       "buyCount4": null,
+       "buyCount12": null,
+       "buyCount24": null,
+       "change5m": "0",
+       "change1": "0",
+       "change4": "0",
+       "change12": "0",
+       "change24": "0",
+       "createdAt": 1793427987,
+       "exchanges": [
+        {
+         "name": "Meteora DBC"
+        }
+       ],
+       "holders": 108,
+       "top10HoldersPercent": null,
+       "liquidity": "0.023130168359229365",
+       "marketCap": "0",
+       "pair": null,
+       "priceUSD": "0",
+       "sellCount1": null,
+       "sellCount4": null,
+       "sellCount12": null,
+       "sellCount24": null,
+       "token": "[redacted]",
+       "txnCount1": 0,
+       "txnCount4": 0,
+       "txnCount12": 0,
+       "txnCount24": 0,
+       "uniqueBuys1": null,
+       "uniqueBuys4": null,
+       "uniqueBuys12": null,
+       "uniqueBuys24": null,
+       "uniqueSells1": null,
+       "uniqueSells4": null,
+       "uniqueSells12": null,
+       "uniqueSells24": null,
+       "volume1": "0",
+       "volume5m": "0",
+       "volume4": "0",
+       "volume12": "0",
+       "volume24": "0"
+      },
+      "statistics": {
+       "buyCount5m": 0,
+       "buyCount1": 0,
+       "buyCount4": 0,
+       "buyCount24": 0,
+       "buyVolume5m": "0",
+       "buyVolume1": "0",
+       "buyVolume4": "0",
+       "buyVolume24": "0",
+       "sellCount5m": 0,
+       "sellCount1": 0,
+       "sellCount4": 0,
+       "sellCount24": 0,
+       "sellVolume5m": "0",
+       "sellVolume1": "0",
+       "sellVolume4": "0",
+       "sellVolume24": "0",
+       "uniqueBuys5m": 0,
+       "uniqueBuys1": 0,
+       "uniqueBuys4": 0,
+       "uniqueBuys24": 0,
+       "uniqueSells5m": 0,
+       "uniqueSells1": 0,
+       "uniqueSells4": 0,
+       "uniqueSells24": 0,
+       "holders": 108,
+       "top10HoldersPercent": 3.125862677591764,
+       "devHeldPercentage": 0,
+       "bundlerHeldPercentage": 35.55866858756774,
+       "sniperHeldPercentage": 0,
+       "isLowFees": false
+      },
+      "warnings": {
+       "disableBuying": true,
+       "disableSelling": false,
+       "warnings": [
+        {
+         "type": "ZERO_LIQUIDITY",
+         "severity": "SEVERE",
+         "priority": 1,
+         "name": "Zero liquidity",
+         "description": "Token creator has removed liquidity. Trading may be impossible.",
+         "disableBuying": true
+        },
+        {
+         "type": "INSIDER_HOLDINGS",
+         "severity": "SEVERE",
+         "priority": 2,
+         "name": "Large holdings from insiders",
+         "description": "A significant portion of this token's supply is held by bundlers, fresh traders, or snipers, which may indicate insider manipulation."
+        },
+        {
+         "type": "LOW_VOLUME",
+         "severity": "MODERATE",
+         "priority": 4,
+         "name": "Low volume",
+         "description": "Token has low volume over the last 24 hours. Trade with caution."
+        }
+       ],
+       "proModeEnabled": false
+      }
+     },
+     "meta": {
+      "observedAt": 1797404967509,
+      "ageMs": 641,
+      "source": "fresh",
+      "parts": {
+       "market": {
+        "observedAt": 1797404967509,
+        "source": "fresh"
+       },
+       "statistics": {
+        "observedAt": 1797404967510,
+        "source": "fresh"
+       },
+       "warnings": {
+        "observedAt": 1797404967510,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 3,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 259,
+     "stored_chars": 259,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xb47e0ab9afcdee07292dc568d9db512c8b3fcad0ff73d65f7873664d523901a3",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xdc5fa9c9b5683ea0a7d89e06659cf27a6f25a7fb96dc23913ff50eea4ad0cb94",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: FOMO returned zero token holders",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "tokenAddress": "F7ReaMfM2JrrWhrJZmmcaD1MJ5Y6ZoxFPBVejyJHuG96",
+      "networkId": 1399811149,
+      "topHolders": [],
+      "totalHolders": 0
+     },
+     "meta": {
+      "observedAt": 1797404959106,
+      "ageMs": 104,
+      "source": "fresh",
+      "parts": {
+       "holders": {
+        "observedAt": 1797404959106,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 4,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 292,
+     "stored_chars": 292,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x024b0357269a3eeefdc1110d50832913c590d08bf4c9e215c0e89c5731f27d13",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x1d79eeebda6f150418b2274a7c26d984a163470fcdfcbc0292d6e0ec69383a49",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The response contains only a single candle whose open price is 2.4e-10 and close 3.2e-6 with a bucket start of 2026-12-30, which is later than TODAY and implausible, so the data looks malformed or fabricated rather than a real historical series for the requested token.; flip overturned by adjudicator: The body contains a real candle for the requested token address and chain with plausible OHLC values; the auditor's objection rests on a bucket timestamp of 2026-12-30, but the observedAt in meta (179; delivered with caveat: The response contains only a single candle whose open price is 2.4e-10 and close 3.2e-6 with a bucket start of 2026-12-30, which is later than TODAY and implausible, so the data looks malformed or fabricated rather than a real historical series for the requested token.",
+     "long_tail": true
+    },
+    "body": {
+     "data": [
+      {
+       "v": 4.199227964451374,
+       "o": 2.3981652289059243e-10,
+       "h": 0.0003826337693294301,
+       "l": 2.3981652289059243e-10,
+       "c": 3.1983331835573482e-06,
+       "t": 1793404800000
+      }
+     ],
+     "meta": {
+      "observedAt": 1797404957447,
+      "ageMs": 211,
+      "source": "fresh",
+      "parts": {
+       "candles": {
+        "observedAt": 1797404957447,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 5,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 178,
+     "stored_chars": 178,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x5cdbb9a5005cdad3f0c2bb1f21ab86471a554029fa0c3b9997f7e955937be10a",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xaef7f7ba77db94373073cb09e9b2a74a8f2bd7d95dc5632043e22f92d3a7a952",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: all result arrays empty (honest negative)",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "items": [],
+      "hasNextPage": false
+     },
+     "meta": {
+      "observedAt": 1797404957453,
+      "ageMs": 337,
+      "source": "fresh",
+      "parts": {
+       "tokenActivity": {
+        "observedAt": 1797404957453,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 6,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 1103,
+     "stored_chars": 1103,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "seller_error",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x6a6b53ffda2ff6fd9e006530365673739ca3c91bc39f1cc673203db19e37746d",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x8113176ea2435dac1eed4c6b2193e91717bebac436e5137432f90fa2b3312571",
+     "delivered": false,
+     "outcome": "seller_error",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The market field is null and the statistics show zero trading activity, with the token flagged TOKEN_UNSUPPORTED, so no real price, market cap, or volume data was returned for this token.; class confirmed by adjudicator",
+     "provenance": "probation",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "market": null,
+      "statistics": {
+       "buyCount5m": 0,
+       "buyCount1": 0,
+       "buyCount4": 0,
+       "buyCount24": 0,
+       "buyVolume5m": "0",
+       "buyVolume1": "0",
+       "buyVolume4": "0",
+       "buyVolume24": "0",
+       "sellCount5m": 0,
+       "sellCount1": 0,
+       "sellCount4": 0,
+       "sellCount24": 0,
+       "sellVolume5m": "0",
+       "sellVolume1": "0",
+       "sellVolume4": "0",
+       "sellVolume24": "0",
+       "uniqueBuys5m": 0,
+       "uniqueBuys1": 0,
+       "uniqueBuys4": 0,
+       "uniqueBuys24": 0,
+       "uniqueSells5m": 0,
+       "uniqueSells1": 0,
+       "uniqueSells4": 0,
+       "uniqueSells24": 0,
+       "holders": 5299,
+       "top10HoldersPercent": 99.99198341611198,
+       "devHeldPercentage": 0,
+       "bundlerHeldPercentage": 99.93233919742377,
+       "sniperHeldPercentage": 0,
+       "isLowFees": false
+      },
+      "warnings": {
+       "disableBuying": true,
+       "disableSelling": false,
+       "warnings": [
+        {
+         "type": "TOKEN_UNSUPPORTED",
+         "severity": "MODERATE",
+         "priority": 0,
+         "name": "Update your app",
+         "description": "Please update your app. This token is not supported on this version of the app."
+        }
+       ]
+      }
+     },
+     "meta": {
+      "observedAt": 1797404957508,
+      "ageMs": 1263,
+      "source": "fresh",
+      "parts": {
+       "market": {
+        "observedAt": 1797404957508,
+        "source": "fresh"
+       },
+       "statistics": {
+        "observedAt": 1797404957508,
+        "source": "fresh"
+       },
+       "warnings": {
+        "observedAt": 1797404957508,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 7,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 250,
+     "stored_chars": 250,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xb6bbaa5e4641a564b4928b9018253e767f2fe92df35ac43298e71d7909b1b84e",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0xcd7f479e1f9e90eb6dce433c116d4ceaaa7389ae8bfdcafef6bca609e63e54af",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: FOMO returned zero token holders",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "tokenAddress": "0x191d779ca90f2b626633b822581f2f7da61e1796",
+      "networkId": 8453,
+      "topHolders": [],
+      "totalHolders": 0
+     },
+     "meta": {
+      "observedAt": 1797404957444,
+      "ageMs": 93,
+      "source": "fresh",
+      "parts": {
+       "holders": {
+        "observedAt": 1797404957444,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 8,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 142,
+     "stored_chars": 142,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x1a0574254b4a477c68223fc009505c950f1c7b82dd53841265b0bfb6ff451cce",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x36fe01b963e0c72dc1ed3a76e5e4eea93df39937cc6000195a7dfc76fbdd7c93",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: envelope-only body (no substantive payload)",
+     "long_tail": true
+    },
+    "body": {
+     "data": [],
+     "meta": {
+      "observedAt": 1797404967164,
+      "ageMs": 206,
+      "source": "fresh",
+      "parts": {
+       "candles": {
+        "observedAt": 1797404967164,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 9,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 178,
+     "stored_chars": 178,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_empty",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x54f0c8558ee0bde5976fc01ee445a53b36685e844a026f2e656da85c242e2d2b",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x48d9c029d61b2c2fccbcc113b4cc80bb36da85c77f28843b931caa473a517abc",
+     "delivered": true,
+     "outcome": "delivered_empty",
+     "reason": "delivered_empty: all result arrays empty (honest negative)",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "items": [],
+      "hasNextPage": false
+     },
+     "meta": {
+      "observedAt": 1797404959108,
+      "ageMs": 196,
+      "source": "fresh",
+      "parts": {
+       "tokenActivity": {
+        "observedAt": 1797404959108,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_75c1b07c05a34b17976abe3c5b44e495/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.001723,
+  "tool_cost_usd": 0.009,
+  "frames_fee_usd": 0.001608,
+  "total_cost_usd": 0.012331,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 13554,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 735,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.001723,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "title": "The FOMO users holding the most of a token: each holder's FOMO handle and id, to",
+   "capability": "token",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+   "title": "Historical USD candles for one token as FOMO charts it: t (bucket start, unix ms",
+   "capability": "token",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+   "title": "The token's trade tape as FOMO shows it: recent buys, sells and transfers by FOM",
+   "capability": "token",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+   "title": "Current FOMO market panel for one token (price, market cap, 24h volume, liquidit",
+   "capability": "token",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xb6bbaa5e4641a564b4928b9018253e767f2fe92df35ac43298e71d7909b1b84e",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xcd7f479e1f9e90eb6dce433c116d4ceaaa7389ae8bfdcafef6bca609e63e54af",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: FOMO returned zero token holders",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x5cdbb9a5005cdad3f0c2bb1f21ab86471a554029fa0c3b9997f7e955937be10a",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xaef7f7ba77db94373073cb09e9b2a74a8f2bd7d95dc5632043e22f92d3a7a952",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: all result arrays empty (honest negative)",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xb47e0ab9afcdee07292dc568d9db512c8b3fcad0ff73d65f7873664d523901a3",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xdc5fa9c9b5683ea0a7d89e06659cf27a6f25a7fb96dc23913ff50eea4ad0cb94",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: FOMO returned zero token holders",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x54f0c8558ee0bde5976fc01ee445a53b36685e844a026f2e656da85c242e2d2b",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x48d9c029d61b2c2fccbcc113b4cc80bb36da85c77f28843b931caa473a517abc",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: all result arrays empty (honest negative)",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x5269e20f8203469a69d569960adb5ba6a1c9afeac60f400b0ff184b53ab02adc",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0xae647452bea7616dd25219e2694063b19a3fcaad57504908bb2c23f878aebc07",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: all result arrays empty (honest negative)",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x024b0357269a3eeefdc1110d50832913c590d08bf4c9e215c0e89c5731f27d13",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x1d79eeebda6f150418b2274a7c26d984a163470fcdfcbc0292d6e0ec69383a49",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The response contains only a single candle whose open price is 2.4e-10 and close 3.2e-6 with a bucket start of 2026-12-30, which is later than TODAY and implausible, so the data looks malformed or fabricated rather than a real historical series for the requested token.; flip overturned by adjudicator: The body contains a real candle for the requested token address and chain with plausible OHLC values; the auditor's objection rests on a bucket timestamp of 2026-12-30, but the observedAt in meta (179; delivered with caveat: The response contains only a single candle whose open price is 2.4e-10 and close 3.2e-6 with a bucket start of 2026-12-30, which is later than TODAY and implausible, so the data looks malformed or fabricated rather than a real historical series for the requested token.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x6a6b53ffda2ff6fd9e006530365673739ca3c91bc39f1cc673203db19e37746d",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x8113176ea2435dac1eed4c6b2193e91717bebac436e5137432f90fa2b3312571",
+   "delivered": false,
+   "outcome": "seller_error",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The market field is null and the statistics show zero trading activity, with the token flagged TOKEN_UNSUPPORTED, so no real price, market cap, or volume data was returned for this token.; class confirmed by adjudicator",
+   "provenance": "probation",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x1a0574254b4a477c68223fc009505c950f1c7b82dd53841265b0bfb6ff451cce",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x36fe01b963e0c72dc1ed3a76e5e4eea93df39937cc6000195a7dfc76fbdd7c93",
+   "delivered": true,
+   "outcome": "delivered_empty",
+   "reason": "delivered_empty: envelope-only body (no substantive payload)",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x056662598f93680b8c82e8d337fd7c722d5bfd432d0520afed88bf43eb11bf37",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x4ba71c0ff63c8e058910bc39f130238f6eb9fca77df50103b4aaa81a678ba507",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Price, market cap and 24h volume are reported as zero and the warnings flag zero liquidity, so the market figures are effectively empty for this token.",
+   "provenance": "probation",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xb327f78a032d79c6e7eb9f2dccab6eba9518f98b78a4d0887e8a2c9d0e8e53f8",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x29f9f85644297ff2e235d502cdf8e06dc1efd76e8a8316574e8f7341e2013ee4",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The response contains only a single 12h candle, so the historical range is very thin for a 'historical candles' request.",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
