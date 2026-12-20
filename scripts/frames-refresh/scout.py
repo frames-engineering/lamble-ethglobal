@@ -262,15 +262,34 @@ def saved_batches(run):
     return out
 
 
+def usable_post(tw):
+    if not isinstance(tw, dict) or not re.fullmatch(r'[0-9]{1,25}', str(tw.get('id'))): return False
+    author = tw.get('author')
+    if not isinstance(author, dict) or not isinstance(author.get('screen_name'), str): return False
+    if not SCREEN_NAME.fullmatch(author['screen_name']) or not isinstance(author.get('name') or '', str): return False
+    if not isinstance(tw.get('text'), str) or not tw['text'].strip(): return False
+    return tw.get('created_at') is None or isinstance(tw['created_at'], str)
+
+
 def saved_posts(batches):
-    posts = {}
+    """Index delivered posts and distinguish a successful empty search from a failed call."""
+    posts, checked = {}, set()
     for b in ('e1', 'e2'):
         if b not in batches: continue
         resp, req = batches[b]
         for c in resp['result']['calls']:
-            for tw in (c.get('body') or {}).get('tweets') or []:
-                posts[(b, c['seq'], str(tw.get('id')))] = (tw, req['calls'][c['seq']]['args'].get('words'))
-    return posts
+            body = c.get('body')
+            if c.get('delivered') is not True or not isinstance(body, dict): continue
+            if c.get('outcome', 'delivered') not in ('delivered', 'delivered_empty', 'delivered_with_caveats'): continue
+            tweets = body.get('tweets')
+            if not isinstance(tweets, list) or body.get('error') or body.get('errors'): continue
+            seq = c['seq']
+            usable = [tw for tw in tweets if usable_post(tw)]
+            if tweets and not usable: continue
+            checked.add((b, seq))
+            for tw in usable:
+                posts[(b, seq, str(tw['id']))] = (tw, req['calls'][seq]['args'].get('words'))
+    return posts, checked
 
 
 def source_record(ref, posts, run):
@@ -286,13 +305,15 @@ def source_record(ref, posts, run):
                 createdAt=tw.get('created_at'), text=(tw.get('text') or '')[:280], query=query, ref=f'{b}:{seq}', evidence=f'{rel(run)}/raw/{b}.json')
 
 
-def validated_decisions(run, escalated, posts, have_e1):
+def validated_decisions(run, escalated, posts, checked):
     path = run / 'decisions.json'
     decisions = read(path) if path.exists() else {}
     if not isinstance(decisions, dict): fail('decisions.json must be an object keyed by cluster id')
     ids = {e['clusterId'] for e in escalated}
     if unknown := sorted(set(decisions) - ids): fail(f'decisions.json decides themes this run did not escalate: {unknown}')
-    if have_e1 and (missing := sorted(ids - set(decisions))): fail(f'decisions.json needs a decision for every escalated theme; missing {missing}')
+    required = {e['clusterId'] for e in escalated if ('e1', e['seq']) in checked}
+    if unsupported := sorted(set(decisions) - required): fail(f'omit decisions without a successful story search: {unsupported}')
+    if missing := sorted(required - set(decisions)): fail(f'decisions.json needs a decision for every successful search; missing {missing}')
     out = {}
     for cid, d in decisions.items():
         if d.get('decision') not in ('confirmed', 'rejected', 'deferred'): fail(f'{cid}: decision must be confirmed, rejected or deferred')
@@ -300,7 +321,6 @@ def validated_decisions(run, escalated, posts, have_e1):
         if not 10 <= len(reason) <= 500: fail(f'{cid}: reason must be 10-500 characters')
         rec = dict(status=d['decision'], reason=reason, title=None, sourceSays=None, sources=[])
         if d['decision'] == 'confirmed':
-            if not have_e1: fail(f'{cid}: confirmed without a saved story search')
             title, says = (d.get('title') or '').strip(), (d.get('sourceSays') or '').strip()
             if not 3 <= len(title) <= 80: fail(f'{cid}: confirmed needs a title of 3-80 characters')
             if not 20 <= len(says) <= 280: fail(f'{cid}: confirmed needs sourceSays of 20-280 characters (what the sources say, attributed)')
@@ -340,10 +360,9 @@ def publish(args):
     if not (run / 'escalated.json').exists() or not (run / 'discovery.json').exists(): fail('run scout.py check first')
     esc = read(run / 'escalated.json')
     batches = saved_batches(run)
-    have_e1 = 'e1' in batches
     if (run / 'raw/e1-request.json').exists() != bool(esc['escalated']): fail('escalated.json and raw/e1-request.json disagree; re-run scout.py check')
-    posts = saved_posts(batches)
-    decisions = validated_decisions(run, esc['escalated'], posts, have_e1)
+    posts, checked = saved_posts(batches)
+    decisions = validated_decisions(run, esc['escalated'], posts, checked)
     disc = read(run / 'discovery.json'); cands = {c['tokenId']: c for c in disc['candidates']}
     memory, daily, narr = load_spotted(), daily_decisions(base), narrative_names(base)
     tracked_tokens = {u['tokenId']: u['narrativeId'] for u in REG['poolUniverse']}

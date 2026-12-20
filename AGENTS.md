@@ -15,3 +15,10 @@ With Node 24, run `npm ci`, `npm run lint`, `npm test`, `npm run build`, and
 `node scripts/deploy/smoke.mjs http://127.0.0.1:3100`. The smoke test uses committed
 release data and public routes and needs no provider keys. The same script can
 check the live domain without publishing a deployment.
+
+## Verify Scout offline
+
+Run `node --experimental-strip-types --no-warnings --test tests/lamble/scout.test.ts`
+with Node 24 and Python 3. The tests run the Scout CLI in temporary directories,
+check publication and the next hour's search plan, then clean up automatically.
+Expect zero failures. No provider calls or credentials are needed.

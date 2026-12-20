@@ -54,28 +54,28 @@ function answer(run: string, batch: string, body: (seq: number, call: { id: stri
 const SOL = "So11111111111111111111111111111111111111112";
 const coins = [1, 2, 3].map((i) => ({ address: `Zorb${i}LaXzorbLaXzorbLaXzorbLaXzorb${i}pump`, symbol: `ZBX${i}`, volume: 300_000 * i }));
 
-function syntheticSweep(run: string) {
+function syntheticSweep(run: string, tokens = coins) {
   const t = runTime(path.basename(run));
   answer(
     run,
     "d1",
     (_seq, call) => {
       const aliases = [...String(call.args.query).matchAll(/(\w+):filterTokens\(/g)].map((m) => m[1]!);
-      const rows = coins.map((c) => ({ pair: { address: `pool${c.symbol}`, token0: c.address, token1: SOL, networkId: 1399811149, createdAt: t - 7200 }, priceUSD: "0.0004", circulatingMarketCap: "400000", change24: "2.5", volume24: String(c.volume), liquidity: "50000" }));
+      const rows = tokens.map((c) => ({ pair: { address: `pool${c.symbol}`, token0: c.address, token1: SOL, networkId: 1399811149, createdAt: t - 7200 }, priceUSD: "0.0004", circulatingMarketCap: "400000", change24: "2.5", volume24: String(c.volume), liquidity: "50000" }));
       return { data: Object.fromEntries((aliases.length ? aliases : ["filterTokens"]).map((a) => [a, { results: a === "solana_fresh" ? rows : [] }])) };
     },
     25,
   );
 }
 
-function syntheticNames(run: string) {
+function syntheticNames(run: string, tokens: (typeof coins[number] & { theme?: string })[] = coins) {
   answer(
     run,
     "d2",
     () => ({
       data: {
         t0: [
-          ...coins.map((c) => ({ address: c.address, name: `Zorblax ${c.symbol}`, symbol: c.symbol, networkId: 1399811149, info: { description: "" }, launchpad: { launchpadName: "Pump.fun" } })),
+          ...tokens.map((c) => ({ address: c.address, name: `${c.theme ?? "Zorblax"} ${c.symbol}`, symbol: c.symbol, networkId: 1399811149, info: { description: "" }, launchpad: { launchpadName: "Pump.fun" } })),
           { address: SOL, name: "Wrapped SOL", symbol: "SOL", networkId: 1399811149, info: { description: "" }, launchpad: null },
         ],
       },
@@ -190,6 +190,94 @@ test("a new theme is checked once, published only with its sources, and remember
     assert.equal(json(path.join(s.live, "scout-ledger.json")).days[new Date(t2 * 1000).toISOString().slice(0, 10)].runs[runName(t2)], 25 + 7);
   } finally {
     delete process.env.LAMBLE_LIVE_DIR;
+    s.done();
+  }
+});
+
+test("a text seller error leaves the theme unchecked and eligible next hour without losing coins or spend", () => {
+  const s = sandbox();
+  try {
+    const t = BASE_T + 3600;
+    const sweep = (at: number) => {
+      const run = startRun(s, at);
+      syntheticSweep(run);
+      assert.equal(s.py("names", run).status, 0);
+      syntheticNames(run);
+      const check = s.py("check", run);
+      assert.equal(check.status, 0, check.stderr);
+      assert.ok(JSON.parse(check.stdout).toDecide.some((e: { clusterId: string }) => e.clusterId === "k-zorblax"));
+      return run;
+    };
+    const run = sweep(t);
+    answer(run, "e1", () => "error code: 502", 0);
+    const file = path.join(run, "raw/e1.json");
+    const batch = json(file);
+    for (const call of batch.result.calls) Object.assign(call, { delivered: false, outcome: "seller_error" });
+    writeFileSync(file, JSON.stringify(batch));
+    assert.equal(s.py("record", run).status, 0);
+    const pub = s.py("publish", run);
+    assert.equal(pub.status, 0, pub.stderr);
+    const summary = JSON.parse(pub.stdout);
+    assert.deepEqual(summary.public, { coins: 3, leads: 0 });
+    assert.equal(summary.dayCredits, 25 + 7);
+    const lead = json(path.join(s.live, "spotted.json")).leads.find((l: { id: string }) => l.id === "k-zorblax");
+    assert.equal(lead.status, "spotted");
+    assert.equal(lead.checkedAt, null);
+    for (const body of ["error code: 502", { tweets: "bad list" }, { tweets: [null, { id: "1" }] }]) {
+      answer(run, "e1", () => body, 0);
+      const malformed = s.py("publish", run);
+      assert.equal(malformed.status, 0, malformed.stderr);
+      assert.equal(JSON.parse(malformed.stdout).leads.spotted, 1);
+    }
+    sweep(t + 3600);
+  } finally {
+    s.done();
+  }
+});
+
+test("mixed searches require decisions only for delivered themes and reject failed sources", () => {
+  const s = sandbox();
+  try {
+    const t = BASE_T + 3600;
+    const run = startRun(s, t);
+    const both = [...coins, ...coins.map((c) => ({ ...c, address: c.address.replace("Zorb", "Test"), symbol: `ABC${c.symbol.slice(-1)}`, theme: "Quuxland" }))];
+    syntheticSweep(run, both);
+    assert.equal(s.py("names", run).status, 0);
+    syntheticNames(run, both);
+    const check = s.py("check", run);
+    assert.equal(check.status, 0, check.stderr);
+    const queries = json(path.join(run, "raw/e1-request.json")).calls.map((c: { args: { words: string } }) => c.args.words);
+    assert.deepEqual(queries, ["quuxland $ABC3", "zorblax $ZBX3"]);
+    answer(run, "e1", () => ({ tweets: [] }), 11);
+    const file = path.join(run, "raw/e1.json");
+    const batch = json(file);
+    const [failed, ok] = batch.result.calls;
+    Object.assign(failed, { delivered: false, outcome: "seller_error", body: { tweets: [post("101", "Undelivered post", t)] } });
+    writeFileSync(file, JSON.stringify(batch));
+    assert.match(s.py("publish", run).stderr, /missing .*k-zorblax/, "a delivered empty list still needs a decision");
+    ok.body.tweets = [null, "bad row", { id: "102", author: "bad" }, post("103", "Zorblax festival announced", t)];
+    writeFileSync(file, JSON.stringify(batch));
+    assert.equal(s.py("followups", run, "Zorblax festival").status, 0);
+    answer(run, "e2", () => "error code: 502", 0);
+    const decide = (ref: string, extra = {}) => writeFileSync(path.join(run, "decisions.json"), JSON.stringify({
+      "k-zorblax": { decision: "confirmed", title: "Zorblax festival", sourceSays: "A post announces the Zorblax festival.", sources: [ref], reason: "One festival announcement." }, ...extra,
+    }));
+    decide("e1:1#103", { "k-quuxland": { decision: "deferred", reason: "Search unavailable." } });
+    assert.match(s.py("publish", run).stderr, /omit decisions .*k-quuxland/);
+    for (const ref of ["e1:0#101", "e1:1#102", "e2:0#103"]) {
+      decide(ref);
+      assert.match(s.py("publish", run).stderr, /not a post saved/);
+    }
+    decide("e1:1#103");
+    const pub = s.py("publish", run);
+    assert.equal(pub.status, 0, pub.stderr);
+    assert.equal(JSON.parse(pub.stdout).credits, 25 + 7 + 11);
+    const [confirmed, unchecked] = json(path.join(s.live, "spotted.json")).leads;
+    assert.equal(confirmed.status, "confirmed");
+    assert.equal(confirmed.sources[0].query, queries[1]);
+    assert.equal(unchecked.status, "spotted");
+    assert.equal(unchecked.checkedAt, null);
+  } finally {
     s.done();
   }
 });

@@ -46,10 +46,12 @@ exactly as in the daily routine: invoke each `raw/<batch>-request.json` with `fr
 3. **Check.** `python3 scripts/frames-refresh/scout.py check $RUN`. It prints the themes to decide (each with its
    coins, launchpads, pool ages and descriptions, and its search `e1:<seq>`) and writes `raw/e1-request.json` when
    there is at least one. No themes to decide: go to step 5 with no `decisions.json`.
-4. **Decide.** Call and save `e1`. Read every post the search returned for each theme. Optionally, when a decision
-   needs it, `python3 scripts/frames-refresh/scout.py followups $RUN "<query>" ["<query>"]` (at most two
-   searches, for example the coin's own handle or the story's subject without the ticker); call and save `e2`.
-   Write `$RUN/decisions.json` with one entry per theme `check` listed (rules below).
+4. **Decide.** Call and save `e1`. Match themes to calls by `seq`. A completed batch can contain failed calls.
+   Read the posts for each delivered search. Skip failed calls and malformed results, including text errors.
+   For a theme with a successful search that needs more context, use
+   `python3 scripts/frames-refresh/scout.py followups $RUN "<query>" ["<query>"]` (at most two searches),
+   then call and save `e2`. Cite only delivered posts. Write `$RUN/decisions.json` for the themes below.
+   If all searches failed, go straight to publish without `decisions.json`.
 5. **Publish.** `python3 scripts/frames-refresh/scout.py publish $RUN`. It validates the decisions against the saved
    posts and writes `data/live/spotted.json` and `data/live/scout-ledger.json`. A refusal names what to fix; fix
    `decisions.json`, never the script's checks. If it cannot be fixed in this run, do not publish: go to step 6
@@ -64,8 +66,9 @@ exactly as in the daily routine: invoke each `raw/<batch>-request.json` with `fr
 
 ## Deciding a theme
 
-Every theme `check` lists needs exactly one decision. The bar is the daily run's `narrativeRules.newNarrative`
-story test, applied to what this run's searches returned:
+Give each theme with a successful `e1` search exactly one decision, including a delivered empty `tweets` list.
+Omit themes whose searches failed or returned only malformed posts. They keep their prior state and remain
+eligible for the next check. Apply the daily run's `narrativeRules.newNarrative` story test to the saved posts.
 
 - **confirmed:** at least one saved post is *about the story itself* (an event, a person, a product, a public
   meme with an origin), not merely a promotion of the coin. Contract-address shills, call-group "entry/peak/150x"
@@ -109,6 +112,7 @@ the lead into a tracked one linked to its narrative, `rejected` hides it.
 |---|---|
 | `start` exits 1 (`scout day budget`) | Stop. Nothing to publish; the next day's budget starts at 00:00 UTC. |
 | A batch fails, is refunded or returns `amount_exceeds_cap` | Do not retry in this run. Without `d1` or `d2`: publish nothing, run `record` and ship the raw files and the ledger (step 6). Without `e1`: skip step 4 and publish (themes stay unchecked and are checked next hour). |
+| Some or all calls in a completed `e1` or `e2` fail | Keep the batch for accounting. Skip failed calls without retrying, decide only themes with successful `e1` searches and publish the sweep. |
 | `publish` refuses | Fix `decisions.json` (missing decision, unsaved post, blocked source). Never edit the checks. If it cannot be fixed, run `record` and ship without `spotted.json`. |
 | Merge conflict on `data/live/` | Rebase on `main`, re-run `publish`, commit, push. Never merge over a newer `spotted.json`. |
 | The site shows "The hourly scout has not reported since …" | The latest file is more than 3 hours old: the routine is failing or paused. The page checks this against the reader's clock too, so it says so even when no deploy has happened since. The daily refresh is unaffected. |
@@ -142,8 +146,8 @@ PROCEDURE
    e1 (and at most one e2 of follow-ups) only for the themes check lists, decisions.json, publish, ship. If the
    run stops after any paid call without publishing, run `scout.py record` and still ship the raw files and the
    ledger, so the day's budget counts what was spent.
-2. Decide every listed theme by the rules in "Deciding a theme". A post is a claim, not verification; name the
-   story, attribute what posts say, cite only posts you read in this run's saved searches.
+2. Decide only themes with successful e1 searches by the rules in "Deciding a theme". Publish even if all
+   searches failed. Attribute claims and cite only posts you read in this run's delivered results.
 3. Checks (all must pass): `node --experimental-strip-types --no-warnings --test tests/lamble/scout.test.ts`,
    `git diff --check` after staging, the diff touches only research/scout/ and data/live/, and no credentials in
    raw files. Commit with a clear message ending with the attribution lines your environment specifies, push, open
