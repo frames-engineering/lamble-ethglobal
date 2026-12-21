@@ -1,0 +1,843 @@
+{
+ "run_id": "run_cce92956e23a47b59377d6aa1235a828",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 7,
+  "budget_credits": 10,
+  "balance_credits": 904698,
+  "monthly_grant_credits": 90000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 1,
+  "delivered": 1,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "mpp.codex.post.graphql",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 17429,
+     "stored_chars": 17429,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "mpp.codex.post.graphql",
+     "amount": "0.001",
+     "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+     "currency": "USDC.e",
+     "network": "tempo",
+     "tx_hash": "0x4f17ecaf2c2887986bd5c6ba9f0e11367944f66568d07e3ab773b28ba1283cf1",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Some requested token entries are null (t1 includes a null item) and the set covers many unrelated tokens beyond the specific addresses asked for, so the buyer should match results to their exact inputs."
+    },
+    "body": {
+     "data": {
+      "t0": [
+       {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Solana",
+        "symbol": "SOL",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Solana is a high-performance Layer 1 blockchain built for mass adoption, offering a fast and low-cost environment for decentralized applications. Wrapped Solana is a tradeable version of SOL used across the Solana blockchain."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+        "name": "jelly-my-jelly",
+        "symbol": "jellyjelly",
+        "networkId": 1399811149,
+        "info": {
+         "description": "from these cats"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+        "name": "USELESS COIN",
+        "symbol": "USELESS",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Do nothing. Get Everything. Useless."
+        },
+        "launchpad": {
+         "launchpadName": "LaunchLab"
+        }
+       },
+       {
+        "address": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+        "name": "Frogboy Memes",
+        "symbol": "FROGBOY",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Artist Frogboy Memes"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+        "name": "Solana Classic",
+        "symbol": "SOLC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "An independent devnet that keeps Solana\u2019s original Proof of History clock and records validator votes on the ledger."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
+        "name": "Misanthropic",
+        "symbol": "MISANTHROPIC",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+        "name": "Nietzschean Penguin",
+        "symbol": "PENGUIN",
+        "networkId": 1399811149,
+        "info": {
+         "description": "This Penguin is blowing up right now...\n\nThe tiktok comments are calling him the \"Nietzschean Penguin\" he turns his back on the colony, and away from the hunting grounds in search of something greater in spite of certain death."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+        "name": "Instar",
+        "symbol": "INSTAR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Instar is an AI that starts with no body. It researches, designs and buys its own robot body, part by part, with this token's creator rewards. A Lamport Robotics project."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+        "name": "AgenC",
+        "symbol": "AgenC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Privacy-preserving AI agent coordination protocol with ZK proofs on Solana."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+        "name": "\uce58\uc988\ud638\ub791\uc774",
+        "symbol": "Cheese",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "EM3kBrFGgey6xhF8i6ZGZTrpqtiLr22LbA7dRPgipump",
+        "name": "CashmereLabs",
+        "symbol": "CSM",
+        "networkId": 1399811149,
+        "info": {
+         "description": "CashmereLabs"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "4s5REbSFtPi2CVNQHz9r86HoYFjW1r6b7AM6fnFypump",
+        "name": "Variational",
+        "symbol": "VAR",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Variational"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+        "name": "Sakura ",
+        "symbol": "SAKURA ",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
+        "name": "Lamport Robotics",
+        "symbol": "LAMPORT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Lamport Robotics is a robotics company building machines for people who live onchain. Our first product is Pincer1, a six-legged robot that holds your crypto and only signs when it recognizes you. More robots and software are on the way."
+        },
+        "launchpad": {
+         "launchpadName": "LaunchLab"
+        }
+       },
+       {
+        "address": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+        "name": "SixM",
+        "symbol": "SixM",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump",
+        "name": "EIM1",
+        "symbol": "DAUGHTER",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+        "name": "OpenAI PreStock",
+        "symbol": "OPENAI",
+        "networkId": 1399811149,
+        "info": {
+         "description": "OPENAI is a tokenized pre-IPO equity token representing economic exposure to OpenAI through Special Purpose Vehicle holdings on Solana. It is used to trade fractional ownership in the company with no minimum investment, enabling instant settlement and continuous price discovery. Owning the token does not confer ownership rights, voting privileges, or dividends, but allows retail investors to gain exposure to OpenAI's valuation before it becomes publicly traded."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump",
+        "name": "United States Federal Fund",
+        "symbol": "USFF",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+        "name": "Peanut the Squirrel ",
+        "symbol": "Pnut ",
+        "networkId": 1399811149,
+        "info": {
+         "description": "It\u2019s our job to help save peanut the squirrel! Sign the petition! "
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "3ifeawS4rVxJaC7aLaCCLKeXLjj4k7ye3hZn1XEbpump",
+        "name": "Teneo Protocol",
+        "symbol": "TENEO",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Teneo Protocol"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Dgzk4v7M3g7FdpYWR6AVuevD26wqhFka3NXDnMHHpump",
+        "name": "xpayllc",
+        "symbol": "XPAY",
+        "networkId": 1399811149,
+        "info": {
+         "description": "xpayllc"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
+        "name": "Dariowa",
+        "symbol": "Dariowa",
+        "networkId": 1399811149,
+        "info": {
+         "description": "FuckDario has reportedly surpassed 70M clicks and is going absolutely VIRAL."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+        "name": "DogWifJob",
+        "symbol": "JOB",
+        "networkId": 1399811149,
+        "info": {
+         "description": "IT'S\nLITERALLY\nJUST A DOG\nWIF A JOB."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+        "name": "Etchy",
+        "symbol": "ETCHY",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Bitcoin Runes at Solana speed."
+        },
+        "launchpad": {
+         "launchpadName": "MeteoraDBC"
+        }
+       },
+       {
+        "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+        "name": "TwoStrangers",
+        "symbol": "TWO",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump",
+        "name": "PROJECT 2027",
+        "symbol": "P27",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Project 2027 is the future"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
+        "name": "Santa Pepe",
+        "symbol": "SPEPE",
+        "networkId": 1399811149,
+        "info": {
+         "description": "smug santa pepe here. delivering green candles to every nice wallet on solana"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "mio6CmdWvZBrAnnUcuynrUPuTTBdcohiJ6hCmEhpump",
+        "name": "Folio",
+        "symbol": "FOLIO",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Folio"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9PKqhtDLF4HyyQFypYSg4TRGpCVi3794hVCqeqeEMkWr",
+        "name": "updog",
+        "symbol": "updog",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "MeteoraDBC"
+        }
+       },
+       {
+        "address": "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump",
+        "name": "Butthole Coin",
+        "symbol": "BUTTHOLE",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Hold Butthole Coin, and earn Anthropic"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH",
+        "name": "RUNEWORLD",
+        "symbol": "RUNES",
+        "networkId": 1399811149,
+        "info": {
+         "description": "A multiplayer pixel RPG where you mine, build, trade and raid rival islands."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Wrapped BTC (Wormhole) is WBTC bridged from Ethereum to Solana through the Wormhole Portal bridge. Each token is backed 1:1 by WBTC locked in the Wormhole contract on Ethereum, and WBTC itself is backed 1:1 by bitcoin held by BitGo. It is separate from native WBTC on Ethereum and from other bridged BTC tokens on Solana."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+        "name": "effective optimism",
+        "symbol": "e/opt",
+        "networkId": 1399811149,
+        "info": {
+         "description": "e/opt \u2014 Effective Optimism\n\nOptimism isn't just believing things will get better. It's acting like they can, and making it happen.\n\nEffective Optimism is the mindset that turns possibility into reality. In a world obsessed with doom, negativity and what's going wrong, we're betting on what's possible.\n\nLess doomerism. More building. More believing. More doing.\n\nThe future isn't something we wait for. It's something we create.\n\nStay optimistic. Be effective.\n\n$e/opt \u2600\ufe0f\n\nAs coined by David Sholz"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+        "name": "Griffain",
+        "symbol": "GRIFFAIN",
+        "networkId": 1399811149,
+        "info": {
+         "description": "GRIFFAIN is a memecoin on Solana tied to the now-inactive Griffain AI agent platform. It was used to access platform features and participate in community activity. The platform has shut down, and GRIFFAIN now trades as a speculative asset."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+        "name": "Claudia",
+        "symbol": "CLAUDIA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Your own AI agent,\nhovering over the market."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump",
+        "name": "PROJECT 2027",
+        "symbol": "P27",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Project 2027 is the future"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
+        "name": "Afterparty",
+        "symbol": "PARTY",
+        "networkId": 1399811149,
+        "info": {
+         "description": "A game everyone prompts.\n\nsay words. watch the AI build."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
+        "name": "pearl",
+        "symbol": "PEARL",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Personal Sovereign Intelligence.\n\nPearl gives you control of 400+ models and 2,600+ decentralized agents, while keeping your history and intelligence in your hands.\n\nPay per prompt with x402 and fund with USDC across 15 chains."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Dyv6cKX4ZDhRxWBc8oYCFBXt11oc9mjn8SGLHygypump",
+        "name": "updog",
+        "symbol": "updog",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+        "name": "SpaceX - Backpack Securities",
+        "symbol": "SPCX",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Founded in 2002 and commonly known as SpaceX, the Space Exploration Technologies Corporation designs, manufactures, and operates a family of reusable rockets to launch various payloads into Earth orbit for government and commercial customers. Starting in 2019, the company began launching a constellation of its own communication satellites to provide mobile broadband and wireless services under the Starlink brand. In early 2026, the company acquired xAI from its founder, Elon Musk, which operates a large language artificial intelligence model named Grok, a gigawatt-scale data center called Colossus, and the social media network X."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+        "name": "Big Titty Coin",
+        "symbol": "BTC",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump",
+        "name": "GTA6 MultiPlayer FrameWork",
+        "symbol": "FASTERMP",
+        "networkId": 1399811149,
+        "info": {
+         "description": "FasterMP is an open-source, community-driven multiplayer framework built for performance, freedom and innovation. Featuring dedicated servers, custom game modes, active community development and experimental cross-platform multiplayer, FasterMP is building the next generation of GTA multiplayer."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+        "name": "NotInEmploymentEducationTraining",
+        "symbol": "neet",
+        "networkId": 1399811149,
+        "info": {
+         "description": "neet supremacy"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
+        "name": "Inutility",
+        "symbol": "INUTILITY",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "StonkFun"
+        }
+       },
+       {
+        "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "name": "Tether USDt",
+        "symbol": "USDT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "USDt is a USD-pegged stablecoin issued by Tether. It is used for payments, trading, and as collateral across decentralized finance protocols on multiple blockchains. As one of the earliest stablecoins, it helped establish the model of maintaining a digital asset's value through reserves of fiat currency and other liquid assets."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "TpKWxbgjhu3dTbo3vJyeYg8TRqbS6YKcG3CTDVWpump",
+        "name": "National Oil Fund",
+        "symbol": "NOF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The Tokenization of Oil Reserves"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+        "name": "Skynet",
+        "symbol": "SKYNET",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Skynet is coming."
+        },
+        "launchpad": {
+         "launchpadName": "StonkFun"
+        }
+       },
+       {
+        "address": "HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump",
+        "name": "Smartest Country",
+        "symbol": "SC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "1v1 anyone in general knowledge from a random country in the world - find out which country is the smartest!"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+        "name": "FLOAT",
+        "symbol": "FLOAT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Keeping tokenized markets\nafloat."
+        },
+        "launchpad": {
+         "launchpadName": "LaunchLab"
+        }
+       },
+       {
+        "address": "Cz3LEhsv5enHmwomeZG5JUcvNU7rRK52oXkkrm3Tpump",
+        "name": "GTFS",
+        "symbol": "GTFS",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Global Trust Fund System"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+        "name": "Fartcoin",
+        "symbol": "FARTCOIN",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Hot air rises"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
+        "name": "Demon Gates",
+        "symbol": "SLUSH",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "14HmzsV2x8CZxFa9UBYhzAWhKV36xjQCB5VyRVuJpump",
+        "name": "USFF",
+        "symbol": "USFF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Official United States Federal Fund."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "nCCavdnbMmES3rCE4PKtxhphvCGuyJqBHm93zNHpump",
+        "name": "NBC",
+        "symbol": "NBC",
+        "networkId": 1399811149,
+        "info": {
+         "description": "National Banking Currency"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "HKzqchyHpkRTdQ2m8KibZqMNEUtGny35Y584XWdpump",
+        "name": "Cybercab Hostage",
+        "symbol": "CATCAB",
+        "networkId": 1399811149,
+        "info": {
+         "description": "An autonomous Tesla Cybercab is held completely hostage at night by a small, stubborn stray cat sitting dead center in the middle of the road."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+        "name": "Rattle Client",
+        "symbol": "RATTLE",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Solana Toolchain written in Rattle. Verifiable Tools for the Solana Ecosystem."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "72SobXLkZ1JjByvoUGi18u6GdFgTiqqYjADGDjGHpump",
+        "name": "ABF",
+        "symbol": "ABF",
+        "networkId": 1399811149,
+        "info": {
+         "description": "ABF (ABF)"
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump",
+        "name": "Antgentic",
+        "symbol": "ANTG",
+        "networkId": 1399811149,
+        "info": {
+         "description": "The first generation of living Claude powered tokens."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+        "name": "Anthropic - Backpack Securities",
+        "symbol": "ANT",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Tokenized shares of Anthropic (ANT)."
+        },
+        "launchpad": null
+       },
+       {
+        "address": "ati9YYwYxavJA7Qboq6szbzgiDZ5G68aF4RbdMepump",
+        "name": "ABF",
+        "symbol": "ABF",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       }
+      ],
+      "t1": [
+       {
+        "address": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
+        "name": "The Lord of the Chips",
+        "symbol": "PRECIOUS",
+        "networkId": 1399811149,
+        "info": {
+         "description": "One chip to rule them all. We wants it, precious. We checks the price. We hates it."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+        "name": "Laura Sats",
+        "symbol": "LAURA",
+        "networkId": 1399811149,
+        "info": {
+         "description": "Laura is a viral AI character created by user @AlexesNakamoto. \n\nAll fees generated by $LAURA are directed to the creator Alex, who has given her a soul and made her a popular face among the Bitcoin community:\n\nMichael Saylor - \u201cit\u2019s going up forever Laura\u201d."
+        },
+        "launchpad": {
+         "launchpadName": "Pump.fun"
+        }
+       },
+       {
+        "address": "HBq1Z9SZUZcH6iJcGwjffRrPFfHcMCtLAFiC2QWD94BN",
+        "name": "So-kun",
+        "symbol": "SO",
+        "networkId": 1399811149,
+        "info": {
+         "description": ""
+        },
+        "launchpad": {
+         "launchpadName": "MeteoraDBC"
+        }
+       },
+       null
+      ]
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_cce92956e23a47b59377d6aa1235a828/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.001007,
+  "tool_cost_usd": 0.001,
+  "frames_fee_usd": 0.000301,
+  "total_cost_usd": 0.002308,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 9377,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 138,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.001007,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "mpp.codex.post.graphql",
+   "title": "Codex \u2014 POST /graphql",
+   "capability": "graphql",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "mpp.codex.post.graphql",
+   "amount": "0.001",
+   "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+   "currency": "USDC.e",
+   "network": "tempo",
+   "tx_hash": "0x4f17ecaf2c2887986bd5c6ba9f0e11367944f66568d07e3ab773b28ba1283cf1",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Some requested token entries are null (t1 includes a null item) and the set covers many unrelated tokens beyond the specific addresses asked for, so the buyer should match results to their exact inputs."
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
