@@ -1,0 +1,804 @@
+{
+ "run_id": "run_58d00605c1c34b97a088230f09af9622",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 7,
+  "budget_credits": 10,
+  "balance_credits": 902126,
+  "monthly_grant_credits": 130000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 1,
+  "delivered": 1,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0.005,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15 + $0.005. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15 with no per-call fee; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15 + $0.005)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "mpp.codex.post.graphql",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 16706,
+     "stored_chars": 16706,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "mpp.codex.post.graphql",
+     "amount": "0.001",
+     "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+     "currency": "USDC.e",
+     "network": "tempo",
+     "tx_hash": "0x9581336ccb46db78650478779a8d3baf0839d69ccb8f01b14020e05d63ff024f",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Results are token-pair matches for the search phrases and many appear to be low-liquidity or zero-volume tokens with names only loosely tied to the query terms, so relevance to the intended tokens is uncertain."
+    },
+    "body": {
+     "data": {
+      "mian": {
+       "results": [
+        {
+         "pair": {
+          "address": "0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78",
+          "token0": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+          "token1": "0x8a01da0a917d6478fe45779d31f512f304e38129",
+          "networkId": 56,
+          "createdAt": 1797502988
+         },
+         "priceUSD": "4.94246556864e-3",
+         "circulatingMarketCap": "4942466",
+         "change24": "-0.09043817063373018",
+         "volume24": "1414453",
+         "liquidity": "280590"
+        },
+        {
+         "pair": {
+          "address": "0x6f52c0e0cad6dd750ee42e094c088f827f45d11d",
+          "token0": "0x2058985bd8ce4f5fe7166755f75eb9a349b57777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1797769032
+         },
+         "priceUSD": "2.1426228739e-5",
+         "circulatingMarketCap": "20731",
+         "change24": "-0.593293068040756",
+         "volume24": "90128",
+         "liquidity": "5707"
+        },
+        {
+         "pair": {
+          "address": "0x4f435af46248cf1e58176f68d5d4225b8fa98cd1",
+          "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "token1": "0xfbc1714588a52ef4bf4a32ad29945ff22dfd7777",
+          "networkId": 56,
+          "createdAt": 1797837448
+         },
+         "priceUSD": "2.66347878105e-5",
+         "circulatingMarketCap": "25902",
+         "change24": "6.298503392152366",
+         "volume24": "61147",
+         "liquidity": "6139"
+        },
+        {
+         "pair": {
+          "address": "0xb88df9caccecd9a82e4349424f406636d827345c",
+          "token0": "0x90f697349ff65ab2c49f7e499a1227c4df937777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797503523
+         },
+         "priceUSD": "1.78628791591e-5",
+         "circulatingMarketCap": "17863",
+         "change24": "-0.41033580618300586",
+         "volume24": "29730",
+         "liquidity": "5731"
+        },
+        {
+         "pair": {
+          "address": "0xd4db4ab7eacc04249836a75d203aa93b977e444c",
+          "token0": "0x3a32137136ef378789b35e788bf58985808f7777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797503025
+         },
+         "priceUSD": "2.15837944875e-5",
+         "circulatingMarketCap": "21584",
+         "change24": "-0.19655752095464926",
+         "volume24": "24679",
+         "liquidity": "6342"
+        },
+        {
+         "pair": {
+          "address": "0x655d4c36c2ecc29061177db411a9b51c1b8b2f6e",
+          "token0": "0x7f21841c0a5bc6b061b842564b245b2325f47777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1797507003
+         },
+         "priceUSD": "2.74042382898e-5",
+         "circulatingMarketCap": "26471",
+         "change24": "-0.3160063572199617",
+         "volume24": "19845",
+         "liquidity": "6387"
+        },
+        {
+         "pair": {
+          "address": "0x807c0e5d205e1d467f14b711b289f4e8b753d99d",
+          "token0": "0x28fd545d116692e2fe74c084ae7a34ad54b67777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797502843
+         },
+         "priceUSD": "1.31690388193e-5",
+         "circulatingMarketCap": "13169",
+         "change24": "-0.4488605199680796",
+         "volume24": "19632",
+         "liquidity": "5266"
+        },
+        {
+         "pair": {
+          "address": "0xa2b9706eeafeee9de39cc6e8f1e2970f8a817777",
+          "token0": "0xa2b9706eeafeee9de39cc6e8f1e2970f8a817777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1797839409
+         },
+         "priceUSD": "1.6824846878e-5",
+         "circulatingMarketCap": "16825",
+         "change24": "3.8117444120694364",
+         "volume24": "18910",
+         "liquidity": "4386"
+        },
+        {
+         "pair": {
+          "address": "0xcd37b63a96b4a8519e3d135460efa0649af32799",
+          "token0": "0x467c3279979ce8913ec3f0da766205935b137777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1797671436
+         },
+         "priceUSD": "3.50297162349e-5",
+         "circulatingMarketCap": "34937",
+         "change24": "-0.1950319783716104",
+         "volume24": "9302",
+         "liquidity": "7036"
+        },
+        {
+         "pair": {
+          "address": "0x5e1ddf2ed7d14df3f984250838f6a9c5519002f0",
+          "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "token1": "0xc233b25a67bbe5978ef7de5a5c74129f78ce7777",
+          "networkId": 56,
+          "createdAt": 1797682347
+         },
+         "priceUSD": "1.00563887101e-5",
+         "circulatingMarketCap": "10056",
+         "change24": "-0.4690696670390258",
+         "volume24": "7080",
+         "liquidity": "3849"
+        },
+        {
+         "pair": {
+          "address": "0x3a1c1d4ec8abc798524f2009d335051251dcbf09",
+          "token0": "0x1ecb62fa38df6f2d7fbf08d4b8c2bd8044ff7777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797411425
+         },
+         "priceUSD": "1.06705265543e-5",
+         "circulatingMarketCap": "10671",
+         "change24": "-0.28940992749960326",
+         "volume24": "4860",
+         "liquidity": "4529"
+        },
+        {
+         "pair": {
+          "address": "0x27635367357e936ced635c495babdc9f13681816",
+          "token0": "0x8a01da0a917d6478fe45779d31f512f304e38129",
+          "token1": "0xa9d672836979e6db8e3b50b2b6d14eaf18029999",
+          "networkId": 56,
+          "createdAt": 1797762016
+         },
+         "priceUSD": "1.62828201648e-5",
+         "circulatingMarketCap": "16120",
+         "change24": "-0.732673712688537",
+         "volume24": "4806",
+         "liquidity": "4156"
+        },
+        {
+         "pair": {
+          "address": "0x5dc23dc19cba8a14b5f66f7f3bfb769f45eee5ef",
+          "token0": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "token1": "0xf6e92c8e808979bbc470f3d0dd54f29b2e7a7777",
+          "networkId": 56,
+          "createdAt": 1797502744
+         },
+         "priceUSD": "6.93949085927e-6",
+         "circulatingMarketCap": "6939",
+         "change24": "-0.31506258589028646",
+         "volume24": "2350",
+         "liquidity": "3715"
+        },
+        {
+         "pair": {
+          "address": "0x56a6c0a92597020cb858db493d7c0249a9a46389",
+          "token0": "0x55d398326f99059ff775485246999027b3197955",
+          "token1": "0xe7b05a8c8dd588a35c9a5f191b1e144a71702906",
+          "networkId": 56,
+          "createdAt": 1797571779
+         },
+         "priceUSD": "4.34025755663e-4",
+         "circulatingMarketCap": "4340",
+         "change24": "0.020980965717769348",
+         "volume24": "45",
+         "liquidity": "4200"
+        },
+        {
+         "pair": {
+          "address": "0xa39f6fd3d03d623500f3fbdc37dc9afa508a7777",
+          "token0": "0xa39f6fd3d03d623500f3fbdc37dc9afa508a7777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1781418926
+         },
+         "priceUSD": "3.3856542424e-6",
+         "circulatingMarketCap": "3386",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3386"
+        }
+       ]
+      },
+      "mei": {
+       "results": [
+        {
+         "pair": {
+          "address": "0x6f52c0e0cad6dd750ee42e094c088f827f45d11d",
+          "token0": "0x2058985bd8ce4f5fe7166755f75eb9a349b57777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1797769032
+         },
+         "priceUSD": "2.1426228739e-5",
+         "circulatingMarketCap": "20731",
+         "change24": "-0.593293068040756",
+         "volume24": "90128",
+         "liquidity": "5707"
+        },
+        {
+         "pair": {
+          "address": "0xd4db4ab7eacc04249836a75d203aa93b977e444c",
+          "token0": "0x3a32137136ef378789b35e788bf58985808f7777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797503025
+         },
+         "priceUSD": "2.15837944875e-5",
+         "circulatingMarketCap": "21584",
+         "change24": "-0.19655752095464926",
+         "volume24": "24679",
+         "liquidity": "6342"
+        },
+        {
+         "pair": {
+          "address": "0x655d4c36c2ecc29061177db411a9b51c1b8b2f6e",
+          "token0": "0x7f21841c0a5bc6b061b842564b245b2325f47777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1797507003
+         },
+         "priceUSD": "2.74042382898e-5",
+         "circulatingMarketCap": "26471",
+         "change24": "-0.3160063572199617",
+         "volume24": "19845",
+         "liquidity": "6387"
+        },
+        {
+         "pair": {
+          "address": "0x807c0e5d205e1d467f14b711b289f4e8b753d99d",
+          "token0": "0x28fd545d116692e2fe74c084ae7a34ad54b67777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797502843
+         },
+         "priceUSD": "1.31690388193e-5",
+         "circulatingMarketCap": "13169",
+         "change24": "-0.4488605199680796",
+         "volume24": "19632",
+         "liquidity": "5266"
+        },
+        {
+         "pair": {
+          "address": "0xcd37b63a96b4a8519e3d135460efa0649af32799",
+          "token0": "0x467c3279979ce8913ec3f0da766205935b137777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1797671436
+         },
+         "priceUSD": "3.50297162349e-5",
+         "circulatingMarketCap": "34937",
+         "change24": "-0.1950319783716104",
+         "volume24": "9302",
+         "liquidity": "7036"
+        }
+       ]
+      },
+      "xiang": {
+       "results": [
+        {
+         "pair": {
+          "address": "0xb88df9caccecd9a82e4349424f406636d827345c",
+          "token0": "0x90f697349ff65ab2c49f7e499a1227c4df937777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797503523
+         },
+         "priceUSD": "1.78628791591e-5",
+         "circulatingMarketCap": "17863",
+         "change24": "-0.41033580618300586",
+         "volume24": "29730",
+         "liquidity": "5731"
+        },
+        {
+         "pair": {
+          "address": "0x655d4c36c2ecc29061177db411a9b51c1b8b2f6e",
+          "token0": "0x7f21841c0a5bc6b061b842564b245b2325f47777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1797507003
+         },
+         "priceUSD": "2.74042382898e-5",
+         "circulatingMarketCap": "26471",
+         "change24": "-0.3160063572199617",
+         "volume24": "19845",
+         "liquidity": "6387"
+        },
+        {
+         "pair": {
+          "address": "0x807c0e5d205e1d467f14b711b289f4e8b753d99d",
+          "token0": "0x28fd545d116692e2fe74c084ae7a34ad54b67777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797502843
+         },
+         "priceUSD": "1.31690388193e-5",
+         "circulatingMarketCap": "13169",
+         "change24": "-0.4488605199680796",
+         "volume24": "19632",
+         "liquidity": "5266"
+        },
+        {
+         "pair": {
+          "address": "0x5e1ddf2ed7d14df3f984250838f6a9c5519002f0",
+          "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "token1": "0xc233b25a67bbe5978ef7de5a5c74129f78ce7777",
+          "networkId": 56,
+          "createdAt": 1797682347
+         },
+         "priceUSD": "1.00563887101e-5",
+         "circulatingMarketCap": "10056",
+         "change24": "-0.4690696670390258",
+         "volume24": "7080",
+         "liquidity": "3849"
+        }
+       ]
+      },
+      "shan": {
+       "results": [
+        {
+         "pair": {
+          "address": "0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78",
+          "token0": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+          "token1": "0x8a01da0a917d6478fe45779d31f512f304e38129",
+          "networkId": 56,
+          "createdAt": 1797502988
+         },
+         "priceUSD": "4.94246556864e-3",
+         "circulatingMarketCap": "4942466",
+         "change24": "-0.09043817063373018",
+         "volume24": "1414453",
+         "liquidity": "280590"
+        },
+        {
+         "pair": {
+          "address": "0x05a2cb797016ca71faac8d8049cb3ae5f8161134",
+          "token0": "0x015dbbef154fefac79f4318ed165f2196625ffff",
+          "token1": "0x8a01da0a917d6478fe45779d31f512f304e38129",
+          "networkId": 56,
+          "createdAt": 1797507091
+         },
+         "priceUSD": "3.36021252177e-5",
+         "circulatingMarketCap": "33602",
+         "change24": "-0.196625830831907",
+         "volume24": "31859",
+         "liquidity": "7708"
+        },
+        {
+         "pair": {
+          "address": "0x655d4c36c2ecc29061177db411a9b51c1b8b2f6e",
+          "token0": "0x7f21841c0a5bc6b061b842564b245b2325f47777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1797507003
+         },
+         "priceUSD": "2.74042382898e-5",
+         "circulatingMarketCap": "26471",
+         "change24": "-0.3160063572199617",
+         "volume24": "19845",
+         "liquidity": "6387"
+        },
+        {
+         "pair": {
+          "address": "0x807c0e5d205e1d467f14b711b289f4e8b753d99d",
+          "token0": "0x28fd545d116692e2fe74c084ae7a34ad54b67777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797502843
+         },
+         "priceUSD": "1.31690388193e-5",
+         "circulatingMarketCap": "13169",
+         "change24": "-0.4488605199680796",
+         "volume24": "19632",
+         "liquidity": "5266"
+        },
+        {
+         "pair": {
+          "address": "0xbe0a1db916b2e4ddfc3ca9665fa626f33faad457",
+          "token0": "0x8a01da0a917d6478fe45779d31f512f304e38129",
+          "token1": "0x9b972910289fe7e4a6d708773697befc7dbe7777",
+          "networkId": 56,
+          "createdAt": 1797503020
+         },
+         "priceUSD": "1.53212830357e-5",
+         "circulatingMarketCap": "15321",
+         "change24": "-0.33874178888113116",
+         "volume24": "7597",
+         "liquidity": "6269"
+        },
+        {
+         "pair": {
+          "address": "0x27635367357e936ced635c495babdc9f13681816",
+          "token0": "0x8a01da0a917d6478fe45779d31f512f304e38129",
+          "token1": "0xa9d672836979e6db8e3b50b2b6d14eaf18029999",
+          "networkId": 56,
+          "createdAt": 1797762016
+         },
+         "priceUSD": "1.62828201648e-5",
+         "circulatingMarketCap": "16120",
+         "change24": "-0.732673712688537",
+         "volume24": "4806",
+         "liquidity": "4156"
+        },
+        {
+         "pair": {
+          "address": "0x56a6c0a92597020cb858db493d7c0249a9a46389",
+          "token0": "0x55d398326f99059ff775485246999027b3197955",
+          "token1": "0xe7b05a8c8dd588a35c9a5f191b1e144a71702906",
+          "networkId": 56,
+          "createdAt": 1797571779
+         },
+         "priceUSD": "4.34025755663e-4",
+         "circulatingMarketCap": "4340",
+         "change24": "0.020980965717769348",
+         "volume24": "45",
+         "liquidity": "4200"
+        }
+       ]
+      },
+      "trio": {
+       "results": [
+        {
+         "pair": {
+          "address": "0x7828109d9c22a22f3941ca8e2a3ef009bb467bf1",
+          "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "token1": "0xe00b7453fb4bab6c9826944a5802cae722547777",
+          "networkId": 56,
+          "createdAt": 1797601382
+         },
+         "priceUSD": "1.41022992365e-4",
+         "circulatingMarketCap": "136766",
+         "change24": "0.22592543041994678",
+         "volume24": "34792",
+         "liquidity": "14201"
+        },
+        {
+         "pair": {
+          "address": "0x807c0e5d205e1d467f14b711b289f4e8b753d99d",
+          "token0": "0x28fd545d116692e2fe74c084ae7a34ad54b67777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797502843
+         },
+         "priceUSD": "1.31690388193e-5",
+         "circulatingMarketCap": "13169",
+         "change24": "-0.4488605199680796",
+         "volume24": "19632",
+         "liquidity": "5266"
+        },
+        {
+         "pair": {
+          "address": "0x5dc23dc19cba8a14b5f66f7f3bfb769f45eee5ef",
+          "token0": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "token1": "0xf6e92c8e808979bbc470f3d0dd54f29b2e7a7777",
+          "networkId": 56,
+          "createdAt": 1797502744
+         },
+         "priceUSD": "6.93949085927e-6",
+         "circulatingMarketCap": "6939",
+         "change24": "-0.31506258589028646",
+         "volume24": "2350",
+         "liquidity": "3715"
+        }
+       ]
+      },
+      "gala": {
+       "results": [
+        {
+         "pair": {
+          "address": "0x7945f6f53ceff5563a17537cd08f93722ee2f1bb",
+          "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "token1": "0xf7ebc958289bda28a6049b548668711a11cf4f9e",
+          "networkId": 56,
+          "createdAt": 1780905705
+         },
+         "priceUSD": "0.0779111860597",
+         "circulatingMarketCap": "663637",
+         "change24": "-0.15181331800746845",
+         "volume24": "67922",
+         "liquidity": "92170"
+        },
+        {
+         "pair": {
+          "address": "0x3a1c1d4ec8abc798524f2009d335051251dcbf09",
+          "token0": "0x1ecb62fa38df6f2d7fbf08d4b8c2bd8044ff7777",
+          "token1": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+          "networkId": 56,
+          "createdAt": 1797411425
+         },
+         "priceUSD": "1.06705265543e-5",
+         "circulatingMarketCap": "10671",
+         "change24": "-0.28940992749960326",
+         "volume24": "4860",
+         "liquidity": "4529"
+        },
+        {
+         "pair": {
+          "address": "0x22c569501bba1071a0775d76eb79bfdc2270483f",
+          "token0": "0x462df09a9538c10f0f91787a6d8da0886b827777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1768832393
+         },
+         "priceUSD": "1.99485517505e-4",
+         "circulatingMarketCap": "163999",
+         "change24": "0.39787223264264543",
+         "volume24": "3961",
+         "liquidity": "17680"
+        },
+        {
+         "pair": {
+          "address": "0x0c933a668896da552b245d2db08ecee347d102f8",
+          "token0": "0x163833d84f47b8a1413034ce69125de888888888",
+          "token1": "0x55d398326f99059ff775485246999027b3197955",
+          "networkId": 56,
+          "createdAt": 1793439448
+         },
+         "priceUSD": "1.28888165346",
+         "circulatingMarketCap": "13941",
+         "change24": "0.09955229374147402",
+         "volume24": "787",
+         "liquidity": "4452"
+        },
+        {
+         "pair": {
+          "address": "0xca1b9d4d238a682b6cde886a0888b26a72b04444",
+          "token0": "0xca1b9d4d238a682b6cde886a0888b26a72b04444",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1769166572
+         },
+         "priceUSD": "3.94215090766e-6",
+         "circulatingMarketCap": "3942",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3087"
+        },
+        {
+         "pair": {
+          "address": "0x7ee803702ad9f3efcb54e6ae9a81b97bef6d7777",
+          "token0": "0x7ee803702ad9f3efcb54e6ae9a81b97bef6d7777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1787293314
+         },
+         "priceUSD": "3.68645592442e-6",
+         "circulatingMarketCap": "3686",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3686"
+        },
+        {
+         "pair": {
+          "address": "0xc108e156783293ea4917c9d57609f16bb08b4444",
+          "token0": "0xc108e156783293ea4917c9d57609f16bb08b4444",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1768090009
+         },
+         "priceUSD": "4.20999238106e-6",
+         "circulatingMarketCap": "4210",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3368"
+        },
+        {
+         "pair": {
+          "address": "0xee2517b77a8e872d35366655ac6d8990a549ffff",
+          "token0": "0xee2517b77a8e872d35366655ac6d8990a549ffff",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1788664086
+         },
+         "priceUSD": "4.39175249971e-6",
+         "circulatingMarketCap": "4392",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3513"
+        },
+        {
+         "pair": {
+          "address": "0xf70f0b3abaf8ecd773acd9755ba1af1f2e294444",
+          "token0": "0xf70f0b3abaf8ecd773acd9755ba1af1f2e294444",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1767438360
+         },
+         "priceUSD": "4.4811644983e-6",
+         "circulatingMarketCap": "4481",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3579"
+        },
+        {
+         "pair": {
+          "address": "0x0ba49f0db60b23e014b6e89cdd48f2d901987777",
+          "token0": "0x0ba49f0db60b23e014b6e89cdd48f2d901987777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1790300669
+         },
+         "priceUSD": "4.31476535146e-6",
+         "circulatingMarketCap": "4315",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "4315"
+        },
+        {
+         "pair": {
+          "address": "0x77dacd2e600bf1e35716ebf1c678e66b8ae44444",
+          "token0": "0x77dacd2e600bf1e35716ebf1c678e66b8ae44444",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1763774848
+         },
+         "priceUSD": "4.4013671413e-6",
+         "circulatingMarketCap": "4401",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3521"
+        },
+        {
+         "pair": {
+          "address": "0xa1fee8c1379636edea04a91e7e34edddb0874444",
+          "token0": "0xa1fee8c1379636edea04a91e7e34edddb0874444",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1768753090
+         },
+         "priceUSD": "3.78251506214e-6",
+         "circulatingMarketCap": "3783",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3012"
+        },
+        {
+         "pair": {
+          "address": "0xfb0e98a01f84392d82068b7801025c0316e17777",
+          "token0": "0xfb0e98a01f84392d82068b7801025c0316e17777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1787107062
+         },
+         "priceUSD": "3.34787540405e-6",
+         "circulatingMarketCap": "3348",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3348"
+        },
+        {
+         "pair": {
+          "address": "0x0198a645bfd188811f43aa4f835223c221fa7777",
+          "token0": "0x0198a645bfd188811f43aa4f835223c221fa7777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1787281040
+         },
+         "priceUSD": "3.66308524452e-6",
+         "circulatingMarketCap": "3663",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "3663"
+        },
+        {
+         "pair": {
+          "address": "0x7ceab7d4aed28ba652cf2360726b7b9c603a7777",
+          "token0": "0x7ceab7d4aed28ba652cf2360726b7b9c603a7777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1790385820
+         },
+         "priceUSD": "4.30484731274e-6",
+         "circulatingMarketCap": "4305",
+         "change24": "0",
+         "volume24": "0",
+         "liquidity": "4305"
+        }
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_58d00605c1c34b97a088230f09af9622/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.001023,
+  "tool_cost_usd": 0.001,
+  "frames_fee_usd": 0.000303,
+  "total_cost_usd": 0.002326,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 9455,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 155,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.001023,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "mpp.codex.post.graphql",
+   "title": "Codex \u2014 POST /graphql",
+   "capability": "graphql",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "mpp.codex.post.graphql",
+   "amount": "0.001",
+   "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+   "currency": "USDC.e",
+   "network": "tempo",
+   "tx_hash": "0x9581336ccb46db78650478779a8d3baf0839d69ccb8f01b14020e05d63ff024f",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Results are token-pair matches for the search phrases and many appear to be low-liquidity or zero-volume tokens with names only loosely tied to the query terms, so relevance to the intended tokens is uncertain."
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
