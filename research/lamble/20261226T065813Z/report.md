@@ -69,7 +69,7 @@ No scout lead had status `confirmed`.
 
 ## Story changes
 
-No post or page was saved, so signals are unchanged. Notices and interpretations of all six narratives record today's failed checks and volumes. The Post-quantum summary was rewritten: it still said "five coins" and listed coins no longer collected.
+No post or page was saved, so signals are unchanged. Notices and interpretations of all six narratives record today's failed checks and volumes. The Post-quantum and Super Intelligence summaries record today's archived coins and new coin counts.
 
 ## Failures and refunds
 
@@ -93,9 +93,9 @@ frames_get_usage showed 875,064 available at the start and 871,283 at the end (m
 
 ## Release
 
-- Published **rel-20261226T065813Z-6aab9536** (695 calls ingested, +4,244 observations, 0 revisions, 0 warnings).
+- Published **rel-20261226T065813Z-4b95f24b** (695 calls ingested, +4,244 observations, 0 revisions, 0 warnings).
 - **Changes feed:** 20 entries, 5 of them price changes.
-- The release was rebuilt once before commit: a first local build carried 30-day totals in the narrative copy that summed 31 days. It was never pushed.
+- The release was rebuilt during the run: a first local build had wrong 30-day totals in the narrative copy (never pushed), and the first pushed build (rel-20261226T065813Z-6aab9536, replaced in this pull request) had an outdated Super Intelligence coin count and an over-shortened Post-quantum summary.
 - No new weekly edition; 2026-W51 is unchanged. New article: daily-2026-12-26.
 
 ## For the owner
