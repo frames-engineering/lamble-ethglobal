@@ -43,6 +43,10 @@ exactly as in the daily routine: invoke each `raw/<batch>-request.json` with `fr
 1. **Start.** `python3 scripts/frames-refresh/scout.py start`. It prints the run directory (`RUN`); exit 1 means
    the day's scout budget is spent: stop, publish nothing, report it.
 2. **Sweep.** Call and save `d1`. Then `python3 scripts/frames-refresh/scout.py names $RUN`; call and save `d2`.
+   Each sweep row identifies the asset by address and network. If `names` or `check` reports a missing or
+   mismatched sweep asset, stop publication and record the run as for a failed `d1`. For older runs, keep
+   the original `d1-request.json` with the response. Discovery skips ambiguous pairs and reports the count
+   in `discovery.json` as `ambiguousSweepRows`.
 3. **Check.** `python3 scripts/frames-refresh/scout.py check $RUN`. It prints the themes to decide (each with its
    coins, launchpads, pool ages and descriptions, and its search `e1:<seq>`) and writes `raw/e1-request.json` when
    there is at least one. No themes to decide: go to step 5 with no `decisions.json`.

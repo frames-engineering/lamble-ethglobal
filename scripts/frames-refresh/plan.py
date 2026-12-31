@@ -60,7 +60,10 @@ SEARCH = {'fin': search_ids('defillama.fees'), 'codex': search_ids('codex.token-
           'scrape': search_ids('firecrawl.scrape'), 'x': search_ids('x.search')}
 BAR_FIELDS, MAX_ALIASES = codex_bar_fields()  # jobs.json codexBars: t volume, plus o h l c when ohlcEnabled
 BAR_SELECTION = '{' + ' '.join(BAR_FIELDS) + '}'
-SNAPSHOT_FIELDS = 'results{pair{address token0 token1 networkId createdAt} priceUSD circulatingMarketCap change24 volume24 liquidity}'
+METRICS = 'pair{address token0 token1 networkId createdAt} priceUSD circulatingMarketCap change24 volume24 liquidity'
+SNAPSHOT_FIELDS = 'results{' + METRICS + '}'
+# Frames redacts fields named token. Keep the public identity beside its metrics.
+SWEEP_FIELDS = 'results{asset:token{address networkId} ' + METRICS + '}'
 BLOCKED = json.loads((ROOT / 'docs/data/blocked.json').read_text())
 BLOCKED_TOKENS = {t['tokenId']: t['reason'] for t in BLOCKED['tokens']}
 BLOCKED_TERMS = [h['host'].lower() for h in BLOCKED['hosts']] + [t.split(':', 1)[1].lower() for t in BLOCKED_TOKENS]
@@ -97,16 +100,16 @@ if stage in ('discover', 'scout'):
         # Hourly scout only: coins launched in the last few hours that already trade above the member bar.
         fresh = (f'{group}_fresh:filterTokens(filters:{{launchpadName:{n},liquidity:{{gt:{d["minLiquidityUsd"]}}},'
                  f'volume24:{{gt:{reg["narrativeRules"]["addMember"]["minVolume24Usd"]}}},createdAt:{{gt:{NOW - sc["freshWindowHours"] * 3600}}}}},'
-                 f'rankings:[{{attribute:volume24,direction:DESC}}],limit:{d["sweepLimit"]}){{{SNAPSHOT_FIELDS}}} ') if sc else ''
+                 f'rankings:[{{attribute:volume24,direction:DESC}}],limit:{d["sweepLimit"]}){{{SWEEP_FIELDS}}} ') if sc else ''
         calls.append(dict(id=CODEX, args=dict(query=(
             f'{{ {group}_active:filterTokens(filters:{{launchpadName:{n},liquidity:{{gt:{d["minLiquidityUsd"]}}}}},'
-            f'rankings:[{{attribute:volume24,direction:DESC}}],limit:{d["sweepLimit"]}){{{SNAPSHOT_FIELDS}}} '
+            f'rankings:[{{attribute:volume24,direction:DESC}}],limit:{d["sweepLimit"]}){{{SWEEP_FIELDS}}} '
             f'{group}_recent:filterTokens(filters:{{launchpadName:{n},liquidity:{{gt:{d["minLiquidityUsd"]}}},volume24:{{gt:{d["recentMinVolumeUsd"]}}},'
-            f'createdAt:{{gt:{NOW - d["recentWindowHours"] * 3600}}}}},rankings:[{{attribute:volume24,direction:DESC}}],limit:{d["sweepLimit"]}){{{SNAPSHOT_FIELDS}}} '
+            f'createdAt:{{gt:{NOW - d["recentWindowHours"] * 3600}}}}},rankings:[{{attribute:volume24,direction:DESC}}],limit:{d["sweepLimit"]}){{{SWEEP_FIELDS}}} '
             f'{fresh}}}'))))
     every = json.dumps(d['codexLaunchpadNames'])
     calls.append(dict(id=CODEX, args=dict(query=f'{{ trending:filterTokens(filters:{{launchpadName:{every},liquidity:{{gt:{d["minLiquidityUsd"]}}}}},'
-                                                 f'rankings:[{{attribute:trendingScore24,direction:DESC}}],limit:{d["trendingLimit"]}){{{SNAPSHOT_FIELDS}}} }}')))
+                                                 f'rankings:[{{attribute:trendingScore24,direction:DESC}}],limit:{d["trendingLimit"]}){{{SWEEP_FIELDS}}} }}')))
     calls.append(snapshot(universe))
     write('d1', calls, SEARCH['codex'], 0.04)
     if stage == 'scout':

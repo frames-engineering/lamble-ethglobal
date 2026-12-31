@@ -4,8 +4,7 @@
 Usage:
   python3 scripts/frames-refresh/discover.py <run> names
       After raw/d1.json is saved: writes raw/d2-request.json, a Codex tokens(ids) lookup
-      for every swept token not already tracked (Frames redacts response keys named
-      "token", so filterTokens cannot return names directly).
+      for each untracked asset in the sweep. Older runs need metadata for both sides.
   python3 scripts/frames-refresh/discover.py <run> summary --prior <previous full run>
       After raw/d2.json is saved: writes discovery.json and prints the decision table:
       candidates with flags, current narrative health, and rule-based suggestions from
@@ -46,13 +45,26 @@ for c in d1['result']['calls']:  # every alias except the constituent snapshot (
         else: rows += v['results']
 assert rows and snap is not None
 tracked = {(u['address'], u['networkId']) for u in reg['poolUniverse']}
-sides = []
-for r in rows:
-    for a in (r['pair']['token0'], r['pair']['token1']):
-        k = (a, r['pair']['networkId'])
-        if k not in tracked and k not in sides: sides.append(k)
+# Only old requests omitted the asset identity. A missing field in a new response is an error.
+request = read(P / 'raw/d1-request.json')
+legacy = not any('asset:token' in c['args']['query'] for c in request['calls'])
+
+
+def sweep_keys(row):
+    pair = row['pair']
+    sides = [(pair[side], pair['networkId']) for side in ('token0', 'token1')]
+    if legacy and 'asset' not in row:
+        return sides
+    asset = row.get('asset')
+    if (not isinstance(asset, dict) or not isinstance(asset.get('address'), str) or not asset['address']
+            or not isinstance(asset.get('networkId'), int) or (asset['address'], asset['networkId']) not in sides):
+        raise ValueError(f"missing or mismatched sweep asset for pair {pair['address']} in raw/d1.json")
+    return [(asset['address'], asset['networkId'])]
+
 
 if args.step == 'names':
+    sides = list(dict.fromkeys(k for row in rows for k in sweep_keys(row) if k not in tracked))
+    if not sides: raise ValueError('no untracked sweep assets to look up')
     parts = [sides[i:i + 60] for i in range(0, len(sides), 60)]
     q = '{ ' + ' '.join(f't{i}:tokens(ids:[' + ','.join(f'{{address:"{a}",networkId:{n}}}' for a, n in part) +
                         ']){address name symbol networkId info{description} launchpad{launchpadName}}' for i, part in enumerate(parts)) + ' }'
@@ -88,11 +100,20 @@ slug_of = d['codexLaunchpadSlug']
 prior = read(pathlib.Path(args.prior) / 'candidates.json')['candidates'] if args.prior and (pathlib.Path(args.prior) / 'candidates.json').exists() else []
 prior_status = {c.get('address'): c['status'] for c in prior if c.get('address')}
 best = {}
-for r in rows:  # a token can appear in both lists or with several pairs; keep its highest-volume pair
-    for a in (r['pair']['token0'], r['pair']['token1']):
-        k = (a, r['pair']['networkId']); m = meta.get(k)
-        if not m or not m.get('launchpad') or m['launchpad']['launchpadName'] not in slug_of: continue  # quote assets, stocks, uncovered venues
-        if k not in best or float(r['volume24'] or 0) > float(best[k]['volume24'] or 0): best[k] = r
+ambiguous = 0
+for r in rows:
+    keys = sweep_keys(r)
+    # Historical sweeps filtered by launchpad. Both sides must be known to rule out the other side.
+    if len(keys) == 2 and any(k not in meta for k in keys):
+        ambiguous += 1
+        continue
+    matches = [k for k in keys if k in meta and (meta[k].get('launchpad') or {}).get('launchpadName') in slug_of]
+    if len(matches) != 1:
+        if len(matches) > 1: ambiguous += 1
+        continue
+    k = matches[0]
+    if k not in best or float(r['volume24'] or 0) > float(best[k]['volume24'] or 0): best[k] = r
+if ambiguous: print(f'== skipped {ambiguous} ambiguous legacy sweep rows')
 candidates = []
 for (a, n), r in best.items():
     m = meta[(a, n)]; vol = float(r['volume24'] or 0); cap = float(r['circulatingMarketCap'] or 0); ch = float(r['change24'] or 0)
@@ -181,7 +202,7 @@ for k in clusters:
                             why='meets the newNarrative size and volume bar on a shared theme word; check the story, then create, assign or reject (record in curation.clusterDecisions)'))
 if active < nr['maxActive'] and not clusters:
     suggestions.append(dict(action='find-new-narrative', why=f'{active} active narratives (cap {nr["maxActive"]}) and no theme cluster met the bar; look across candidates and posts for a story the word match missed'))
-out = dict(run=P.name, rules=rules, refundedButUsed=refunded, candidates=candidates, clusters=clusters, narrativeHealth=health, suggestions=suggestions,
+out = dict(run=P.name, rules=rules, ambiguousSweepRows=ambiguous, refundedButUsed=refunded, candidates=candidates, clusters=clusters, narrativeHealth=health, suggestions=suggestions,
            note='Snapshot volumes are Codex rolling 24h token volumes; site volumes are hourly all-pool sums over the chart window.')
 (P / 'discovery.json').write_text(json.dumps(out, indent=2, ensure_ascii=False) + '\n')
 
