@@ -61,7 +61,7 @@ function syntheticSweep(run: string, tokens = coins) {
     "d1",
     (_seq, call) => {
       const aliases = [...String(call.args.query).matchAll(/(\w+):filterTokens\(/g)].map((m) => m[1]!);
-      const rows = tokens.map((c) => ({ pair: { address: `pool${c.symbol}`, token0: c.address, token1: SOL, networkId: 1399811149, createdAt: t - 7200 }, priceUSD: "0.0004", circulatingMarketCap: "400000", change24: "2.5", volume24: String(c.volume), liquidity: "50000" }));
+      const rows = tokens.map((c) => ({ asset: { address: c.address, networkId: 1399811149 }, pair: { address: `pool${c.symbol}`, token0: c.address, token1: SOL, networkId: 1399811149, createdAt: t - 7200 }, priceUSD: "0.0004", circulatingMarketCap: "400000", change24: "2.5", volume24: String(c.volume), liquidity: "50000" }));
       return { data: Object.fromEntries((aliases.length ? aliases : ["filterTokens"]).map((a) => [a, { results: a === "solana_fresh" ? rows : [] }])) };
     },
     25,
@@ -106,6 +106,9 @@ test("plan.py scout adds a fresh-launch window to the sweep only for scout runs,
     assert.equal(sc.calls.length, d.calls.length, "the scout sweep costs the same number of calls as the daily one");
     assert.equal(existsSync(path.join(scout, "raw/e1-request.json")), false, "no evidence batch: story checks are planned by scout.py");
     assert.ok(!JSON.stringify(d).includes("_fresh"), "the daily sweep is unchanged");
+    for (const { args: { query } } of [...d.calls, ...sc.calls]) {
+      assert.equal(query.match(/asset:token\{address networkId\}/g)?.length ?? 0, query.match(/:filterTokens\(/g)?.length ?? 0);
+    }
     const fresh = Number(registry.discovery.scout.freshWindowHours) * 3600;
     for (const group of Object.keys(registry.discovery.sweepGroups)) {
       const q = sc.calls.map((c: { args: { query: string } }) => c.args.query).find((x: string) => x.includes(`${group}_active:`));
@@ -113,6 +116,58 @@ test("plan.py scout adds a fresh-launch window to the sweep only for scout runs,
     }
     const misplaced = spawnSync("python3", [PLAN, path.join(s.root, "lamble", "20261113T082600Z"), "scout"], { encoding: "utf8" });
     assert.notEqual(misplaced.status, 0, "a scout run outside research/scout/ is refused");
+  } finally {
+    s.done();
+  }
+});
+
+test("Scout assigns each cap and volume only to the reported asset on either side of a pair", () => {
+  const s = sandbox();
+  try {
+    const run = startRun(s, BASE_T + 3600);
+    const tol = coins[0]!;
+    const sol = coins[1]!;
+    syntheticSweep(run, [tol, sol]);
+    const file = path.join(run, "raw/d1.json");
+    const batch = json(file);
+    const rows = batch.result.calls.find((c: { body: { data: Record<string, unknown> } }) => c.body.data.solana_fresh).body.data.solana_fresh.results;
+    // As in #1007 the busier pair contains two launchpad coins. Reverse the second pool's order too.
+    rows[0].pair.token1 = sol.address;
+    Object.assign(rows[0], { circulatingMarketCap: "354299", volume24: "73492" });
+    Object.assign(rows[1].pair, { token0: SOL, token1: sol.address });
+    Object.assign(rows[1], { circulatingMarketCap: "11312", volume24: "71832" });
+    rows.push({ ...rows[1], volume24: "1000", circulatingMarketCap: "111" });
+    writeFileSync(file, JSON.stringify(batch));
+    assert.equal(JSON.parse(s.py("names", run).stdout).lookups, 2, "the quote currency has no sweep of its own");
+    syntheticNames(run, [tol, sol]);
+    const check = s.py("check", run);
+    assert.equal(check.status, 0, check.stderr);
+    const pub = s.py("publish", run);
+    assert.equal(pub.status, 0, pub.stderr);
+    const published = json(path.join(s.live, "spotted.json")).coins;
+    assert.deepEqual(published.map((c: { address: string; mcapUsd: number; volume24Usd: number }) => [c.address, c.mcapUsd, c.volume24Usd]), [
+      [tol.address, 354299, 73492], [sol.address, 11312, 71832],
+    ]);
+    for (const asset of [undefined, null, { address: tol.address, networkId: 56 }, { address: coins[2]!.address, networkId: 1399811149 }]) {
+      rows[0].asset = asset;
+      writeFileSync(file, JSON.stringify(batch));
+      const invalid = s.py("check", run);
+      assert.notEqual(invalid.status, 0);
+      assert.match(invalid.stderr, /sweep asset/);
+    }
+
+    // Replaying the same pools without asset identity must omit the ambiguous shared pair.
+    const request = path.join(run, "raw/d1-request.json");
+    writeFileSync(request, readFileSync(request, "utf8").replaceAll("asset:token{address networkId} ", ""));
+    for (const row of rows) delete row.asset;
+    writeFileSync(file, JSON.stringify(batch));
+    const replay = s.py("check", run);
+    assert.equal(replay.status, 0, replay.stderr);
+    const discovery = json(path.join(run, "discovery.json"));
+    assert.equal(discovery.ambiguousSweepRows, 1);
+    assert.equal(discovery.candidates.length, 1);
+    assert.equal(discovery.candidates[0].address, sol.address);
+    assert.equal(discovery.candidates[0].mcapUsd, 11312);
   } finally {
     s.done();
   }
@@ -412,6 +467,7 @@ test("on the latest daily run's own sweep, the scout lists only untracked new co
   try {
     const t = BASE_T + 3600;
     const run = startRun(s, t);
+    copyFileSync(path.join(baseline, "raw/d1-request.json"), path.join(run, "raw/d1-request.json"));
     copyFileSync(path.join(baseline, "raw/d1.json"), path.join(run, "raw/d1.json"));
     assert.equal(s.py("names", run).status, 0);
     copyFileSync(path.join(baseline, "raw/d2.json"), path.join(run, "raw/d2.json"));
