@@ -1,0 +1,1272 @@
+{
+ "run_id": "run_afe2dd9ccddc435fa235c187fc81150b",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 4,
+  "budget_credits": 25,
+  "balance_credits": 847270,
+  "monthly_grant_credits": 130000,
+  "percent_remaining": 0,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 4,
+  "delivered": 3,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+    "delivered": false,
+    "storage": {
+     "truncated": false,
+     "original_chars": 1200,
+     "stored_chars": 1200,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "seller_error",
+    "refundable": true,
+    "charged_usd": 0,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x634c9bc775f47e08e672cdeb63879544aa6ebc55e310e239a1df7cf8f3a5003f",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x3997d4c4eafca2ece768a842e1f21183ea3925102b0bdfba5363b1326ee8a56e",
+     "delivered": false,
+     "outcome": "seller_error",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The market panel is null (price and market cap unavailable) and the only real data is partial statistics with a TOKEN_UNSUPPORTED warning, so the requested price, market cap and liquidity fields were not delivered.; class confirmed by adjudicator",
+     "provenance": "probation",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "market": null,
+      "statistics": {
+       "buyCount5m": 0,
+       "buyCount1": 0,
+       "buyCount4": 0,
+       "buyCount24": 0,
+       "buyVolume5m": "0",
+       "buyVolume1": "0",
+       "buyVolume4": "0",
+       "buyVolume24": "0",
+       "sellCount5m": 0,
+       "sellCount1": 0,
+       "sellCount4": 0,
+       "sellCount24": 1,
+       "sellVolume5m": "0",
+       "sellVolume1": "0",
+       "sellVolume4": "0",
+       "sellVolume24": "37.919417835666",
+       "uniqueBuys5m": 0,
+       "uniqueBuys1": 0,
+       "uniqueBuys4": 0,
+       "uniqueBuys24": 0,
+       "uniqueSells5m": 0,
+       "uniqueSells1": 0,
+       "uniqueSells4": 0,
+       "uniqueSells24": 1,
+       "holders": 477,
+       "top10HoldersPercent": 10.377818034035824,
+       "devHeldPercentage": 0,
+       "bundlerHeldPercentage": 0,
+       "sniperHeldPercentage": 0,
+       "isLowFees": false
+      },
+      "warnings": {
+       "disableBuying": true,
+       "disableSelling": false,
+       "warnings": [
+        {
+         "type": "TOKEN_UNSUPPORTED",
+         "severity": "MODERATE",
+         "priority": 0,
+         "name": "Update your app",
+         "description": "Please update your app. This token is not supported on this version of the app."
+        }
+       ]
+      },
+      "availability": {
+       "market": "unavailable",
+       "priceUSD": "unavailable",
+       "top10HoldersPercent": "available"
+      }
+     },
+     "meta": {
+      "observedAt": 1798787196225,
+      "ageMs": 1044,
+      "source": "fresh",
+      "parts": {
+       "market": {
+        "observedAt": 1798787196225,
+        "source": "fresh"
+       },
+       "statistics": {
+        "observedAt": 1798787196225,
+        "source": "fresh"
+       },
+       "warnings": {
+        "observedAt": 1798787196226,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 4878,
+     "stored_chars": 4878,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0x4ddfb85632fe2d83f0afcc6392b89a54665208cf6e0e6b0c84e3f22187ac745d",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x375fa24615bb249256e3aab642eb249a0dcda9052fbe4995f9c8d4d32ed10259",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Only 3 of 188 holders are returned, so the list is a small sample of the top holders rather than the full set.",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "tokenAddress": "0xcace05716778f86e4feb04bd7a2c2f2c31705f2b",
+      "networkId": 4663,
+      "topHolders": [
+       {
+        "user": {
+         "id": "5696af3d-ee7a-56a9-a439-1aabce0a32bb",
+         "address": "4XSAX3qRfcLWEz7oqccywTD9WYD4koqN9KSUAU42uY9y",
+         "evmAddress": "0xc7943cbba47301055a0b37f6d8fec1904b76fcdf",
+         "createdAt": "2026-01-08T23:24:12.890Z",
+         "displayName": "kastel",
+         "userHandle": "kastel",
+         "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/9aa6834499e2cd32498b45db11694a5a_small.jpg?k=001gfQS2OYdk8LynpHrPw58Ww",
+         "description": "",
+         "following": 77,
+         "followers": 731,
+         "verified": false,
+         "isReferred": true,
+         "isRestricted": false,
+         "swapCount": 2211,
+         "numTrades": 1091,
+         "totalVolume": 4307669.26341,
+         "thumbhash": "hxgGDwBQXDh9goahdkWphFiHM/YVZV4A",
+         "coverPhotoLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/16e9329694c2155f1c2cd2872fd629ca.jpg?k=001gfQS2OYdk8LynpHrPw58Ww",
+         "coverPhotoThumbhash": "AAgCAoAAAAAAAAAAAAAAAAA=",
+         "twitter": null,
+         "clan": null
+        },
+        "tradeId": "9e8d75ee-08e3-456d-885f-f556fbb6f7ce",
+        "sumSwapOpen": 14936571.42,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 10971037.93,
+        "price": 1.997168579815517e-06,
+        "value": 21.911,
+        "pnl": -462.609,
+        "unrealizedPnl": -1695.88,
+        "realizedPnl": 1233.27,
+        "costBasis": 2338.69,
+        "averageEntryPrice": 0.000156575,
+        "comment": {
+         "id": "t2-495480bcec5ba33979a09bd7d54a2127474e0fb2e7b1e7bd953782e1e435afb7-e1becaa7",
+         "userId": "5696af3d-ee7a-56a9-a439-1aabce0a32bb",
+         "tradeId": "9e8d75ee-08e3-456d-885f-f556fbb6f7ce",
+         "comment": "my quants are bullish",
+         "priceUsdAtCreation": 0.000359134211639,
+         "marketCapAtCreation": 359134.211639,
+         "fdvAtCreation": 359134.211639,
+         "createdAt": "2026-10-02T03:49:47.173Z",
+         "parentId": null,
+         "numLikes": 17,
+         "numReposts": 0,
+         "repostOfCommentId": null,
+         "tokenAddress": "0xcace05716778f86e4feb04bd7a2c2f2c31705f2b",
+         "networkId": 4663,
+         "chartUrl": null,
+         "imageUrl": null,
+         "imageThumbUrl": null,
+         "imageThumbhash": null,
+         "reactions": {
+          "counts": {
+           "likeCount": 17
+          },
+          "reactions": {
+           "like": false,
+           "repost": false
+          }
+         },
+         "viewCount": null,
+         "topLikers": [
+          {
+           "id": "366c0772-4725-5f13-b9fb-17182c92d7d6",
+           "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/13f55e5469290581b59b86a6f11d86dc_small.jpg?k=001gfQS2OYdk8LynpHrPw58Ww"
+          },
+          {
+           "id": "53bf652f-aa8f-5d2f-a83d-efb59f306e8d",
+           "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/7f25c4e5e2e2987e598d2b28d6644a2b_small.jpg?k=001gfQS2OYdk8LynpHrPw58Ww"
+          },
+          {
+           "id": "884ba091-9091-5ff5-9ca6-c7335326d7f9",
+           "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/2d8531124b8db5b93e6f8bca44dd660c_small.jpg?k=001gfQS2OYdk8LynpHrPw58Ww"
+          }
+         ],
+         "olderThesis": 0,
+         "newerThesis": 0,
+         "shortCommentSegments": [
+          {
+           "text": "my quants are bullish",
+           "link": null,
+           "provider": null
+          }
+         ],
+         "translation": null
+        },
+        "numReplies": 0,
+        "showComment": true,
+        "averageHoldTimeSeconds": 790591,
+        "isDev": false
+       },
+       {
+        "user": {
+         "id": "76479b98-af71-5c34-951b-a5e0506954c3",
+         "address": "FgPQi3fz4qKmUMnWctJ3Pikr2HNznHsoB2aH4bn9irZs",
+         "evmAddress": "0xa31688ea360c88ed639f753780cf6f8d65347872",
+         "createdAt": "2026-05-11T16:58:55.102Z",
+         "displayName": "gvlevato13",
+         "userHandle": "gvlevato13",
+         "profilePictureLink": null,
+         "description": null,
+         "following": 3,
+         "followers": 4,
+         "verified": false,
+         "isReferred": false,
+         "isRestricted": false,
+         "swapCount": 13,
+         "numTrades": 58,
+         "totalVolume": 25586.129463,
+         "thumbhash": null,
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": null,
+         "clan": null
+        },
+        "tradeId": "f1af1761-aff1-4df8-85b8-b7445e6e9b8c",
+        "sumSwapOpen": 2870879.18,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 2870879.18,
+        "price": 1.997168579815517e-06,
+        "value": 5.73363,
+        "pnl": -485.851,
+        "unrealizedPnl": -485.851,
+        "realizedPnl": 0,
+        "costBasis": 491.584,
+        "averageEntryPrice": 0.000171231,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": 155239,
+        "isDev": false
+       },
+       {
+        "user": {
+         "id": "6d7b9fca-a1f8-5dc1-a263-db3a3b03e736",
+         "address": "Gdv13KPkn1xpK7t2suQAj2FMwDVtXgvCG7Wv3jPtg1oY",
+         "evmAddress": "0x4127edba9dc6a0e22aea88562246c297ccba5800",
+         "createdAt": "2026-05-11T17:22:49.264Z",
+         "displayName": "Pete Libs",
+         "userHandle": "LibsPete",
+         "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/76bd4dc070b41d8251c62016e2ab1538_small.jpg?k=001gfQS2OYdk8LynpHrPw58Ww",
+         "description": null,
+         "following": 2,
+         "followers": 3,
+         "verified": false,
+         "isReferred": true,
+         "isRestricted": false,
+         "swapCount": 9,
+         "numTrades": 49,
+         "totalVolume": 8224.41946,
+         "thumbhash": "rucJDwD4Z3d8hYeIdrlnaIiGeM+H94wI",
+         "coverPhotoLink": null,
+         "coverPhotoThumbhash": null,
+         "twitter": "https://x.com/LibsPete",
+         "clan": null
+        },
+        "tradeId": "a1ffa0ed-f400-455c-aa70-93a7af175a52",
+        "sumSwapOpen": 6786849.48,
+        "sumTransferIn": 0,
+        "isExternallyReceived": false,
+        "humanAmount": 1356191.39,
+        "price": 1.997168579815517e-06,
+        "value": 2.70854,
+        "pnl": 188.584,
+        "unrealizedPnl": -233.95,
+        "realizedPnl": 422.534,
+        "costBasis": 1184.32,
+        "averageEntryPrice": 0.000174502,
+        "comment": null,
+        "showComment": true,
+        "averageHoldTimeSeconds": 1144706,
+        "isDev": false
+       }
+      ],
+      "totalHolders": 188
+     },
+     "meta": {
+      "observedAt": 1798787196224,
+      "ageMs": 3280,
+      "source": "fresh",
+      "parts": {
+       "holders": {
+        "observedAt": 1798787196224,
+        "source": "fresh"
+       }
+      }
+     }
+    }
+   },
+   {
+    "seq": 2,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 12864,
+     "stored_chars": 12864,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xc6e12f20abd25256e20d5e777a760d1dd2dc9b2ec13a96bf4a7ac1a5ec6be8e0",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x7ef2b9186fabb047f0a6f1fb0a9bb71d97aa57f24c713bafaf9665c60b074912",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The history metadata reports 24 gaps in the candle series, so some 12h buckets are missing from the returned data.",
+     "long_tail": true
+    },
+    "body": {
+     "data": [
+      {
+       "v": 791405.2929695757,
+       "o": 9.038306796711905e-06,
+       "h": 0.0005638855924987598,
+       "l": 9.038306796711905e-06,
+       "c": 6.426867263377817e-05,
+       "t": 1790899200000
+      },
+      {
+       "v": 626632.14290159,
+       "o": 6.426867263377817e-05,
+       "h": 0.0005803386628790891,
+       "l": 4.8791789456668075e-05,
+       "c": 0.0001621170729521093,
+       "t": 1790942400000
+      },
+      {
+       "v": 55639.29305466404,
+       "o": 0.0001621170729521093,
+       "h": 0.0001797222725734313,
+       "l": 0.00010634804231056294,
+       "c": 0.00015046146451139808,
+       "t": 1790985600000
+      },
+      {
+       "v": 74507.5225699041,
+       "o": 0.00015046146451139808,
+       "h": 0.00026564703684923036,
+       "l": 0.00014731724312551205,
+       "c": 0.0002511301041475932,
+       "t": 1791028800000
+      },
+      {
+       "v": 166164.68352015433,
+       "o": 0.0002511301041475932,
+       "h": 0.00047920739376079404,
+       "l": 0.00021160746386846328,
+       "c": 0.00035658238053093574,
+       "t": 1791072000000
+      },
+      {
+       "v": 97906.96793890739,
+       "o": 0.00035658238053093574,
+       "h": 0.00035658238053093574,
+       "l": 0.00010961940762620724,
+       "c": 0.00013164432583397977,
+       "t": 1791115200000
+      },
+      {
+       "v": 23112.95441423783,
+       "o": 0.00013164432583397977,
+       "h": 0.00013823731410467138,
+       "l": 7.511437466947117e-05,
+       "c": 0.00011884372549205304,
+       "t": 1791158400000
+      },
+      {
+       "v": 25172.930431354413,
+       "o": 0.00011884372549205304,
+       "h": 0.00012926379134695605,
+       "l": 6.452496697988066e-05,
+       "c": 7.909714259159579e-05,
+       "t": 1791201600000
+      },
+      {
+       "v": 7870.4648047706405,
+       "o": 7.909714259159579e-05,
+       "h": 7.911364442480748e-05,
+       "l": 6.0646886859689285e-05,
+       "c": 6.326798571059473e-05,
+       "t": 1791244800000
+      },
+      {
+       "v": 8782.551927774028,
+       "o": 6.326798571059473e-05,
+       "h": 7.527335362512297e-05,
+       "l": 4.29418046372641e-05,
+       "c": 5.673209684460352e-05,
+       "t": 1791288000000
+      },
+      {
+       "v": 3933.632340292073,
+       "o": 5.673209684460352e-05,
+       "h": 5.7710318312854124e-05,
+       "l": 3.7567629175135245e-05,
+       "c": 3.7567629175135245e-05,
+       "t": 1791331200000
+      },
+      {
+       "v": 3217.311512656781,
+       "o": 3.7567629175135245e-05,
+       "h": 3.7567629175135245e-05,
+       "l": 2.299549341769591e-05,
+       "c": 2.3182387614052694e-05,
+       "t": 1791374400000
+      },
+      {
+       "v": 1438.5762373936695,
+       "o": 2.3182387614052694e-05,
+       "h": 2.5284477846526952e-05,
+       "l": 1.8771626415248174e-05,
+       "c": 2.347915450521875e-05,
+       "t": 1791417600000
+      },
+      {
+       "v": 1243.7982445412938,
+       "o": 2.347915450521875e-05,
+       "h": 2.347915450521875e-05,
+       "l": 1.5914333301490967e-05,
+       "c": 1.602125123317632e-05,
+       "t": 1791460800000
+      },
+      {
+       "v": 2415.50688418402,
+       "o": 1.602125123317632e-05,
+       "h": 2.2555441074553492e-05,
+       "l": 1.602125123317632e-05,
+       "c": 1.7491572462759358e-05,
+       "t": 1791504000000
+      },
+      {
+       "v": 7359.704777657225,
+       "o": 1.7491572462759358e-05,
+       "h": 3.0616522755422635e-05,
+       "l": 1.5771780793546146e-05,
+       "c": 2.4973058651710272e-05,
+       "t": 1791547200000
+      },
+      {
+       "v": 1531.827072962548,
+       "o": 2.4973058651710272e-05,
+       "h": 2.655376161417201e-05,
+       "l": 2.1228026291367274e-05,
+       "c": 2.6292639936869624e-05,
+       "t": 1791590400000
+      },
+      {
+       "v": 4472.063032252505,
+       "o": 2.6292639936869624e-05,
+       "h": 2.993054645523331e-05,
+       "l": 2.1846353989536357e-05,
+       "c": 2.265104741507948e-05,
+       "t": 1791633600000
+      },
+      {
+       "v": 1.2765506929427357,
+       "o": 2.265104741507948e-05,
+       "h": 2.4905694774757623e-05,
+       "l": 2.265104741507948e-05,
+       "c": 2.4858698303398102e-05,
+       "t": 1791676800000
+      },
+      {
+       "v": 547.2826872296794,
+       "o": 2.4858698303398102e-05,
+       "h": 2.4858698303398102e-05,
+       "l": 1.6997468666639822e-05,
+       "c": 1.7208614205731392e-05,
+       "t": 1791720000000
+      },
+      {
+       "v": 25.97067852512988,
+       "o": 1.7208614205731392e-05,
+       "h": 1.7208614205731392e-05,
+       "l": 1.5581073940513443e-05,
+       "c": 1.5581073940513443e-05,
+       "t": 1791763200000
+      },
+      {
+       "v": 207.94022341875976,
+       "o": 1.5581073940513443e-05,
+       "h": 1.5581073940513443e-05,
+       "l": 1.152036714050779e-05,
+       "c": 1.218713982631836e-05,
+       "t": 1791806400000
+      },
+      {
+       "v": 9.480563386690635,
+       "o": 1.218713982631836e-05,
+       "h": 1.218713982631836e-05,
+       "l": 1.054269837884985e-05,
+       "c": 1.054269837884985e-05,
+       "t": 1791849600000
+      },
+      {
+       "v": 10.478599278870576,
+       "o": 1.054269837884985e-05,
+       "h": 1.1825076425033802e-05,
+       "l": 1.054269837884985e-05,
+       "c": 1.1825076425033802e-05,
+       "t": 1791892800000
+      },
+      {
+       "v": 435.4765154960703,
+       "o": 1.1825076425033802e-05,
+       "h": 1.4274159099339193e-05,
+       "l": 1.1825076425033802e-05,
+       "c": 1.2550758708026108e-05,
+       "t": 1791936000000
+      },
+      {
+       "v": 48.00874759200739,
+       "o": 1.2550758708026108e-05,
+       "h": 1.2550758708026108e-05,
+       "l": 1.0076926945326877e-05,
+       "c": 1.0403110541328197e-05,
+       "t": 1791979200000
+      },
+      {
+       "v": 0.4919453496672035,
+       "o": 1.0403110541328197e-05,
+       "h": 1.0403110541328197e-05,
+       "l": 7.206652322355992e-06,
+       "c": 7.206652322355992e-06,
+       "t": 1792022400000
+      },
+      {
+       "v": 54.09784171805284,
+       "o": 7.206652322355992e-06,
+       "h": 8.878495846905243e-06,
+       "l": 7.206652322355992e-06,
+       "c": 8.5573436408704e-06,
+       "t": 1792065600000
+      },
+      {
+       "v": 13.37819783359569,
+       "o": 8.5573436408704e-06,
+       "h": 9.18401238828114e-06,
+       "l": 8.114014416713153e-06,
+       "c": 9.18401238828114e-06,
+       "t": 1792108800000
+      },
+      {
+       "v": 147.57210225892138,
+       "o": 9.18401238828114e-06,
+       "h": 1.3009909585247656e-05,
+       "l": 8.39804544625352e-06,
+       "c": 8.39804544625352e-06,
+       "t": 1792152000000
+      },
+      {
+       "v": 61.940894954206975,
+       "o": 8.39804544625352e-06,
+       "h": 9.720838059779746e-06,
+       "l": 8.39804544625352e-06,
+       "c": 9.720838059779746e-06,
+       "t": 1792195200000
+      },
+      {
+       "v": 20.085264783023696,
+       "o": 9.720838059779746e-06,
+       "h": 9.720838059779746e-06,
+       "l": 8.813766767380995e-06,
+       "c": 8.813766767380995e-06,
+       "t": 1792238400000
+      },
+      {
+       "v": 0.24726282907149527,
+       "o": 8.813766767380995e-06,
+       "h": 8.813766767380995e-06,
+       "l": 6.7047389554672195e-06,
+       "c": 6.7047389554672195e-06,
+       "t": 1792281600000
+      },
+      {
+       "v": 31.46399129216463,
+       "o": 6.7047389554672195e-06,
+       "h": 6.7047389554672195e-06,
+       "l": 5.015344066868275e-06,
+       "c": 5.865514081372743e-06,
+       "t": 1792324800000
+      },
+      {
+       "v": 481.38029855014395,
+       "o": 5.865514081372743e-06,
+       "h": 6.755706448778909e-06,
+       "l": 5.057652763397652e-06,
+       "c": 5.057652763397652e-06,
+       "t": 1792368000000
+      },
+      {
+       "v": 76.13488710553573,
+       "o": 5.057652763397652e-06,
+       "h": 5.315021313018203e-06,
+       "l": 3.955484213258584e-06,
+       "c": 3.955484213258584e-06,
+       "t": 1792411200000
+      },
+      {
+       "v": 270.77921629612706,
+       "o": 3.955484213258584e-06,
+       "h": 4.8616378311989865e-06,
+       "l": 3.955484213258584e-06,
+       "c": 4.306502303272497e-06,
+       "t": 1792454400000
+      },
+      {
+       "v": 11.97523411743136,
+       "o": 4.306502303272497e-06,
+       "h": 8.08714500354921e-06,
+       "l": 4.306502303272497e-06,
+       "c": 8.08714500354921e-06,
+       "t": 1792497600000
+      },
+      {
+       "v": 46.40273363766336,
+       "o": 8.08714500354921e-06,
+       "h": 9.701050252038234e-06,
+       "l": 7.588066780777284e-06,
+       "c": 9.625034812793094e-06,
+       "t": 1792540800000
+      },
+      {
+       "v": 137.2630645267566,
+       "o": 9.625034812793094e-06,
+       "h": 9.625034812793094e-06,
+       "l": 9.002145620769432e-06,
+       "c": 9.435464436660366e-06,
+       "t": 1792584000000
+      },
+      {
+       "v": 1409.0275099401501,
+       "o": 9.435464436660366e-06,
+       "h": 9.902745059419796e-06,
+       "l": 7.0155131938666035e-06,
+       "c": 7.1768460118090086e-06,
+       "t": 1792627200000
+      },
+      {
+       "v": 0.3622588581867303,
+       "o": 7.1768460118090086e-06,
+       "h": 7.1768460118090086e-06,
+       "l": 7.018893945773077e-06,
+       "c": 7.079190986578446e-06,
+       "t": 1792670400000
+      },
+      {
+       "v": 0.5633075333727363,
+       "o": 7.079190986578446e-06,
+       "h": 8.056317968861712e-06,
+       "l": 7.079190986578446e-06,
+       "c": 8.056317968861712e-06,
+       "t": 1792756800000
+      },
+      {
+       "v": 6.527952775666346,
+       "o": 8.056317968861712e-06,
+       "h": 8.056317968861712e-06,
+       "l": 7.288723635206409e-06,
+       "c": 7.288723635206409e-06,
+       "t": 1792800000000
+      },
+      {
+       "v": 0.19816288836789517,
+       "o": 7.288723635206409e-06,
+       "h": 7.288723635206409e-06,
+       "l": 6.145187807747463e-06,
+       "c": 6.145187807747463e-06,
+       "t": 1792843200000
+      },
+      {
+       "v": 14.174937371399485,
+       "o": 6.145187807747463e-06,
+       "h": 6.145187807747463e-06,
+       "l": 5.994827914478947e-06,
+       "c": 5.994827914478947e-06,
+       "t": 1792886400000
+      },
+      {
+       "v": 0.056974538379902316,
+       "o": 5.994827914478947e-06,
+       "h": 5.994827914478947e-06,
+       "l": 5.490362182667919e-06,
+       "c": 5.490362182667919e-06,
+       "t": 1793059200000
+      },
+      {
+       "v": 0.014188117821981787,
+       "o": 5.490362182667919e-06,
+       "h": 5.796282670904795e-06,
+       "l": 5.490362182667919e-06,
+       "c": 5.796282670904795e-06,
+       "t": 1793102400000
+      },
+      {
+       "v": 2.8086442735147097,
+       "o": 5.796282670904795e-06,
+       "h": 6.945885041681164e-06,
+       "l": 5.796282670904795e-06,
+       "c": 6.945885041681164e-06,
+       "t": 1793188800000
+      },
+      {
+       "v": 189.3652286719545,
+       "o": 6.945885041681164e-06,
+       "h": 6.945885041681164e-06,
+       "l": 5.973557894498394e-06,
+       "c": 5.973557894498394e-06,
+       "t": 1793232000000
+      },
+      {
+       "v": 4.9609674196548665,
+       "o": 5.973557894498394e-06,
+       "h": 5.973557894498394e-06,
+       "l": 4.3516953503518165e-06,
+       "c": 4.3516953503518165e-06,
+       "t": 1793275200000
+      },
+      {
+       "v": 1.4767983845534827,
+       "o": 4.3516953503518165e-06,
+       "h": 4.37600936502645e-06,
+       "l": 4.3516953503518165e-06,
+       "c": 4.37600936502645e-06,
+       "t": 1793404800000
+      },
+      {
+       "v": 66.71251948731658,
+       "o": 4.37600936502645e-06,
+       "h": 4.974018083980709e-06,
+       "l": 4.37600936502645e-06,
+       "c": 4.7452145705514295e-06,
+       "t": 1793448000000
+      },
+      {
+       "v": 1.7774519028909734,
+       "o": 4.7452145705514295e-06,
+       "h": 4.7452145705514295e-06,
+       "l": 4.400518850438136e-06,
+       "c": 4.400518850438136e-06,
+       "t": 1793577600000
+      },
+      {
+       "v": 0.14646609879999117,
+       "o": 4.400518850438136e-06,
+       "h": 4.400518850438136e-06,
+       "l": 3.864350044718137e-06,
+       "c": 3.864350044718137e-06,
+       "t": 1793620800000
+      },
+      {
+       "v": 23.3054213927698,
+       "o": 3.864350044718137e-06,
+       "h": 3.864350044718137e-06,
+       "l": 3.6003167267716444e-06,
+       "c": 3.6003167267716444e-06,
+       "t": 1793707200000
+      },
+      {
+       "v": 301.3192716345684,
+       "o": 3.6003167267716444e-06,
+       "h": 5.472393859657048e-06,
+       "l": 3.6003167267716444e-06,
+       "c": 4.313056221644112e-06,
+       "t": 1793836800000
+      },
+      {
+       "v": 218.45869877984904,
+       "o": 4.313056221644112e-06,
+       "h": 4.313056221644112e-06,
+       "l": 3.2350969325929684e-06,
+       "c": 3.2350969325929684e-06,
+       "t": 1793880000000
+      },
+      {
+       "v": 107.14358183037282,
+       "o": 3.2350969325929684e-06,
+       "h": 3.756419730230335e-06,
+       "l": 3.2350969325929684e-06,
+       "c": 3.6521643030642633e-06,
+       "t": 1794096000000
+      },
+      {
+       "v": 0.0489459490177504,
+       "o": 3.6521643030642633e-06,
+       "h": 3.6521643030642633e-06,
+       "l": 2.9321568509146343e-06,
+       "c": 2.9321568509146343e-06,
+       "t": 1794139200000
+      },
+      {
+       "v": 11.45642597556642,
+       "o": 2.9321568509146343e-06,
+       "h": 3.0008350534063278e-06,
+       "l": 2.877571787375685e-06,
+       "c": 2.877571787375685e-06,
+       "t": 1794182400000
+      },
+      {
+       "v": 0.016818513621954627,
+       "o": 2.877571787375685e-06,
+       "h": 3.5638945012852406e-06,
+       "l": 2.877571787375685e-06,
+       "c": 3.5638945012852406e-06,
+       "t": 1794268800000
+      },
+      {
+       "v": 4.3272296625849815,
+       "o": 3.5638945012852406e-06,
+       "h": 3.6464966982776437e-06,
+       "l": 3.5638945012852406e-06,
+       "c": 3.6458187129602567e-06,
+       "t": 1794441600000
+      },
+      {
+       "v": 24.953689204008036,
+       "o": 3.6458187129602567e-06,
+       "h": 3.6458187129602567e-06,
+       "l": 2.905203905995419e-06,
+       "c": 2.905203905995419e-06,
+       "t": 1794528000000
+      },
+      {
+       "v": 24.010163161535363,
+       "o": 2.905203905995419e-06,
+       "h": 3.0276883469450115e-06,
+       "l": 2.662170897453144e-06,
+       "c": 2.662170897453144e-06,
+       "t": 1794571200000
+      },
+      {
+       "v": 0.12049424230130018,
+       "o": 2.662170897453144e-06,
+       "h": 2.662170897453144e-06,
+       "l": 2.2156631748823507e-06,
+       "c": 2.2156631748823507e-06,
+       "t": 1794657600000
+      },
+      {
+       "v": 0.07078690214559112,
+       "o": 2.2156631748823507e-06,
+       "h": 2.2156631748823507e-06,
+       "l": 1.7845402669121835e-06,
+       "c": 1.7845402669121835e-06,
+       "t": 1794700800000
+      },
+      {
+       "v": 0.24968403529828442,
+       "o": 1.7845402669121835e-06,
+       "h": 1.7845402669121835e-06,
+       "l": 1.1175760188477353e-06,
+       "c": 1.1175760188477353e-06,
+       "t": 1795089600000
+      },
+      {
+       "v": 0.06715921638400248,
+       "o": 1.1175760188477353e-06,
+       "h": 1.1175760188477353e-06,
+       "l": 8.495163278667539e-07,
+       "c": 8.495163278667539e-07,
+       "t": 1795219200000
+      },
+      {
+       "v": 12.372298397709876,
+       "o": 8.495163278667539e-07,
+       "h": 1.4816065766695421e-06,
+       "l": 8.495163278667539e-07,
+       "c": 1.4816065766695421e-06,
+       "t": 1795435200000
+      },
+      {
+       "v": 0.039823542540456516,
+       "o": 1.4816065766695421e-06,
+       "h": 1.9942326639013255e-06,
+       "l": 1.4816065766695421e-06,
+       "c": 1.9942326639013255e-06,
+       "t": 1795651200000
+      },
+      {
+       "v": 0.0680330045578383,
+       "o": 1.9942326639013255e-06,
+       "h": 1.9942326639013255e-06,
+       "l": 1.6098351333642812e-06,
+       "c": 1.6098351333642812e-06,
+       "t": 1796126400000
+      },
+      {
+       "v": 0.026957322464802723,
+       "o": 1.6098351333642812e-06,
+       "h": 1.6098351333642812e-06,
+       "l": 1.063006636873176e-06,
+       "c": 1.063006636873176e-06,
+       "t": 1796299200000
+      },
+      {
+       "v": 150.60282132718925,
+       "o": 1.063006636873176e-06,
+       "h": 1.9018185501622863e-06,
+       "l": 1.063006636873176e-06,
+       "c": 1.8957644316624087e-06,
+       "t": 1797076800000
+      },
+      {
+       "v": 124.12408145821992,
+       "o": 1.8957644316624087e-06,
+       "h": 1.8957644316624087e-06,
+       "l": 1.4385306809909866e-06,
+       "c": 1.4385306809909866e-06,
+       "t": 1797336000000
+      },
+      {
+       "v": 0.02585271750805557,
+       "o": 1.4385306809909866e-06,
+       "h": 1.4385306809909866e-06,
+       "l": 1.0894729861068474e-06,
+       "c": 1.0894729861068474e-06,
+       "t": 1797422400000
+      },
+      {
+       "v": 2.2885859011268757,
+       "o": 1.0894729861068474e-06,
+       "h": 1.8166177644830772e-06,
+       "l": 1.0894729861068474e-06,
+       "c": 1.8166177644830772e-06,
+       "t": 1798070400000
+      },
+      {
+       "v": 0.8079815765432001,
+       "o": 1.8166177644830772e-06,
+       "h": 1.8592342036281823e-06,
+       "l": 1.8166177644830772e-06,
+       "c": 1.8592342036281823e-06,
+       "t": 1798113600000
+      },
+      {
+       "v": 9.578971660762402,
+       "o": 1.8592342036281823e-06,
+       "h": 2.0391913821458135e-06,
+       "l": 1.8592342036281823e-06,
+       "c": 2.0391913821458135e-06,
+       "t": 1798156800000
+      },
+      {
+       "v": 53.34292240374624,
+       "o": 2.0391913821458135e-06,
+       "h": 2.0391913821458135e-06,
+       "l": 1.4627983460262327e-06,
+       "c": 1.4627983460262327e-06,
+       "t": 1798588800000
+      },
+      {
+       "v": 37.919417835665975,
+       "o": 1.4627983460262327e-06,
+       "h": 1.6469090474208201e-06,
+       "l": 1.4627983460262327e-06,
+       "c": 1.6469090474208201e-06,
+       "t": 1798718400000
+      }
+     ],
+     "meta": {
+      "observedAt": 1798787196221,
+      "ageMs": 289,
+      "source": "fresh",
+      "parts": {
+       "candles": {
+        "observedAt": 1798787196221,
+        "source": "fresh"
+       }
+      },
+      "history": {
+       "kind": "candles",
+       "count": 81,
+       "state": "present",
+       "latestAt": 1798718400000,
+       "latestAgeMs": 68796510,
+       "periodMs": 43200000,
+       "gaps": 24,
+       "lastEndExclusive": 1798761600000,
+       "openAtFetch": false
+      }
+     }
+    }
+   },
+   {
+    "seq": 3,
+    "tool_id": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 2025,
+     "stored_chars": 2025,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+     "amount": "0.001",
+     "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+     "auth_nonce": "0xfd3f824ed8001218f9cffa2c9c7d9eb86535c68cc84ce0c0ef400d81ce9a6f89",
+     "currency": "USDC",
+     "network": "base",
+     "tx_hash": "0x9abbf764586a5e78fc6f8682c8883e2373108a52ea12c6906f64fd851946e10a",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Only three trades were returned despite a limit of 50, so the tape may be sparse or incomplete for this token.",
+     "long_tail": true
+    },
+    "body": {
+     "data": {
+      "items": [
+       {
+        "type": "swap_sell",
+        "id": "38bb7102-b745-420d-a416-75138abd1138",
+        "tradeId": "4bc88881-5bba-4e5a-b380-5d6984eddcfa",
+        "createdAt": "2026-12-31T16:32:10.000Z",
+        "userId": "91a44dd1-6d93-55d0-88c9-77695572c9b7",
+        "displayName": "RareDualJay",
+        "userHandle": "RareDualJay",
+        "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/5aa7659cb7ad6499e8a54329c22c2b61_small.jpg?k=0010tcRr-wny6ILvqole9qQXg",
+        "verified": false,
+        "twitter": null,
+        "usdAmount": 36.89,
+        "marketCap": 1646.91,
+        "fdv": 1646.91,
+        "price": 1.64691e-06,
+        "displayPriceUsd": 1.64691e-06,
+        "isDev": false,
+        "badge": {
+         "type": "top_100_badge",
+         "title": "Top 100",
+         "text": "Awarded to traders who have reached all-time top 100 on the leaderboard",
+         "image": null,
+         "metadata": {
+          "rank": 39,
+          "totalPnL": 538082.9487756754
+         }
+        }
+       },
+       {
+        "type": "swap_sell",
+        "id": "0cff9f9b-50ec-4ee9-818e-93a54fccbc15",
+        "tradeId": "e1544db7-6c9a-46bc-9683-8dde6ee72b9f",
+        "createdAt": "2026-12-30T07:37:05.000Z",
+        "userId": "3de8b183-53ae-593e-aff8-26ff957ded1f",
+        "displayName": "StaleGrimBear",
+        "userHandle": "StaleGrimBear",
+        "profilePictureLink": null,
+        "verified": false,
+        "twitter": null,
+        "usdAmount": 25.37,
+        "marketCap": 1410.31,
+        "fdv": 1410.31,
+        "price": 1.41031e-06,
+        "displayPriceUsd": 1.41031e-06,
+        "isDev": false
+       },
+       {
+        "type": "swap_sell",
+        "id": "6230cf0a-6736-4e6b-8a55-67fec3a99a23",
+        "tradeId": "93211e17-02fb-4c99-8ce5-ae997b46b827",
+        "createdAt": "2026-12-30T07:20:50.000Z",
+        "userId": "4fb3c316-5b86-5a32-9b23-dad83c158a56",
+        "displayName": "fail",
+        "userHandle": "failfail",
+        "profilePictureLink": "https://prod-fomo-profile-pics.s3.amazonaws.com/ea4fdb51e1d0df8875779be093e96dff_small.jpg?k=0010tcRr-wny6ILvqole9qQXg",
+        "verified": false,
+        "twitter": null,
+        "usdAmount": 26.35,
+        "marketCap": 1485.41,
+        "fdv": 1485.41,
+        "price": 1.48541e-06,
+        "displayPriceUsd": 1.48541e-06,
+        "isDev": false
+       }
+      ],
+      "hasNextPage": false
+     },
+     "meta": {
+      "observedAt": 1798787196220,
+      "ageMs": 1706,
+      "source": "fresh",
+      "parts": {
+       "tokenActivity": {
+        "observedAt": 1798787196220,
+        "source": "fresh"
+       }
+      },
+      "history": {
+       "kind": "events",
+       "count": 3,
+       "state": "present",
+       "latestAt": 1798734730000,
+       "latestAgeMs": 52467926,
+       "unpricedCount": 0
+      }
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_afe2dd9ccddc435fa235c187fc81150b/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.002243,
+  "tool_cost_usd": 0.003,
+  "frames_fee_usd": 0.000786,
+  "total_cost_usd": 0.006029,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 19632,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 559,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.002243,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+   "title": "Historical USD candles for one token as FOMO charts it: t (bucket start, unix ms",
+   "capability": "token",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+   "title": "Current FOMO market panel for one token (price, market cap, 24h volume, liquidit",
+   "capability": "token",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+   "title": "The token's trade tape as FOMO shows it: recent buys, sells and transfers by FOM",
+   "capability": "token",
+   "paid": true
+  },
+  {
+   "id": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "title": "The FOMO users holding the most of a token: each holder's FOMO handle and id, to",
+   "capability": "token",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-candles",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xc6e12f20abd25256e20d5e777a760d1dd2dc9b2ec13a96bf4a7ac1a5ec6be8e0",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x7ef2b9186fabb047f0a6f1fb0a9bb71d97aa57f24c713bafaf9665c60b074912",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: The history metadata reports 24 gaps in the candle series, so some 12h buckets are missing from the returned data.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-activity",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0xfd3f824ed8001218f9cffa2c9c7d9eb86535c68cc84ce0c0ef400d81ce9a6f89",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x9abbf764586a5e78fc6f8682c8883e2373108a52ea12c6906f64fd851946e10a",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Only three trades were returned despite a limit of 50, so the tape may be sparse or incomplete for this token.",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x634c9bc775f47e08e672cdeb63879544aa6ebc55e310e239a1df7cf8f3a5003f",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x3997d4c4eafca2ece768a842e1f21183ea3925102b0bdfba5363b1326ee8a56e",
+   "delivered": false,
+   "outcome": "seller_error",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check FAILED: The market panel is null (price and market cap unavailable) and the only real data is partial statistics with a TOKEN_UNSUPPORTED warning, so the requested price, market cap and liquidity fields were not delivered.; class confirmed by adjudicator",
+   "provenance": "probation",
+   "long_tail": true
+  },
+  {
+   "tool": "bazaar.fomo-x4o2-com-v1-token-chain-address-holders",
+   "amount": "0.001",
+   "pay_to": "0x46E18AA644CFF035Aec1cb9ca412900aAe78E928",
+   "auth_nonce": "0x4ddfb85632fe2d83f0afcc6392b89a54665208cf6e0e6b0c84e3f22187ac745d",
+   "currency": "USDC",
+   "network": "base",
+   "tx_hash": "0x375fa24615bb249256e3aab642eb249a0dcda9052fbe4995f9c8d4d32ed10259",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Only 3 of 188 holders are returned, so the list is a small sample of the top holders rather than the full set.",
+   "long_tail": true
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
