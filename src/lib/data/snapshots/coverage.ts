@@ -1,8 +1,8 @@
 // Generated offline by import-frames-snapshot.mjs.
 export const FEE_COVERAGE = {
-  "value": 1748821,
+  "value": 1629795.62,
   "kind": "covered subtotal",
-  "financialAnchor": "2027-01-01T00:00:00Z",
+  "financialAnchor": "2027-01-02T00:00:00Z",
   "includedSlugs": [
     "pump.fun",
     "pons",
@@ -28,76 +28,72 @@ export const FEE_COVERAGE = {
   },
   "history30d": [
     {
-      "time": 1796169600,
-      "value": 1963378.03
-    },
-    {
       "time": 1796256000,
-      "value": 1913726
+      "value": 1913796
     },
     {
       "time": 1796342400,
-      "value": 1575087
+      "value": 1574576
     },
     {
       "time": 1796428800,
-      "value": 1311203.14
+      "value": 1311131.14
     },
     {
       "time": 1796515200,
-      "value": 1353045
+      "value": 1352434
     },
     {
       "time": 1796601600,
-      "value": 1596711.01
+      "value": 1595924.01
     },
     {
       "time": 1796688000,
-      "value": 1768651.01
+      "value": 1767007.01
     },
     {
       "time": 1796774400,
-      "value": 1783136.02
+      "value": 1782262.02
     },
     {
       "time": 1796860800,
-      "value": 1796137
+      "value": 1796500
     },
     {
       "time": 1796947200,
-      "value": 1771897.01
+      "value": 1770970.01
     },
     {
       "time": 1797033600,
-      "value": 1754551
+      "value": 1754695
     },
     {
       "time": 1797120000,
-      "value": 1770228.28
+      "value": 1764685
     },
     {
       "time": 1797206400,
-      "value": 2019946
+      "value": 2019724
     },
     {
       "time": 1797292800,
-      "value": 1861431
+      "value": 1860612
     },
     {
       "time": 1797379200,
-      "value": 1753717.06
+      "value": 1753441.06
     },
     {
       "time": 1797465600,
-      "value": 1877830
+      "value": 1878058
     },
     {
       "time": 1797552000,
-      "value": 1720536
+      "value": 1719910
     },
     {
       "time": 1797638400,
-      "value": 1574024.44
+      "value": 1573824.44
     },
     {
       "time": 1797724800,
@@ -146,6 +142,10 @@ export const FEE_COVERAGE = {
     {
       "time": 1798675200,
       "value": 1748821
+    },
+    {
+      "time": 1798761600,
+      "value": 1629795.62
     }
   ],
   "change30d": null,
