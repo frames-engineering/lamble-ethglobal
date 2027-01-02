@@ -1,0 +1,1091 @@
+{
+ "run_id": "run_74c07149220c42f1a23a429e1287733a",
+ "status": "completed",
+ "billing": {
+  "charged_credits": 3,
+  "budget_credits": 20,
+  "balance_credits": 976392,
+  "monthly_grant_credits": 130000,
+  "percent_remaining": 100,
+  "note": "charged_credits is what the customer was billed for this run, from the ledger, capped at budget_credits. Report these numbers, not usage.*_usd."
+ },
+ "result": {
+  "mode": "direct",
+  "requested": 2,
+  "delivered": 2,
+  "pricing": {
+   "fee_rate": 0.15,
+   "fee_floor_usd_per_call": 0,
+   "rule": "Each delivered call bills price_usd \u00d7 1.15. A pending/async ack or an unverifiable charged call (delivered:false, refundable:false) bills price_usd \u00d7 1.15; refunded calls, in-batch duplicates and failed runs bill $0. A call runs only when its full delivered amount fits the batch's remaining max_usd, so max_usd must be at least \u03a3(price_usd \u00d7 1.15)."
+  },
+  "calls": [
+   {
+    "seq": 0,
+    "tool_id": "mpp.codex.post.graphql",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 4997,
+     "stored_chars": 4997,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "mpp.codex.post.graphql",
+     "amount": "0.001",
+     "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+     "currency": "USDC.e",
+     "network": "tempo",
+     "tx_hash": "0x005bfdda63cef0ae1f9fa7f5983d76364d20846920129a76a69235b610c568e5",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Several returned pairs are on networks and tokens apparently not among the requested addresses, and the results are a mix of networks (1399811149 and 56), so the buyer should verify the filter matched the intended tokens."
+    },
+    "body": {
+     "data": {
+      "filterTokens": {
+       "results": [
+        {
+         "pair": {
+          "address": "G9NXN1nAA21pZDS8cY3yjs4yAePTzh32axJ8rdHUXw4G",
+          "token0": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1797644064
+         },
+         "priceUSD": "6.64791952098e-5",
+         "circulatingMarketCap": "62012",
+         "change24": "-0.23164835300458833",
+         "volume24": "54457",
+         "liquidity": "10178"
+        },
+        {
+         "pair": {
+          "address": "4djZKv3F7VKvMV6zuv82s3oaK8FXC86Wan1MZPJFYu95",
+          "token0": "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798658868
+         },
+         "priceUSD": "3.82225813195e-5",
+         "circulatingMarketCap": "36838",
+         "change24": "-0.5825553641021247",
+         "volume24": "204078",
+         "liquidity": "7387"
+        },
+        {
+         "pair": {
+          "address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+          "token0": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1797644254
+         },
+         "priceUSD": "2.03090296866e-5",
+         "circulatingMarketCap": "19508",
+         "change24": "-0.7528436182638916",
+         "volume24": "75050",
+         "liquidity": "5727"
+        },
+        {
+         "pair": {
+          "address": "5eEGZpZmYsHp31AMfjEGpVCAjUngfHUDeaDgLyKCWozN",
+          "token0": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798776272
+         },
+         "priceUSD": "1.4199646434e-5",
+         "circulatingMarketCap": "13630",
+         "change24": "-0.8966914103930766",
+         "volume24": "707706",
+         "liquidity": "4291"
+        },
+        {
+         "pair": {
+          "address": "2TBQ9xsoxH84tHLVsfsgzzRUMmz2Wt5LRthhNfRPsc6a",
+          "token0": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798297246
+         },
+         "priceUSD": "1.27028996202e-4",
+         "circulatingMarketCap": "124631",
+         "change24": "-0.07823055312021106",
+         "volume24": "42043",
+         "liquidity": "21856"
+        },
+        {
+         "pair": {
+          "address": "0x67b51fe19b4aca2d4f18da8b7deb33b0b6b20add",
+          "token0": "0x45271c99f0600efcd70adbc57138a8f0e21d7777",
+          "token1": "0x9f647a6b44dc68f7c1e02217f19a1e0854e27777",
+          "networkId": 56,
+          "createdAt": 1798516032
+         },
+         "priceUSD": "1.11233984968e-3",
+         "circulatingMarketCap": "1110912",
+         "change24": "0.18328361758049716",
+         "volume24": "3729",
+         "liquidity": "39819"
+        },
+        {
+         "pair": {
+          "address": "0x1dfeda122c3a2affe6fb1363c6c66fd1fbaa92f1",
+          "token0": "0x31a29a0be2bcbb9ff6d04144f250001f1a757777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1798718185
+         },
+         "priceUSD": "2.86293933616e-5",
+         "circulatingMarketCap": "28629",
+         "change24": "-0.9259571812554471",
+         "volume24": "247161",
+         "liquidity": "6541"
+        },
+        {
+         "pair": {
+          "address": "0x15957eddd080c465abb9deaa6ea1aba93711bf466a43c867b9e337f54ddc3043",
+          "token0": "0x11036c3cc8263ad0805b3c106e217a4f440c7777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1798729745
+         },
+         "priceUSD": "2.47002094311e-5",
+         "circulatingMarketCap": "18637",
+         "change24": "-0.6460562377943048",
+         "volume24": "78485",
+         "liquidity": "7574"
+        },
+        {
+         "pair": {
+          "address": "0x9ef2af9bf7ee2694447f6324767c5f7c34e8f5b9",
+          "token0": "0xb444da0bf0576550504f723741e89b6593517777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1798114369
+         },
+         "priceUSD": "1.16608768609e-5",
+         "circulatingMarketCap": "11644",
+         "change24": "-0.13645647380960207",
+         "volume24": "313",
+         "liquidity": "4109"
+        },
+        {
+         "pair": {
+          "address": "0xeaff30f854562624efadfb5340858e66aa914c9f",
+          "token0": "0x24370adf0326a4261c92a3d2c173fa9062d8ffff",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1798375257
+         },
+         "priceUSD": "1.89515050466e-4",
+         "circulatingMarketCap": "124830",
+         "change24": "-0.20751379096820857",
+         "volume24": "7215",
+         "liquidity": "17282"
+        },
+        {
+         "pair": {
+          "address": "0x6eab92058a520b550506b3b18f1a8dd2c5536a1f0f965e841e3ae49bdbf74792",
+          "token0": "0x8db150b0752d02d0cd5c5d952ebfcf666ca87777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1798694383
+         },
+         "priceUSD": "4.86706501216e-6",
+         "circulatingMarketCap": "4571",
+         "change24": "0.302078760413395",
+         "volume24": "1927",
+         "liquidity": "3541"
+        },
+        {
+         "pair": {
+          "address": "0xb2170298786fe4ea02ba6b393369a6fdffc50531",
+          "token0": "0x44c646f54b57acc716b2e051b3375628aaee4444",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1783411547
+         },
+         "priceUSD": "6.01745469411e-5",
+         "circulatingMarketCap": "60175",
+         "change24": "-0.09793958673153653",
+         "volume24": "2659",
+         "liquidity": "11057"
+        },
+        {
+         "pair": {
+          "address": "0x1884fbae7b914d701f875d686b9edc1a2bac884e",
+          "token0": "0x81cb6990b8c5f8888ff1b1a04183efb651867777",
+          "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "networkId": 56,
+          "createdAt": 1798345359
+         },
+         "priceUSD": "5.65532730182e-6",
+         "circulatingMarketCap": "5655",
+         "change24": "-0.18682166887392052",
+         "volume24": "1563",
+         "liquidity": "3071"
+        },
+        {
+         "pair": {
+          "address": "0x155c42bb4abdf72f9f2506bae68a8daebd98db9bf7e85d7f2f6c52bd3ea23f58",
+          "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "token1": "0xca52000000000000000000bafe9db1391e357777",
+          "networkId": 56,
+          "createdAt": 1798726573
+         },
+         "priceUSD": "6.92097161328e-6",
+         "circulatingMarketCap": "6921",
+         "change24": "-0.4835414298228005",
+         "volume24": "25211",
+         "liquidity": "2062"
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "tool_id": "mpp.codex.post.graphql",
+    "delivered": true,
+    "storage": {
+     "truncated": false,
+     "original_chars": 18377,
+     "stored_chars": 18377,
+     "limit_chars": 1000000,
+     "encoding": "json"
+    },
+    "outcome": "delivered_with_caveats",
+    "refundable": false,
+    "charged_usd": 0.001,
+    "receipt": {
+     "tool": "mpp.codex.post.graphql",
+     "amount": "0.001",
+     "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+     "currency": "USDC.e",
+     "network": "tempo",
+     "tx_hash": "0x1be5ad3d1d1a8ed3ed3d81f6904d6a17d6f90661dde3767a64ca3039aef156e7",
+     "delivered": true,
+     "outcome": "delivered_with_caveats",
+     "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Results are loosely matched by name (e.g. 'replicat' and 'Grok' hits include unrelated-looking tokens), and some hits like 'Grokcelerate' and 'Chunky Boy' only weakly match the phrase, so the list is broader than a strict name match."
+    },
+    "body": {
+     "data": {
+      "rattle": {
+       "results": [
+        {
+         "asset": {
+          "address": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+          "networkId": 1399811149,
+          "name": "Rattle Client",
+          "symbol": "RATTLE"
+         },
+         "pair": {
+          "address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+          "token0": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1797644254
+         },
+         "priceUSD": "2.03090296866e-5",
+         "circulatingMarketCap": "19508",
+         "change24": "-0.7528436182638916",
+         "volume24": "75050",
+         "liquidity": "5727"
+        },
+        {
+         "asset": {
+          "address": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+          "networkId": 1399811149,
+          "name": "Rattlesnake",
+          "symbol": "RATTLESNAKE"
+         },
+         "pair": {
+          "address": "G9NXN1nAA21pZDS8cY3yjs4yAePTzh32axJ8rdHUXw4G",
+          "token0": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1797644064
+         },
+         "priceUSD": "6.64791952098e-5",
+         "circulatingMarketCap": "62012",
+         "change24": "-0.23164835300458833",
+         "volume24": "54457",
+         "liquidity": "10178"
+        }
+       ]
+      },
+      "replic": {
+       "results": [
+        {
+         "asset": {
+          "address": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+          "networkId": 1399811149,
+          "name": "Self-Improving Replicator",
+          "symbol": "SIR"
+         },
+         "pair": {
+          "address": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+          "token0": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798590491
+         },
+         "priceUSD": "1.38455246556e-3",
+         "circulatingMarketCap": "1311840",
+         "change24": "0.6214636761464368",
+         "volume24": "3872726",
+         "liquidity": "128372"
+        },
+        {
+         "asset": {
+          "address": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
+          "networkId": 1399811149,
+          "name": "self-replicating Fart",
+          "symbol": "FART"
+         },
+         "pair": {
+          "address": "7qLbSHWB7qfRVPxJBYffyg4EQ6QDhVqiY2XPQHpHq1Mj",
+          "token0": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798796952
+         },
+         "priceUSD": "1.4927170641e-5",
+         "circulatingMarketCap": "14456",
+         "change24": "2.418817962179961",
+         "volume24": "2381278",
+         "liquidity": "4378"
+        },
+        {
+         "asset": {
+          "address": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+          "networkId": 1399811149,
+          "name": "self-replicating faucet",
+          "symbol": "faucet"
+         },
+         "pair": {
+          "address": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
+          "token0": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798698031
+         },
+         "priceUSD": "4.9080325993e-5",
+         "circulatingMarketCap": "47566",
+         "change24": "-0.6795455107016473",
+         "volume24": "690333",
+         "liquidity": "10167"
+        },
+        {
+         "asset": {
+          "address": "CfMb5TZYgcfHGvMmqMHrZgXoW3LVqqMmyUD9WFkRLfnj",
+          "networkId": 1399811149,
+          "name": "self-replicating Fart",
+          "symbol": "FART"
+         },
+         "pair": {
+          "address": "9aKts8PmyFyFBJmRkHyTEAqKXBdJZZSutMux2r8zbfTE",
+          "token0": "So11111111111111111111111111111111111111112",
+          "token1": "CfMb5TZYgcfHGvMmqMHrZgXoW3LVqqMmyUD9WFkRLfnj",
+          "networkId": 1399811149,
+          "createdAt": 1798800404
+         },
+         "priceUSD": "1.95943695161e-5",
+         "circulatingMarketCap": "19554",
+         "change24": "-0.7082745484049029",
+         "volume24": "209464",
+         "liquidity": "11119"
+        },
+        {
+         "asset": {
+          "address": "CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2",
+          "networkId": 1399811149,
+          "name": "Spontaneous Replicating Fart",
+          "symbol": "SRF"
+         },
+         "pair": {
+          "address": "5EPwgC15norzhTrUZ5bt529zQmaC6KS5rUDz1EKR2yxq",
+          "token0": "CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798809738
+         },
+         "priceUSD": "1.94938113854e-5",
+         "circulatingMarketCap": "18795",
+         "change24": "1.8677401086840517",
+         "volume24": "194835",
+         "liquidity": "4469"
+        },
+        {
+         "asset": {
+          "address": "CB7Dn7aDfzpRMEm4q5aGwX7FznjmJWNnkjiTcZ1ypump",
+          "networkId": 1399811149,
+          "name": "Sir Pump Replicator",
+          "symbol": "SPR"
+         },
+         "pair": {
+          "address": "7BDuuRP3mpd3iXYzZyC8VpdU79yMxgCMMAYeD17vG33f",
+          "token0": "CB7Dn7aDfzpRMEm4q5aGwX7FznjmJWNnkjiTcZ1ypump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798861372
+         },
+         "priceUSD": "1.72816506581e-5",
+         "circulatingMarketCap": "16282",
+         "change24": "8.333620865295087",
+         "volume24": "129348",
+         "liquidity": "4188"
+        },
+        {
+         "asset": {
+          "address": "0x77cb9b74523dd603d7c11b41291039e5ea810d00",
+          "networkId": 57073,
+          "name": "money making replicator",
+          "symbol": "mmr"
+         },
+         "pair": {
+          "address": "0xd89b6672b2c24096f6fc390f8b9dd3b29b3199545d3f25c2f251e6758b805376",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0x77cb9b74523dd603d7c11b41291039e5ea810d00",
+          "networkId": 57073,
+          "createdAt": 1798800837
+         },
+         "priceUSD": "4.04880639468e-6",
+         "circulatingMarketCap": "4049",
+         "change24": "-0.6906121934939267",
+         "volume24": "32803",
+         "liquidity": "4049"
+        },
+        {
+         "asset": {
+          "address": "0xf20d3fbccd063e02f8c8ad637ca446b19c83fcbe",
+          "networkId": 57073,
+          "name": "Replicating-Network-Of-Agents",
+          "symbol": "R.N.A."
+         },
+         "pair": {
+          "address": "0xa2952c428ef7daf3391156ecdb93554a7b247d700d3da9c4919250b78ddd3b5a",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0xf20d3fbccd063e02f8c8ad637ca446b19c83fcbe",
+          "networkId": 57073,
+          "createdAt": 1798796027
+         },
+         "priceUSD": "4.0268987505e-6",
+         "circulatingMarketCap": "4027",
+         "change24": "-0.6905560446027417",
+         "volume24": "32308",
+         "liquidity": "4027"
+        },
+        {
+         "asset": {
+          "address": "0x1b494e709bf153461ce18170b0cd74b011926379",
+          "networkId": 57073,
+          "name": "replicating-network-of-agents",
+          "symbol": "RNA"
+         },
+         "pair": {
+          "address": "0x52f26acebfa0bceb020272519f45b00ef1a905012d47bf950611aad2f8227650",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0x1b494e709bf153461ce18170b0cd74b011926379",
+          "networkId": 57073,
+          "createdAt": 1798792385
+         },
+         "priceUSD": "4.0088898591e-6",
+         "circulatingMarketCap": "4009",
+         "change24": "-0.690865700213981",
+         "volume24": "32117",
+         "liquidity": "4009"
+        },
+        {
+         "asset": {
+          "address": "0x9647fb89f283901465f7aebd8c12fb68fedb317a",
+          "networkId": 57073,
+          "name": "self-replicating orb",
+          "symbol": "ORB"
+         },
+         "pair": {
+          "address": "0xf9d73c45fdb6c3673fc2f52741ede270d1e376aaea232740fc0ea3f3bb73615d",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0x9647fb89f283901465f7aebd8c12fb68fedb317a",
+          "networkId": 57073,
+          "createdAt": 1798796889
+         },
+         "priceUSD": "4.03884712415e-6",
+         "circulatingMarketCap": "4039",
+         "change24": "-0.6903784536904816",
+         "volume24": "31966",
+         "liquidity": "4039"
+        },
+        {
+         "asset": {
+          "address": "0x9d333cf4908a030ddb282e45816b556dad82041e",
+          "networkId": 57073,
+          "name": "self-replicating worm",
+          "symbol": "MORRIS2"
+         },
+         "pair": {
+          "address": "0xf25826850c549c1f0d72d90cef0e6908ff718e6781d9bedef34d0bc5689f2baa",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0x9d333cf4908a030ddb282e45816b556dad82041e",
+          "networkId": 57073,
+          "createdAt": 1798812880
+         },
+         "priceUSD": "4.04626616797e-6",
+         "circulatingMarketCap": "4046",
+         "change24": "-0.6910111868652031",
+         "volume24": "30931",
+         "liquidity": "4046"
+        },
+        {
+         "asset": {
+          "address": "0x52d91d09995cc8c2e5abe5843961e299281b7e1e",
+          "networkId": 57073,
+          "name": "self replicating organism",
+          "symbol": "SRO"
+         },
+         "pair": {
+          "address": "0x56a50ef577845cfbdf4b1c636b1f18b9f87eba35aaacb3e38e813f50a41e367c",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0x52d91d09995cc8c2e5abe5843961e299281b7e1e",
+          "networkId": 57073,
+          "createdAt": 1798831150
+         },
+         "priceUSD": "4.03544370617e-6",
+         "circulatingMarketCap": "4035",
+         "change24": "-0.6905620433962351",
+         "volume24": "30565",
+         "liquidity": "4035"
+        },
+        {
+         "asset": {
+          "address": "0xefb5f1351bfcf307e0d2456121841653a6d54bcf",
+          "networkId": 57073,
+          "name": "self-replicating-snowball",
+          "symbol": "snowball"
+         },
+         "pair": {
+          "address": "0xb4304f70796c6fbf5e760563164a448a5f5cfa15b1248ca90dc1a9ec35093b92",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0xefb5f1351bfcf307e0d2456121841653a6d54bcf",
+          "networkId": 57073,
+          "createdAt": 1798839429
+         },
+         "priceUSD": "3.91767002948e-6",
+         "circulatingMarketCap": "3918",
+         "change24": "-0.6929645201440855",
+         "volume24": "29563",
+         "liquidity": "3918"
+        },
+        {
+         "asset": {
+          "address": "0x8c6d25bf407534f6af74628ec48bc6c4104998de",
+          "networkId": 57073,
+          "name": "self-replicating shart",
+          "symbol": "SHART"
+         },
+         "pair": {
+          "address": "0x9b47f0ea95d1d9d3ce3c2b47b30fa7b185219a521de9aecdba30f30a585c44f7",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0x8c6d25bf407534f6af74628ec48bc6c4104998de",
+          "networkId": 57073,
+          "createdAt": 1798801637
+         },
+         "priceUSD": "4.0531020923e-6",
+         "circulatingMarketCap": "4053",
+         "change24": "-0.6903324955559381",
+         "volume24": "29450",
+         "liquidity": "4053"
+        },
+        {
+         "asset": {
+          "address": "Eyn6ikUubyJZpBwcjmFvXGr3s6VAA5EtP4XTM2htwNcc",
+          "networkId": 1399811149,
+          "name": "Self-Improving Replicator",
+          "symbol": "SIR"
+         },
+         "pair": {
+          "address": "AnNjFWbF7Y94k6UfRUqzmUZ6vTwM7W4ccH4o3Fyzkyvm",
+          "token0": "So11111111111111111111111111111111111111112",
+          "token1": "Eyn6ikUubyJZpBwcjmFvXGr3s6VAA5EtP4XTM2htwNcc",
+          "networkId": 1399811149,
+          "createdAt": 1798872769
+         },
+         "priceUSD": "1.52211637235e-5",
+         "circulatingMarketCap": "15221",
+         "change24": "0.42325337444351263",
+         "volume24": "28914",
+         "liquidity": "12155"
+        }
+       ]
+      },
+      "grok": {
+       "results": [
+        {
+         "asset": {
+          "address": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+          "networkId": 1399811149,
+          "name": "DIABLO by Grok5",
+          "symbol": "DIABLO"
+         },
+         "pair": {
+          "address": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm",
+          "token0": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+          "token1": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+          "networkId": 1399811149,
+          "createdAt": 1798806686
+         },
+         "priceUSD": "2.43446364591e-4",
+         "circulatingMarketCap": "236928",
+         "change24": "65.43871246509978",
+         "volume24": "3856722",
+         "liquidity": "31968"
+        },
+        {
+         "asset": {
+          "address": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+          "networkId": 1399811149,
+          "name": "Grok Boy",
+          "symbol": "GROKBOY"
+         },
+         "pair": {
+          "address": "4qp48KpL1gPHHjwMSnJD9BiE8Ar4HWWxKRkW1gPkJXu9",
+          "token0": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798867764
+         },
+         "priceUSD": "1.24740484675e-4",
+         "circulatingMarketCap": "118092",
+         "change24": "30.860214323414667",
+         "volume24": "1537536",
+         "liquidity": "12411"
+        },
+        {
+         "asset": {
+          "address": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+          "networkId": 1399811149,
+          "name": "Grok Games Studio",
+          "symbol": "GG"
+         },
+         "pair": {
+          "address": "2LP6Gh2gL4Ez1Minkr3P9arypMXJLq9pWW96ttoy498q",
+          "token0": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+          "token1": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+          "networkId": 1399811149,
+          "createdAt": 1798778853
+         },
+         "priceUSD": "8.18881011477e-5",
+         "circulatingMarketCap": "78982",
+         "change24": "1.3457947301367013",
+         "volume24": "1346612",
+         "liquidity": "13724"
+        },
+        {
+         "asset": {
+          "address": "D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump",
+          "networkId": 1399811149,
+          "name": "Grok Inu",
+          "symbol": "GI"
+         },
+         "pair": {
+          "address": "AaQng4fP6xrvt671FWV94CK9thbsnkMyLvkrDHLzWmJk",
+          "token0": "D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump",
+          "token1": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+          "networkId": 1399811149,
+          "createdAt": 1798768341
+         },
+         "priceUSD": "1.27600023617e-5",
+         "circulatingMarketCap": "12220",
+         "change24": "-0.7783710687656479",
+         "volume24": "148621",
+         "liquidity": "5209"
+        },
+        {
+         "asset": {
+          "address": "FnTAGrN1E2X2Y9JXaM8CYAZ7VzH7f6yB8F28DGzzmrWA",
+          "networkId": 1399811149,
+          "name": "Grok Boy",
+          "symbol": "GROKBOY"
+         },
+         "pair": {
+          "address": "GQfH8L1z9FT3vNo1goT4t6wKSPuXf4TRXhBUMYaLAgeq",
+          "token0": "So11111111111111111111111111111111111111112",
+          "token1": "FnTAGrN1E2X2Y9JXaM8CYAZ7VzH7f6yB8F28DGzzmrWA",
+          "networkId": 1399811149,
+          "createdAt": 1798870673
+         },
+         "priceUSD": "2.46069123949e-5",
+         "circulatingMarketCap": "24607",
+         "change24": "1.0835597753712982",
+         "volume24": "138499",
+         "liquidity": "16498"
+        },
+        {
+         "asset": {
+          "address": "GGfAPpXqgCMJEcEVCkiWHZbFpzrwm6PpeGj9rUaz2QVm",
+          "networkId": 1399811149,
+          "name": "Grok Boy",
+          "symbol": "GROKBOY"
+         },
+         "pair": {
+          "address": "8YLc2wwDdnkDT6SzNup8qkzsahWpv3bCDHqibsiJoFjf",
+          "token0": "So11111111111111111111111111111111111111112",
+          "token1": "GGfAPpXqgCMJEcEVCkiWHZbFpzrwm6PpeGj9rUaz2QVm",
+          "networkId": 1399811149,
+          "createdAt": 1798871438
+         },
+         "priceUSD": "6.86946362709e-5",
+         "circulatingMarketCap": "68695",
+         "change24": "1.150145323397329",
+         "volume24": "75186",
+         "liquidity": "8384"
+        },
+        {
+         "asset": {
+          "address": "9hidM94JDCQboUFEdewcGkmgy7EF77R3S6NqkTFa3Vm",
+          "networkId": 1399811149,
+          "name": "Grok Boy",
+          "symbol": "GROKBOY"
+         },
+         "pair": {
+          "address": "43awEURG9S4vkA7uGfpxcZ9FFwxcgL7QZaYi2jGeWTTe",
+          "token0": "So11111111111111111111111111111111111111112",
+          "token1": "9hidM94JDCQboUFEdewcGkmgy7EF77R3S6NqkTFa3Vm",
+          "networkId": 1399811149,
+          "createdAt": 1798873307
+         },
+         "priceUSD": "3.68364364139e-5",
+         "circulatingMarketCap": "36836",
+         "change24": "0.01789035231335902",
+         "volume24": "58871",
+         "liquidity": "33378"
+        },
+        {
+         "asset": {
+          "address": "29z7GTVWnRaWKGXtH7AZVo68YUupDr4kJqhqoYgWpump",
+          "networkId": 1399811149,
+          "name": "Grok Theft Auto",
+          "symbol": "GTA"
+         },
+         "pair": {
+          "address": "9j3czHxr9L5ZSfSxVDAgLX32e1pFfEvEWeEs9JZK775v",
+          "token0": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+          "token1": "29z7GTVWnRaWKGXtH7AZVo68YUupDr4kJqhqoYgWpump",
+          "networkId": 1399811149,
+          "createdAt": 1798872379
+         },
+         "priceUSD": "1.54724066256e-5",
+         "circulatingMarketCap": "15472",
+         "change24": "2.8221453962380787",
+         "volume24": "43495",
+         "liquidity": "4098"
+        },
+        {
+         "asset": {
+          "address": "6sWBJPSKx8bMxbx7YhrphUNoAvRTLbLmk3toxiZAPer5",
+          "networkId": 1399811149,
+          "name": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+          "symbol": "GROKBOY"
+         },
+         "pair": {
+          "address": "BCqJGjtZLAaQSPznA77JR3PfNtDwZjyH8cRqFrohjXHZ",
+          "token0": "So11111111111111111111111111111111111111112",
+          "token1": "6sWBJPSKx8bMxbx7YhrphUNoAvRTLbLmk3toxiZAPer5",
+          "networkId": 1399811149,
+          "createdAt": 1798872616
+         },
+         "priceUSD": "1.43679812316e-5",
+         "circulatingMarketCap": "14368",
+         "change24": "0.3411022806314596",
+         "volume24": "32207",
+         "liquidity": "11746"
+        },
+        {
+         "asset": {
+          "address": "0x9251ff79faa6ce7bb60c900174f6aacb6ae16c64",
+          "networkId": 196,
+          "name": "Holy Max - Grok-5 made game",
+          "symbol": "HOLYMAX"
+         },
+         "pair": {
+          "address": "0xcc89b2fc742b39bdbf37b736f189a76269fb556a2691a5f282ebc0c034a52298",
+          "token0": "0xe538905cf8410324e03a5a23c1c177a474d59b2b",
+          "token1": "0x9251ff79faa6ce7bb60c900174f6aacb6ae16c64",
+          "networkId": 196,
+          "createdAt": 1798837638
+         },
+         "priceUSD": "3.98454919597e-6",
+         "circulatingMarketCap": "3985",
+         "change24": "-0.6874275613858831",
+         "volume24": "30700",
+         "liquidity": "4102"
+        },
+        {
+         "asset": {
+          "address": "0xad22a0d0ad147948c50c32ccea03aef885ee879b",
+          "networkId": 57073,
+          "name": "Grokcelerate",
+          "symbol": "Grokcelera"
+         },
+         "pair": {
+          "address": "0x5bc005c8c568ce48ebfd80c475d2494ee8ca66d63cae3f7a97cd013c26e2f63f",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0xad22a0d0ad147948c50c32ccea03aef885ee879b",
+          "networkId": 57073,
+          "createdAt": 1798820405
+         },
+         "priceUSD": "4.05137128374e-6",
+         "circulatingMarketCap": "4051",
+         "change24": "-0.6911210310017897",
+         "volume24": "30484",
+         "liquidity": "4051"
+        },
+        {
+         "asset": {
+          "address": "0xc7a9eb7294103473bff17bfd805b73b31ce22358",
+          "networkId": 57073,
+          "name": "Grok Collective",
+          "symbol": "Collective"
+         },
+         "pair": {
+          "address": "0x1f55929510d61f4d904c15a6267d5826eefe28eaf03659369f55bf0fc778a533",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0xc7a9eb7294103473bff17bfd805b73b31ce22358",
+          "networkId": 57073,
+          "createdAt": 1798842826
+         },
+         "priceUSD": "3.93647933559e-6",
+         "circulatingMarketCap": "3936",
+         "change24": "-0.6902865079485215",
+         "volume24": "30187",
+         "liquidity": "3936"
+        },
+        {
+         "asset": {
+          "address": "0xb16ff32f8643cb727050b5901e12dd76db37376f",
+          "networkId": 57073,
+          "name": "grok-market-maker",
+          "symbol": "GROK"
+         },
+         "pair": {
+          "address": "0x1942ccf6879760c6806d47cb6519249f0a96d986f55358fb147a01677141c95c",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0xb16ff32f8643cb727050b5901e12dd76db37376f",
+          "networkId": 57073,
+          "createdAt": 1798834327
+         },
+         "priceUSD": "4.03108594029e-6",
+         "circulatingMarketCap": "4031",
+         "change24": "-0.6910301847643318",
+         "volume24": "28642",
+         "liquidity": "4031"
+        },
+        {
+         "asset": {
+          "address": "0x1795f5c1b2cb1e02a782fbb8c727ad6a6aa2eb53",
+          "networkId": 57073,
+          "name": "Grok Boy",
+          "symbol": "GROKBOY"
+         },
+         "pair": {
+          "address": "0x6d0f6c1e8842339d2d6535506e4d350688eb16fb47b29d62686f70d49e443f4c",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0x1795f5c1b2cb1e02a782fbb8c727ad6a6aa2eb53",
+          "networkId": 57073,
+          "createdAt": 1798867608
+         },
+         "priceUSD": "3.80815197318e-6",
+         "circulatingMarketCap": "3808",
+         "change24": "-0.6925657866714099",
+         "volume24": "27767",
+         "liquidity": "3808"
+        },
+        {
+         "asset": {
+          "address": "0x0a8c76dddc0af3b4d4a8aeb3bcf68b39523c4654",
+          "networkId": 57073,
+          "name": "Chunky Boy",
+          "symbol": "Grok5"
+         },
+         "pair": {
+          "address": "0xd731c81688b000a5f5667f093460a2ba5bb7e99bde26def22e883e3f8dc56616",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0x0a8c76dddc0af3b4d4a8aeb3bcf68b39523c4654",
+          "networkId": 57073,
+          "createdAt": 1798868100
+         },
+         "priceUSD": "3.81450569953e-6",
+         "circulatingMarketCap": "3815",
+         "change24": "-0.6907179341988747",
+         "volume24": "27498",
+         "liquidity": "3815"
+        }
+       ]
+      },
+      "opium": {
+       "results": [
+        {
+         "asset": {
+          "address": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+          "networkId": 1399811149,
+          "name": "Opiumbird",
+          "symbol": "Opium"
+         },
+         "pair": {
+          "address": "EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe",
+          "token0": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1798803169
+         },
+         "priceUSD": "6.88668344427e-5",
+         "circulatingMarketCap": "67716",
+         "change24": "25.23427616567857",
+         "volume24": "4687441",
+         "liquidity": "10003"
+        },
+        {
+         "asset": {
+          "address": "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR",
+          "networkId": 1399811149,
+          "name": "Opium Bird",
+          "symbol": "OpiumBird"
+         },
+         "pair": {
+          "address": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
+          "token0": "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1769203022
+         },
+         "priceUSD": "1.2978792617e-4",
+         "circulatingMarketCap": "129499",
+         "change24": "-0.5989501701198121",
+         "volume24": "734884",
+         "liquidity": "20838"
+        },
+        {
+         "asset": {
+          "address": "CyDgGBPawS1CquTTVvt3gf3EPdDYmaLKd7NepW9LzNrD",
+          "networkId": 1399811149,
+          "name": "Opium Bird",
+          "symbol": "opium"
+         },
+         "pair": {
+          "address": "3wFkntVbd5SfT6rKMHqw9yDLJb43vbqXgFMqW8CxTPTY",
+          "token0": "CyDgGBPawS1CquTTVvt3gf3EPdDYmaLKd7NepW9LzNrD",
+          "token1": "So11111111111111111111111111111111111111112",
+          "networkId": 1399811149,
+          "createdAt": 1786222694
+         },
+         "priceUSD": "1.01273653993e-5",
+         "circulatingMarketCap": "9921",
+         "change24": "-0.32467059985071745",
+         "volume24": "35991",
+         "liquidity": "3588"
+        },
+        {
+         "asset": {
+          "address": "0xe261f6f616e6f59c653de7ccea28ea1a556b8018",
+          "networkId": 57073,
+          "name": "Opiumbird",
+          "symbol": "Opium"
+         },
+         "pair": {
+          "address": "0x2e024e495b19a301a684badfc1ab4f7f92b67bc61ce927bbf447c4417199300f",
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0xe261f6f616e6f59c653de7ccea28ea1a556b8018",
+          "networkId": 57073,
+          "createdAt": 1798803244
+         },
+         "priceUSD": "4.04140585452e-6",
+         "circulatingMarketCap": "4041",
+         "change24": "-0.6907768079231019",
+         "volume24": "31320",
+         "liquidity": "4041"
+        },
+        {
+         "asset": {
+          "address": "0x7698136f5a4334d684bb9fe24cc5b0ce9eaf9b6d",
+          "networkId": 1,
+          "name": "Opium Bird",
+          "symbol": "OPIUM"
+         },
+         "pair": {
+          "address": "0x1885de8f5773e09cd01c2246508897a40de06160",
+          "token0": "0x7698136f5a4334d684bb9fe24cc5b0ce9eaf9b6d",
+          "token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "networkId": 1,
+          "createdAt": 1696695527
+         },
+         "priceUSD": "1.83969557312e-4",
+         "circulatingMarketCap": "167204",
+         "change24": "0.034128491732766796",
+         "volume24": "29946",
+         "liquidity": "27473"
+        }
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "artifact": "/v1/runs/run_74c07149220c42f1a23a429e1287733a/tool-results"
+ },
+ "usage": {
+  "model_cost_usd": 0.001659,
+  "tool_cost_usd": 0.002,
+  "frames_fee_usd": 0.000549,
+  "total_cost_usd": 0.004208,
+  "input_tokens_cached": 0,
+  "input_tokens_uncached": 14947,
+  "input_tokens_cache_write": 0,
+  "output_tokens": 329,
+  "output_tokens_reasoning": 0,
+  "model_cost_executor_usd": 0,
+  "model_cost_auxiliary_usd": 0.001659,
+  "executor_input_tokens_cached": 0,
+  "executor_input_tokens_uncached": 0,
+  "executor_input_tokens_cache_write": 0
+ },
+ "tools_used": [
+  {
+   "id": "mpp.codex.post.graphql",
+   "title": "Codex \u2014 POST /graphql",
+   "capability": "graphql",
+   "paid": true
+  }
+ ],
+ "receipts": [
+  {
+   "tool": "mpp.codex.post.graphql",
+   "amount": "0.001",
+   "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+   "currency": "USDC.e",
+   "network": "tempo",
+   "tx_hash": "0x1be5ad3d1d1a8ed3ed3d81f6904d6a17d6f90661dde3767a64ca3039aef156e7",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Results are loosely matched by name (e.g. 'replicat' and 'Grok' hits include unrelated-looking tokens), and some hits like 'Grokcelerate' and 'Chunky Boy' only weakly match the phrase, so the list is broader than a strict name match."
+  },
+  {
+   "tool": "mpp.codex.post.graphql",
+   "amount": "0.001",
+   "pay_to": "0xc12B5D802Da90d14a8b35dEc1cFb6fd5ceeDE60B",
+   "currency": "USDC.e",
+   "network": "tempo",
+   "tx_hash": "0x005bfdda63cef0ae1f9fa7f5983d76364d20846920129a76a69235b610c568e5",
+   "delivered": true,
+   "outcome": "delivered_with_caveats",
+   "reason": "standard: deterministic ok, LLM cross-check owed (>= threshold); cross-check passed with caveat: Several returned pairs are on networks and tokens apparently not among the requested addresses, and the results are a mix of networks (1399811149 and 56), so the buyer should verify the filter matched the intended tokens."
+  }
+ ],
+ "confidence": 0,
+ "error": null
+}
